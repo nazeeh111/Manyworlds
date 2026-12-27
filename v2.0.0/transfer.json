@@ -1,0 +1,75 @@
+{
+  "basis": [
+    "local",
+    "inbound",
+    "elapsed",
+    "short",
+    "fewer_children",
+    "more_children",
+    "fewer_logs",
+    "more_logs",
+    "warning",
+    "error",
+    "alarm_and_structure",
+    "edge_local_min",
+    "local_raw",
+    "inbound_raw",
+    "has_incoming",
+    "rare"
+  ],
+  "coefficients": [
+    23,
+    13,
+    6,
+    -5,
+    3,
+    2,
+    20,
+    -3,
+    10,
+    36,
+    5,
+    4,
+    -11,
+    -2,
+    5,
+    -9
+  ],
+  "curve": [
+    [
+      1,
+      2.3345429
+    ],
+    [
+      20,
+      1.8781827
+    ],
+    [
+      40,
+      1.7752489
+    ],
+    [
+      60,
+      1.7766983
+    ],
+    [
+      80,
+      1.7840737
+    ],
+    [
+      100,
+      1.7809001
+    ]
+  ],
+  "format": "manyworlds-nezha-readout/1",
+  "intercept": -6,
+  "rank": 5,
+  "scale": 512,
+  "training": {
+    "cases": 52,
+    "code": "760975b45efd7760326a8ee83d638de05da17858990f65810e29a5fabd64d2e8",
+    "epochs": 100,
+    "features": "f30e34d445a8f32f12de6eaa953a26dd55f7523ca23826da9f47992b1530d9bd",
+    "torch": "2.15.0"
+  }
+}
