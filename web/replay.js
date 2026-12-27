@@ -238,12 +238,12 @@ function compareBench(){
   const group=comparisons[$("traffic").value];
   const a=group.methods;
   const keys=[["full","Full telemetry"],["projection","Exact archive"],["all_scores","All scores"],["collector","Collector rule"],["head20","Head at 20%"],["uniform_"+budget,"Uniform"],["tail_"+budget,"Error first"],["unisage_"+budget,"UniSage adapter"],["mw_"+budget,"Manyworlds"]];
-  const pct=x=>(100*x).toFixed(1)+"%";
+  const pct=x=>(100*x).toFixed(2)+"%";
   $("benchLead").textContent=fmt(group.n)+" incidents · "+fmt(group.bytes)+" OTLP bytes · "+pct(a.projection.bytes/group.bytes)+" kept by the exact archive";
   for(const button of document.querySelectorAll("[data-cap]"))pin(button,button.dataset.cap===budget);
   $("benchRows").innerHTML=keys.map(([key,label],i)=>{
     const r=a[key];
-    return '<tr class="'+(key==="projection"||i===8?"featured":"")+'"><td>'+label+'</td><td>'+fmt(r.correct)+'<span class="rate">'+pct(r.correct/group.n)+'</span></td><td title="'+fmt(r.bytes)+' bytes">'+pct(r.bytes/group.bytes)+'</td><td>'+fmt(r.stable_correct)+'</td><td>'+fmt(r.stable_wrong)+'</td><td>'+fmt(r.changed_worlds)+'</td><td>'+r.cost.toFixed(2)+'</td></tr>';
+    return '<tr class="'+(key==="projection"||i===8?"featured":"")+'"><td>'+label+'</td><td>'+fmt(r.correct)+'<span class="rate">'+pct(r.correct/group.n)+'</span></td><td title="'+fmt(r.bytes)+' bytes">'+pct(r.bytes/group.bytes)+'</td><td>'+fmt(r.stable_correct)+'</td><td>'+fmt(r.stable_wrong)+'</td><td>'+fmt(r.changed_worlds)+'</td><td>'+r.cost.toFixed(3)+'</td></tr>';
   }).join("");
   $("budgetNote").textContent=(budget==="equal"?"Matched uses the exact archive’s byte count as each incident’s ceiling.":"Each incident has a strict "+budget+"% byte ceiling.")+" The ceiling applies to the last four rows. Whole traces may leave unused space.";
 }
@@ -251,7 +251,14 @@ $("traffic").onchange=compareBench;
 for(const button of document.querySelectorAll("[data-cap]"))button.onclick=()=>{budget=button.dataset.cap;compareBench()};
 try{
   checked(c0>=0 && safe>=0,"Missing examples");
-  load(c0);
+  function fromLink(){
+    const key=location.hash.slice(1);
+    const selected=cases.findIndex(c=>c.key===key);
+    load(selected<0?c0:selected);
+    panel(key==="results"?"compare":key==="proof"?"proof":"replay");
+  }
+  fromLink();
+  window.addEventListener("hashchange",fromLink);
   document.fonts.ready.then(draw);
   window.addEventListener("resize",draw);
 }catch(error){$("finding").textContent="Unable to validate the captured records. "+error.message;throw error}

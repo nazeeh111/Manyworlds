@@ -130,6 +130,27 @@ pre{white-space:pre-wrap;line-break:anywhere;font:13px/1.6 ui-monospace,monospac
 #capBar button{min-width:28px}
 @media(max-width:600px){.benchNote{grid-template-columns:1fr}#focusRows div{gap:6px;grid-template-columns:52px 1fr auto 1fr}#benchRows td{font-size:13px}.panel.map .row{gap:4px}.plotnote strong{font-size:18px}.plotnote p,.plotnote #singleCount{font-size:11px}}
 @media(max-width:360px){.plotnote{top:12%}.plotnote strong{font-size:15px}#focusRows div{grid-template-columns:48px 1fr auto}#focusRows code{display:none}}
+@media(max-width:640px){
+  #compare .scroll{margin:16px 0;overflow:visible}
+  #compare table,#benchRows{display:block}
+  #compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #benchRows tr{display:grid;grid-template-columns:1fr 1fr 1.2fr;align-items:center;border-top:1px solid var(--line);padding:12px 8px;gap:8px 4px}
+  #benchRows td{display:block;background:none;border:0;padding:0;height:auto;white-space:normal;text-align:right}
+  #benchRows .featured{background:#232329;border-left:1px solid var(--accent)}
+  #benchRows .featured td{background:transparent}
+  #benchRows .featured td:first-child{border:0}
+  #benchRows td:first-child{position:static;grid-column:span 2;font-weight:600;font-size:14px;text-align:left}
+  #benchRows td:nth-child(2){white-space:nowrap}
+  #benchRows td:nth-child(3),#benchRows td:nth-child(6){text-align:left}
+  #benchRows td:nth-child(6){grid-column:span 2}
+  #benchRows td:before{display:block;color:var(--muted);font-size:11px}
+  #benchRows td:nth-child(3):before{content:"Bytes kept"}
+  #benchRows td:nth-child(4):before{content:"Stable correct"}
+  #benchRows td:nth-child(5):before{content:"Stable wrong"}
+  #benchRows td:nth-child(6):before{content:"Changed states"}
+  #benchRows td:nth-child(7):before{content:"Verify µs"}
+  #benchRows .rate{margin-left:4px}
+}
 </style>
 </head>
 <body>

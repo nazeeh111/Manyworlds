@@ -223,6 +223,27 @@ pre{white-space:pre-wrap;line-break:anywhere;font:13px/1.6 ui-monospace,monospac
 #capBar button{min-width:28px}
 @media(max-width:600px){.benchNote{grid-template-columns:1fr}#focusRows div{gap:6px;grid-template-columns:52px 1fr auto 1fr}#benchRows td{font-size:13px}.panel.map .row{gap:4px}.plotnote strong{font-size:18px}.plotnote p,.plotnote #singleCount{font-size:11px}}
 @media(max-width:360px){.plotnote{top:12%}.plotnote strong{font-size:15px}#focusRows div{grid-template-columns:48px 1fr auto}#focusRows code{display:none}}
+@media(max-width:640px){
+  #compare .scroll{margin:16px 0;overflow:visible}
+  #compare table,#benchRows{display:block}
+  #compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #benchRows tr{display:grid;grid-template-columns:1fr 1fr 1.2fr;align-items:center;border-top:1px solid var(--line);padding:12px 8px;gap:8px 4px}
+  #benchRows td{display:block;background:none;border:0;padding:0;height:auto;white-space:normal;text-align:right}
+  #benchRows .featured{background:#232329;border-left:1px solid var(--accent)}
+  #benchRows .featured td{background:transparent}
+  #benchRows .featured td:first-child{border:0}
+  #benchRows td:first-child{position:static;grid-column:span 2;font-weight:600;font-size:14px;text-align:left}
+  #benchRows td:nth-child(2){white-space:nowrap}
+  #benchRows td:nth-child(3),#benchRows td:nth-child(6){text-align:left}
+  #benchRows td:nth-child(6){grid-column:span 2}
+  #benchRows td:before{display:block;color:var(--muted);font-size:11px}
+  #benchRows td:nth-child(3):before{content:"Bytes kept"}
+  #benchRows td:nth-child(4):before{content:"Stable correct"}
+  #benchRows td:nth-child(5):before{content:"Stable wrong"}
+  #benchRows td:nth-child(6):before{content:"Changed states"}
+  #benchRows td:nth-child(7):before{content:"Verify µs"}
+  #benchRows .rate{margin-left:4px}
+}
 </style>
 </head>
 <body>
@@ -558,12 +579,12 @@ function compareBench(){
   const group=comparisons[$("traffic").value];
   const a=group.methods;
   const keys=[["full","Full telemetry"],["projection","Exact archive"],["all_scores","All scores"],["collector","Collector rule"],["head20","Head at 20%"],["uniform_"+budget,"Uniform"],["tail_"+budget,"Error first"],["unisage_"+budget,"UniSage adapter"],["mw_"+budget,"Manyworlds"]];
-  const pct=x=>(100*x).toFixed(1)+"%";
+  const pct=x=>(100*x).toFixed(2)+"%";
   $("benchLead").textContent=fmt(group.n)+" incidents · "+fmt(group.bytes)+" OTLP bytes · "+pct(a.projection.bytes/group.bytes)+" kept by the exact archive";
   for(const button of document.querySelectorAll("[data-cap]"))pin(button,button.dataset.cap===budget);
   $("benchRows").innerHTML=keys.map(([key,label],i)=>{
     const r=a[key];
-    return '<tr class="'+(key==="projection"||i===8?"featured":"")+'"><td>'+label+'</td><td>'+fmt(r.correct)+'<span class="rate">'+pct(r.correct/group.n)+'</span></td><td title="'+fmt(r.bytes)+' bytes">'+pct(r.bytes/group.bytes)+'</td><td>'+fmt(r.stable_correct)+'</td><td>'+fmt(r.stable_wrong)+'</td><td>'+fmt(r.changed_worlds)+'</td><td>'+r.cost.toFixed(2)+'</td></tr>';
+    return '<tr class="'+(key==="projection"||i===8?"featured":"")+'"><td>'+label+'</td><td>'+fmt(r.correct)+'<span class="rate">'+pct(r.correct/group.n)+'</span></td><td title="'+fmt(r.bytes)+' bytes">'+pct(r.bytes/group.bytes)+'</td><td>'+fmt(r.stable_correct)+'</td><td>'+fmt(r.stable_wrong)+'</td><td>'+fmt(r.changed_worlds)+'</td><td>'+r.cost.toFixed(3)+'</td></tr>';
   }).join("");
   $("budgetNote").textContent=(budget==="equal"?"Matched uses the exact archive’s byte count as each incident’s ceiling.":"Each incident has a strict "+budget+"% byte ceiling.")+" The ceiling applies to the last four rows. Whole traces may leave unused space.";
 }
@@ -571,7 +592,14 @@ $("traffic").onchange=compareBench;
 for(const button of document.querySelectorAll("[data-cap]"))button.onclick=()=>{budget=button.dataset.cap;compareBench()};
 try{
   checked(c0>=0 && safe>=0,"Missing examples");
-  load(c0);
+  function fromLink(){
+    const key=location.hash.slice(1);
+    const selected=cases.findIndex(c=>c.key===key);
+    load(selected<0?c0:selected);
+    panel(key==="results"?"compare":key==="proof"?"proof":"replay");
+  }
+  fromLink();
+  window.addEventListener("hashchange",fromLink);
   document.fonts.ready.then(draw);
   window.addEventListener("resize",draw);
 }catch(error){$("finding").textContent="Unable to validate the captured records. "+error.message;throw error}
