@@ -1,0 +1,50 @@
+# File replay for otelcol-contrib v0.167.0. Run in an isolated directory.
+# Supply traces.jsonl and logs.jsonl, one OTLP request per line.
+# Retain only the linked logs of surviving traces using experiments.collector.
+receivers:
+  otlp_json_file/traces:
+    include: [./traces.jsonl]
+    start_at: beginning
+  otlp_json_file/logs:
+    include: [./logs.jsonl]
+    start_at: beginning
+processors:
+  tail_sampling/manyworlds:
+    decision_wait: 1s
+    num_traces: 50000
+    expected_new_traces_per_sec: 1000
+    policies:
+      - name: errors
+        type: status_code
+        status_code:
+          status_codes: [ERROR]
+      - name: sensitive-duration
+        type: ottl_condition
+        ottl_condition:
+          error_mode: propagate
+          span:
+            - 'resource.attributes["service.name"] == "basket" and (span.end_time_unix_nano - span.start_time_unix_nano) >= 340588'
+            - 'resource.attributes["service.name"] == "catalog" and (span.end_time_unix_nano - span.start_time_unix_nano) >= 1344511'
+            - 'resource.attributes["service.name"] == "charge" and (span.end_time_unix_nano - span.start_time_unix_nano) >= 281866'
+            - 'resource.attributes["service.name"] == "dispatch" and (span.end_time_unix_nano - span.start_time_unix_nano) >= 480063'
+            - 'resource.attributes["service.name"] == "quote" and (span.end_time_unix_nano - span.start_time_unix_nano) >= 810477'
+            - 'resource.attributes["service.name"] == "stock" and (span.end_time_unix_nano - span.start_time_unix_nano) >= 9223372036854775807'
+exporters:
+  file/selected:
+    path: ./selected.jsonl
+    flush_interval: 250ms
+  file/logs:
+    path: ./staged-logs.jsonl
+    flush_interval: 250ms
+service:
+  telemetry:
+    metrics:
+      level: none
+  pipelines:
+    traces:
+      receivers: [otlp_json_file/traces]
+      processors: [tail_sampling/manyworlds]
+      exporters: [file/selected]
+    logs:
+      receivers: [otlp_json_file/logs]
+      exporters: [file/logs]

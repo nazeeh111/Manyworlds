@@ -1,0 +1,63 @@
+{
+  "latency_ns": {
+    "basket": 340588,
+    "catalog": 1344511,
+    "charge": 281866,
+    "dispatch": 480063,
+    "quote": 810477,
+    "stock": 9223372036854775807
+  },
+  "model": "1c29da6a57228cebaaa8bc4287511493a8f838e8b08a125031636cb18ca224af",
+  "retain_errors": true,
+  "training": {
+    "bytes": 125387805,
+    "critical_traces": 831,
+    "errors_only": {
+      "F2": 0.17296030871003307,
+      "bytes": 10019257,
+      "critical": 251,
+      "traces": 3932
+    },
+    "improvements": [
+      {
+        "F2": 0.21213670220534542,
+        "bytes": 24581051,
+        "critical": 581,
+        "traces": 10370
+      },
+      {
+        "F2": 0.23089288323834575,
+        "bytes": 25060885,
+        "critical": 632,
+        "traces": 10362
+      },
+      {
+        "F2": 0.232294410301434,
+        "bytes": 25065934,
+        "critical": 635,
+        "traces": 10344
+      },
+      {
+        "F2": 0.23276240667545015,
+        "bytes": 25049123,
+        "critical": 636,
+        "traces": 10338
+      }
+    ],
+    "min_one": 92,
+    "min_two": 156,
+    "selected": {
+      "F2": 0.23276240667545015,
+      "bytes": 25049123,
+      "critical": 636,
+      "traces": 10338
+    },
+    "uniform": {
+      "F2": 0.21213670220534542,
+      "bytes": 24581051,
+      "critical": 581,
+      "traces": 10370
+    },
+    "windows": 1200
+  }
+}

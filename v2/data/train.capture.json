@@ -1,0 +1,12 @@
+{
+  "count": 480,
+  "end_ns": 1798368080555460000,
+  "generator": "2c9fb81e25012e59585cea2a3cdd8944321032fc7c29fd81f8ed3697f5a154a7",
+  "labels_sha256": "8721725e77b7d470dcaf269e52012814ca39ca0c644ca2c2c61a18f966cb6127",
+  "observations": 48,
+  "raw_sha256": "a749e3dfbb621cc74ee253596cdfad55f708cd369e1529d20a30e117968ef967",
+  "seed": 82181,
+  "split": "train",
+  "start_ns": 1798367695774130000,
+  "workers": "76ebdbd049982393b5b8c9e4ed5f915588f453053bef78b59cc4eb89bab6e9b6"
+}

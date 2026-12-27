@@ -1,0 +1,16 @@
+{
+  "cases": 2500,
+  "methods": [
+    "batch",
+    "support_batch",
+    "early",
+    "bounded_batch",
+    "bounded_branch"
+  ],
+  "minimum_one": 1513,
+  "minimum_two": 476,
+  "mismatches": 0,
+  "seed": 331204,
+  "stable": 511,
+  "worlds": 164791
+}
