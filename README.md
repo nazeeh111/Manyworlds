@@ -4,22 +4,32 @@
 
 Manyworlds is an open-weight diagnostic model for trace windows. It names a service, then finds a smallest set of observations that changes its answer, certifies stability through a deletion budget, or explicitly returns unresolved. Each observation is one complete trace and the logs it links to.
 
-## Pre-collection record
+## One pair reverses the diagnosis
 
-This revision fixes the [evaluation plan](docs/plan.md), [trained model](weights/joint.json), [retention policy](otel/rule.json) and [content digests](data/freeze.json) before the later fault injection run. The [development results](weights/development.json) concern model selection. Held-out performance has yet to be measured at this revision.
+In [incident 0017](examples/README.md), **every one of the 48 single deletions leaves charge in front**. Exactly one of 1,128 pairs flips the answer to stock.
+
+| Traces removed | Charge score | Stock score | Winner |
+|---|---:|---:|---|
+| None | 1,296 | 434 | charge |
+| 9 | 850 | 434 | charge |
+| 10 | 864 | 434 | charge |
+| Both | 418 | 434 | stock |
+
+The [score table](examples/worlds.csv) contains fresh inference on every surviving set. The [six-trace archive](examples/retained.json) preserves all those winning labels. The full incident occupied 104,669 OTLP body bytes. Its archive occupied 13,088 bytes.
+
+[The pre-collection commit](https://github.com/nazeeh111/Manyworlds/commit/6096d45c16eb06ff08a998062d37e101f578fa43) pins the [plan](docs/plan.md), [weights](weights/joint.json) and [retention rule](otel/rule.json). The [later run](results/data.json) collected 384 incidents on a local fault-injection workload. The aggregate comparison is in progress at this revision.
 
 ## Try it
 
 From this directory, use Python 3.12. The deployed model, auditor and standalone checker use the standard library.
 
 ```sh
-python3 -c 'from experiments.io import stream,write; write("incident.json",next(stream("data","dev"))[1])'
-python3 -m manyworlds audit incident.json --budget 2 --out proof.json
-python3 checker.py weights/joint.json incident.json proof.json --budget 2
-python3 -m experiments.freeze --before-test
+python3 -m manyworlds audit examples/incident.json --budget 2
+python3 checker.py weights/joint.json examples/incident.json examples/flip.json --budget 2
+python3 -m experiments.freeze
 ```
 
-The first development incident predicts stock and is stable through two observations. [Read the plan](docs/plan.md) for the scope of this certificate. A stable wrong answer is a diagnostic failure.
+The checker verifies that no smaller deletion can flip the model and checks the witness against freshly encoded telemetry. [Read the proof](docs/verification.md) for the exact scope. A stable wrong answer is a diagnostic failure.
 
 ## What is here
 

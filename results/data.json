@@ -1,0 +1,89 @@
+{
+  "nonincident_reference": 384,
+  "reused_ids": 0,
+  "splits": {
+    "dev": {
+      "bytes": 15378651,
+      "counts": {
+        "ordinary.basket": 24,
+        "ordinary.catalog": 24,
+        "ordinary.charge": 24,
+        "ordinary.dispatch": 24,
+        "ordinary.quote": 24,
+        "ordinary.stock": 24
+      },
+      "first": 1798355088360472000,
+      "incidents": 144,
+      "last": 1798355149832844000,
+      "logs": 7868,
+      "manifest": "c8e82f176f0b9714ab173bce0644f5c2609dae530b5a7592c751851a5ebfe81e",
+      "modes": {
+        "ordinary.compute": 36,
+        "ordinary.reject": 36,
+        "ordinary.retry": 36,
+        "ordinary.wait": 36
+      },
+      "spans": 33322,
+      "traces": 6912
+    },
+    "test": {
+      "bytes": 39918537,
+      "counts": {
+        "ordinary.basket": 32,
+        "ordinary.catalog": 32,
+        "ordinary.charge": 32,
+        "ordinary.dispatch": 32,
+        "ordinary.quote": 32,
+        "ordinary.stock": 32,
+        "shift.basket": 32,
+        "shift.catalog": 32,
+        "shift.charge": 32,
+        "shift.dispatch": 32,
+        "shift.quote": 32,
+        "shift.stock": 32
+      },
+      "first": 1798357053600528000,
+      "incidents": 384,
+      "last": 1798357308095430000,
+      "logs": 20911,
+      "manifest": "f5a742add3ce0086029ec999902f981add337e5bc94879777d725313a15b8f4a",
+      "modes": {
+        "ordinary.compute": 48,
+        "ordinary.reject": 48,
+        "ordinary.retry": 48,
+        "ordinary.wait": 48,
+        "shift.reject": 48,
+        "shift.retry": 48,
+        "shift.scan": 48,
+        "shift.wait": 48
+      },
+      "spans": 86016,
+      "traces": 18432
+    },
+    "train": {
+      "bytes": 76858268,
+      "counts": {
+        "ordinary.basket": 120,
+        "ordinary.catalog": 120,
+        "ordinary.charge": 120,
+        "ordinary.dispatch": 120,
+        "ordinary.quote": 120,
+        "ordinary.stock": 120
+      },
+      "first": 1798354797372231000,
+      "incidents": 720,
+      "last": 1798355078915618000,
+      "logs": 39365,
+      "manifest": "dfce03edd1cebbec419c8279c229485a338daec6c37fd1035d1f6afbafb9dbae",
+      "modes": {
+        "ordinary.compute": 180,
+        "ordinary.reject": 180,
+        "ordinary.retry": 180,
+        "ordinary.wait": 180
+      },
+      "spans": 166496,
+      "traces": 34560
+    }
+  },
+  "unique_traces": 60288
+}

@@ -1,0 +1,23 @@
+{
+  "after_scores": null,
+  "budget": 1,
+  "delete": [],
+  "diagnosis": "charge",
+  "effective_budget": 1,
+  "floor": 850,
+  "format": "manyworlds-proof/1",
+  "input": "87791b483fbf4ab857d36c9a7d11f8afda2e7cf5f48bc81db16e2622352204d5",
+  "model": "535d28aee9f5e7f1b606813b3d48d0ec07234574c0dc51f2c111f65715a55f4e",
+  "new_diagnosis": null,
+  "scores": [
+    0,
+    0,
+    1296,
+    382,
+    362,
+    434
+  ],
+  "stable_through": 1,
+  "status": "stable",
+  "tight": []
+}

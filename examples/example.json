@@ -1,0 +1,39 @@
+{
+  "fresh_matrix_sha256": "8a6613d447089dc81eac6aa5cbb46ed82a870a96437b963f77a9ea860980aa1a",
+  "incident": "test-0017",
+  "positions_one_based": [
+    9,
+    10
+  ],
+  "retention": {
+    "active": [
+      "charge",
+      "stock"
+    ],
+    "budget": 2,
+    "bytes": 13088,
+    "equivalence": "diagnoses",
+    "input_bytes": 104669,
+    "model": "535d28aee9f5e7f1b606813b3d48d0ec07234574c0dc51f2c111f65715a55f4e",
+    "trace_ids": [
+      "19c60bac00ba212b3c17712cbc5b0856",
+      "5a5990151830e0bacc9c9b9ffd903517",
+      "107ff7740bd1b7b82959e4b0c39d9dac",
+      "9ddbf7bef404b34f81146f12e44e8cc1",
+      "45aa6c19caf621e0f2a2791f5308e7fb",
+      "e2841d9cd3f58a64bf78fed7c0472a96"
+    ],
+    "winner_floor": 418
+  },
+  "truth": {
+    "injected_indices": [
+      7,
+      8,
+      9
+    ],
+    "service": "charge",
+    "shift": false,
+    "type": "compute"
+  },
+  "worlds_checked": 1177
+}
