@@ -4,7 +4,7 @@
 
 Manyworlds is an open-weight service classifier with an exact deletion auditor. It finds a smallest set of traces that changes its answer, proves stability through a requested budget, or returns **unresolved**. One observation is a whole trace and its linked logs.
 
-[**Open the interactive replay**](https://nazeeh111.github.io/Manyworlds/) · [Weights](weights/README.md) · [Results](docs/results.md) · [Proof](docs/verification.md) · [Reproduce](docs/reproduce.md)
+[**Open the interactive replay**](https://nazeeh111.github.io/Manyworlds/) · [Download](https://github.com/nazeeh111/Manyworlds/releases/latest) · [Weights](weights/README.md) · [Results](docs/results.md) · [Proof](docs/verification.md) · [Reproduce](docs/reproduce.md)
 
 [![Charge scores 1296, 850, 864, and 418 for the full incident, removing trace 9, removing trace 10, and removing both. Only the last falls below stock at 434.](docs/incident.svg)](https://nazeeh111.github.io/Manyworlds/)
 
@@ -38,7 +38,7 @@ We froze [the trained model and evaluation plan](https://github.com/nazeeh111/Ma
 | Uniform, 20% cap | 19.13% | 230 | 51 | 7 |
 | Head, 20% probability | 20.29% | 236 | 49 | 9 |
 
-**Stable errors count as failures.** Try the stable error shortcut in the replay. On incident 0202 the model consistently blamed quote when the fault was in charge.
+**Stable errors count as failures.** Replay [the stable error](https://nazeeh111.github.io/Manyworlds/#test-0202). On incident 0202 the model consistently blamed quote when the fault was in charge.
 
 The exact archive preserved every winning label through two deletions and used **8,005,263 of 39,918,537 bytes**. Its per-incident size varies. A hard cap gives up that guarantee. Both window policies inspect the full incident before choosing what to store. [The full comparison](docs/results.md) includes the tested native [OpenTelemetry rule](otel/README.md), UniSage adaptations, timing boundaries and negative results.
 
@@ -49,7 +49,7 @@ The exact archive preserved every winning label through two deletions and used *
 3. **Join equivalent paths.** The [general auditor](manyworlds/audit.py) merges deletion paths with identical future options. For pairs, [four interaction groups](manyworlds/pairs.py) suffice. The [checker](checker.py) uses a different threshold optimization.
 4. **Keep the backup evidence.** Retain the traces needed by every service still capable of winning. [The retention theorem](docs/verification.md#a-lossless-retention-theorem) explains why any allowed removal produces the same diagnosis in the exact archive.
 
-On encoded full windows, the bounded group kernel took a median **2.66 µs**, compared with **16.98 µs** for an optimized batch and **2.71 µs** for early exit given the same bound. These timings exclude ingestion and proof serialization. Selection increased median collection-plus-replay cost for a single pass. [Research and alternatives](docs/research.md) · [All measurements](results/README.md)
+On encoded full windows, the bounded group kernel took a median **2.66 µs**, compared with **16.98 µs** for an optimized batch and **2.71 µs** for early exit given the same bound. These timings exclude ingestion and proof serialization. Selection increased median collection-plus-replay cost for a single pass. [Research and alternatives](docs/research.md) · [Explore the measurements](https://nazeeh111.github.io/Manyworlds/#results) · [Evidence index](results/README.md)
 
 ## Scope
 
