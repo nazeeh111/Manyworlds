@@ -1,0 +1,18 @@
+{
+  "batch": 48,
+  "binary": "659ab6e089f23835c2ebe4f3ddeb9377256e651374c2fde1eddb838d9ddf1f29",
+  "capture": "8be219361d8c5edefa495e4fc37e75e2a0680e8852071027ee532e0ec1d1f930",
+  "config": "8a9b7009cc0c0bbc9aa74c021d9d1ea5ea70b24f764e678cec563dc8e1c64f91",
+  "keep_sha256": "37d7b35b805b11039d07d36d04c4ad79ccd137259825304a1b7c90e44b20988c",
+  "rule": "904f0625716f5c77b4e231abdd5bb22351e35c506bbca9bca4cc857c4ea288f6",
+  "totals": {
+    "logs": 10545,
+    "mismatches": 0,
+    "observations": 36864,
+    "spans": 33050,
+    "staged": 41716,
+    "traces": 6774
+  },
+  "version": "otelcol-contrib version 0.167.0",
+  "windows": 768
+}

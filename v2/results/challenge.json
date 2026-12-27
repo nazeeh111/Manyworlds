@@ -1,0 +1,55 @@
+{
+  "archive_bytes": 9150196,
+  "archive_label_mismatches": 0,
+  "bound": 529,
+  "checker": {
+    "threshold": 768
+  },
+  "correct": 705,
+  "depth4": {
+    "1": 125,
+    "2": 114,
+    "3": 116,
+    "4": 110,
+    "stable": 303
+  },
+  "first_stable_correct": "test-0000",
+  "fresh_survivors": 41619456,
+  "largest_search_case": "test-0230",
+  "largest_search_nodes": 1723,
+  "mismatched_scores": 0,
+  "obstructions": 40859,
+  "one": 125,
+  "optimal": 768,
+  "pairs": 866304,
+  "pairs_reversed": 17141,
+  "receipt_bytes": 1303805,
+  "rejoins": 4,
+  "retained": 4084,
+  "retained_survivors": 69919,
+  "retained_worlds": 14746,
+  "scores_compared": 5423616,
+  "search": 5,
+  "singles": 36864,
+  "singles_reversed": 376,
+  "stable": 529,
+  "stable_correct": 524,
+  "stable_error_cases": [
+    "test-0390",
+    "test-0564",
+    "test-0586",
+    "test-0698",
+    "test-0736"
+  ],
+  "stable_wrong": 5,
+  "states": 20,
+  "two": 114,
+  "unique_correct_pairs": [
+    "test-0200",
+    "test-0335",
+    "test-0613"
+  ],
+  "windows": 768,
+  "witness": 234,
+  "worlds": 903936
+}

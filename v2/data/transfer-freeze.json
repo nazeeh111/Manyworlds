@@ -1,0 +1,20 @@
+{
+  "episodes": 49,
+  "files": {
+    "docs/transfer-v2.md": "873ae769773fb92fa2aa345ce01a7212ccf9bc542132bee522a43e05bba5e7fb",
+    "manyworlds/model.py": "9573376af18c2de678214110d35c785aa829b255ced86798df781bd6985825f7",
+    "manyworlds/v2/audit.py": "26ad16679eadf9e01023c5010d2a4272ed357286fca64096bca88b231c49fcf7",
+    "manyworlds/v2/model.py": "1d1a23d9176efc169bcc38a21254e6da8080f4d4cc6a8d7599293ad033cde223",
+    "round2/fit_transfer.py": "760975b45efd7760326a8ee83d638de05da17858990f65810e29a5fabd64d2e8",
+    "round2/lock_transfer.py": "d296679612bec4120fcc16e43ff49be198bc4c8c7cdf7abfd2d53758af4d042d",
+    "round2/nezha_features.py": "6a61949084367f9d6ea0dd7d1cf5560d5560e7963e5500e77250c37c83588d85",
+    "round2/nezha_source.py": "4b45f93ef49a420a62ea44483242fa7f94d3a81ec35e4c27a082180de872a1c1",
+    "round2/transfer.py": "47a7adec2d3463e282771d11b58ae3ef47f0724ab7138433981c0ff296fc0487",
+    "v2/data/nezha-early.json.gz": "f30e34d445a8f32f12de6eaa953a26dd55f7523ca23826da9f47992b1530d9bd",
+    "v2/data/nezha.lock.json": "90ec569f0241e3cca2e13957e5b9fcdf7765b1e366aa35d422900593dc611680",
+    "v2/results/nezha-early.json": "7016d447f7964ae20506e37e61a4dc8838abef5b308dbb7a563b3a341e90a1b8",
+    "v2/weights/joint.json": "caf21ec8b5c0add756fd59e79dff5fc6459bfea3f8313a9c095b1599b098d827",
+    "v2/weights/transfer.json": "413c6202b65e3a298cd684dc5bb0064d82bae87e34cae7500e15c5b440e4a8c8"
+  },
+  "time_ns": 1798382625430323000
+}
