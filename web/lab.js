@@ -1,6 +1,6 @@
 "use strict";
 const get=id=>document.getElementById(id);
-const {model,cases,stats,results,example,outcomes}=JSON.parse(get("capture").textContent);
+const {model,cases,stats,results,example,outcomes,selections}=JSON.parse(get("capture").textContent);
 const {winner,insist,equal}=Evidence,names=model.services;
 const fmt=x=>x.toLocaleString("en-US"),pad=i=>String(i+1).padStart(2,"0");
 const pct=(x,n)=>(100*x/n).toFixed(1)+"%";
@@ -15,6 +15,7 @@ const firstStable=cases.findIndex(c=>c.key===stats.first_stable_correct);
 const n=48,maskKey=d=>d.length===2?d[1]*n+d[0]:d.length?d[0]*(n+1):-1;
 const fact=(a,b)=>'<div class="metric"><span>'+a+'</span><strong>'+b+'</strong></div>';
 let current,index,engine,lead,base,keep,deleted=[],archived=false,view="",grid=new Map(),focus=-1,hover=null,cap="20";
+let inspected=null,requestedPolicy=null;
 const map=get("matrix"),ctx=map.getContext("2d"),origin=32,step=10;
 const option=(select,value,label)=>select.add(new Option(label,String(value)));
 for(const [i,c] of cases.entries()){
@@ -47,6 +48,16 @@ function navigate(){
     location.replace("v1.html"+hash);return;
   }
   const m=hash.match(/^#(case|archive|proof)\/(\d{4})$/);
+  const link=hash.match(/^#results\/([a-z0-9_]+)\/(\d{4})$/);
+  if(link&&Object.hasOwn(selections,link[1])&&cases[+link[2]]){
+    requestedPolicy=link[1];
+    inspected=+link[2];
+    cap=requestedPolicy.match(/_(equal|10|20|30)$/)?.[1]||"20";
+    get("traffic").value="all";
+    show("results",inspected);
+    get("comparison").scrollIntoView({block:"center"});
+    return;
+  }
   if(hash==="#results")show("results",index??exampleIndex);
   else if(m&&cases[+m[2]])show(m[1],+m[2]);
   else show("case",exampleIndex);
@@ -318,9 +329,10 @@ function compare(){
     return '<tr class="'+(highlight?"highlight":"")+'"><td>'+name+'</td>'+
       fields.map(([label,val])=>'<td data-label="'+label+'">'+val+'</td>').join("")+'</tr>';
   }).join("");
-  const chosen=get("policy").value;
+  const chosen=requestedPolicy||get("policy").value||"mw_20";
+  requestedPolicy=null;
   get("policy").replaceChildren();
-  for(const [key,title] of keys)option(get("policy"),key,title);
+  for(const [key,title] of keys)option(get("policy"),key,policyTitle(key,title));
   const prefix=chosen.replace(/_(equal|10|20|30)$/,"");
   if(keys.some(([k])=>k===chosen))get("policy").value=chosen;
   else if(keys.some(([k])=>k===prefix+"_"+cap))get("policy").value=prefix+"_"+cap;
@@ -340,24 +352,79 @@ function compare(){
   }
 }
 const stateLabel=["correct, reversible","stable correct","failure, reversible","stable failure"];
+function policyTitle(key,title){
+  if(!/_(10|20|30|equal)$/.test(key))return title;
+  return title+" · "+(cap==="equal"?"matched bytes":cap+"%");
+}
+function inspectCase(i,bringIntoView=false){
+  inspected=i;
+  const select=get("policy"),key=select.value,q=cases[i],scores=Evidence.plan(model,q.records).scores;
+  const z=Evidence.inspect(q,scores,selections[key],i);
+  const expected=+outcomes[key][i],correct=z.base[z.label]>0&&names[z.label]===q.truth;
+  insist((correct?0:2)+(z.depth===3?1:0)===expected,"Retained outcome differs");
+  const original=scores(),total=q.records.reduce((s,r)=>s+r[3],0);
+  const selected=get("atlas").querySelector('[data-case="'+i+'"]');
+  const old=get("atlas").querySelector('[aria-pressed="true"]');
+  if(old)pin(old,false);
+  const stop=get("atlas").querySelector('[tabindex="0"]');
+  if(stop)stop.tabIndex=-1;
+  pin(selected,true);selected.tabIndex=0;
+  get("comparisonTitle").textContent="Incident "+q.key.slice(5)+" · Injected fault in "+q.truth;
+  get("inspectFull").href=route("case",i);
+  get("inspectFull").onclick=e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();go("case",i)}};
+  function column(id,title,values,count,bytes,bin){
+    const w=winner(values),unit=get(id);
+    unit.dataset.failure=String(bin>=2);
+    const verdict=values[w]===0?"No positive evidence":names[w]+" · "+fmt(values[w])+" points";
+    unit.innerHTML="<span>"+title+"</span><strong>"+verdict+"</strong><span>"+count+
+      " traces · "+fmt(bytes)+" bytes · "+stateLabel[bin]+"</span>";
+  }
+  column("originalReport","Full telemetry",original,n,total,+outcomes.full[i]);
+  column("retainedReport",select.selectedOptions[0].textContent,z.base,z.keep.size,z.bytes,expected);
+  const changed=z.changes.reduce((a,b)=>a+b);
+  let note="All 1,177 labels agree across the original window and its single and double deletions.";
+  if(changed){
+    const {d,a,b}=z.first;
+    const where=d.length?"after removing "+(d.length===1?"trace ":"traces ")+d.map(pad).join(" and "):"before any deletion";
+    note=fmt(changed)+" of 1,177 labels differ. The first difference is "+where+
+      ". Full telemetry gives "+names[a]+" and the selected policy gives "+names[b]+".";
+  }
+  if(expected===3&&outcomes.full[i]!=="3")note+=" Retention introduced a stable failure.";
+  if(!z.base[z.label])note+=" The tie rule selects "+names[z.label]+" at zero points. It earns no credit.";
+  get("comparisonNote").textContent=note;
+  get("retainedTitle").textContent="Retained trace numbers ("+z.keep.size+")";
+  get("retainedNumbers").textContent=Array.from(z.keep,pad).join(" · ")||"None";
+  if(bringIntoView){
+    try{history.replaceState(null,"","#results/"+key+"/"+q.key.slice(5))}catch{}
+    get("comparison").scrollIntoView({block:"nearest"});
+  }
+}
 function atlas(){
   const split=get("traffic").value,policy=get("policy").value,bins=outcomes[policy];
   const report=results[split].methods[policy];
   const order=cases.map((_,i)=>i).filter(i=>split==="all"||cases[i].group===split);
   const area=get("atlas");
+  const introduced=order.filter(i=>bins[i]==="3"&&outcomes.full[i]!=="3");
   get("atlasNote").textContent=fmt(report.correct)+" correct · "+fmt(report.stable_wrong)+
-    " stable failures. Select a mark to open the full incident.";
-  area.innerHTML=order.map((i,j)=>{
+    " stable failures · "+introduced.length+" new relative to full telemetry. Select any mark to compare.";
+  get("nextFailure").hidden=!introduced.length;
+  get("nextFailure").textContent=introduced.length===1?"Show new stable failure":"Next new stable failure";
+  get("nextFailure").onclick=()=>inspectCase(introduced.find(i=>i>inspected)??introduced[0],true);
+  area.innerHTML=order.map(i=>{
     const label=cases[i].key.slice(5)+" · "+groupName[cases[i].group]+" · "+stateLabel[+bins[i]];
-    return '<button aria-label="Incident '+label+'" title="'+label+'" tabindex="'+(j?-1:0)+
-      '" data-case="'+i+'"><b class="dot d'+bins[i]+'"></b></button>';
+    return '<button aria-label="Incident '+label+'" title="'+label+'" tabindex="-1" aria-pressed="false"'+
+      ' data-case="'+i+'"><b class="dot d'+bins[i]+'"></b></button>';
   }).join("");
   get("atlasHover").textContent="Original collection order · One mark per incident";
+  inspectCase(order.includes(inspected)?inspected:order.includes(index)?index:order[0]);
+  if(location.hash.startsWith("#results/")){
+    try{history.replaceState(null,"","#results/"+policy+"/"+cases[inspected].key.slice(5))}catch{}
+  }
 }
 get("policy").onchange=atlas;
 get("atlas").onclick=e=>{
   const b=e.target.closest("button");
-  if(b)go("case",+b.dataset.case);
+  if(b)inspectCase(+b.dataset.case,true);
 };
 get("atlas").onmouseover=get("atlas").onfocusin=e=>{
   const b=e.target.closest("button");

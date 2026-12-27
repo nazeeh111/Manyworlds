@@ -40,14 +40,27 @@ if(!cached){
   assert.equal(obj.results.all.bytes,total);
   assert.deepEqual(obj.stats,check);
   const trials=zlib.gunzipSync(fs.readFileSync("v2/results/trials.jsonl.gz")).toString().trim().split("\n").map(line=>JSON.parse(line));
+  const plans=obj.cases.map(q=>Lab.plan(obj.model,q.records));
+  assert.deepEqual(Object.keys(obj.selections).sort(),Object.keys(obj.results.all.methods).sort());
+  assert.deepEqual(Object.keys(obj.outcomes).sort(),Object.keys(obj.selections).sort());
   for(const [method,tape] of Object.entries(obj.outcomes)){
     assert.equal(tape.length,768);
+    assert.equal(obj.selections[method].length,12*768);
     trials.forEach((r,i)=>{
       assert.equal(r.id,obj.cases[i].key);
       const q=r.methods[method];
       assert.equal(+tape[i],(q.correct?0:2)+(q.depth===3?1:0));
+      const z=Lab.inspect(obj.cases[i],plans[i].scores,obj.selections[method],i);
+      assert.deepEqual([...z.keep],q.keep);
+      assert.deepEqual(z.base,q.scores);
+      assert.equal(obj.model.services[z.label],q.label);
+      assert.equal(z.bytes,q.bytes);
+      assert.equal(z.depth,q.depth);
+      assert.deepEqual(z.changes,q.disagreements);
+      assert.equal(z.first!==null,q.disagreements.some(Boolean));
     });
   }
+  console.log("Retention policies checked:",Object.keys(obj.selections).length*768*1177,"states");
   const stats=JSON.parse(fs.readFileSync("v2/results/summary.json"));
   for(const [key,part] of Object.entries(obj.results)){
     const block=key==="all"?stats:stats.by_stratum[key];

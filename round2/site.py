@@ -72,13 +72,20 @@ def render(data,path):
     # A single digit identifies the correctness × stability outcome. The
     # public per-window records remain the source of every displayed count.
     outcomes={key:[] for key in report["methods"]}
+    selections={key:[] for key in outcomes}
     for entry,result in zip(data["cases"],archived(DEST,"trials"),strict=True):
         if result["id"]!=entry["key"]:
             raise ValueError("wrong trial order")
         for key,r in result["methods"].items():
             outcomes[key].append("3" if r["stable_wrong"] else "2" if not r["correct"] else
                                  "1" if r["stable_correct"] else "0")
+            # Exactly 48 observations, bit i corresponds to original trace i.
+            keep=r["keep"]
+            if keep!=sorted(set(keep)) or any(i<0 or i>=48 for i in keep):
+                raise ValueError("invalid trial selection")
+            selections[key].append(f"{sum(1<<i for i in keep):012x}")
     data["outcomes"]={k:"".join(a) for k,a in outcomes.items()}
+    data["selections"]={k:"".join(a) for k,a in selections.items()}
     payload=json.dumps(data,separators=(",",":"),ensure_ascii=False).replace("<",r"\u003c")
     page=Path("web/lab.html").read_text()
     for marker,content in [

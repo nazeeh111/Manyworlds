@@ -134,9 +134,20 @@
   <section class="panel atlas">
    <div class="flex"><h2>Every incident</h2><label>Policy <select id="policy"></select></label></div>
    <p id="atlasNote"></p>
-   <div id="atlas" aria-label="Incident outcomes. Use arrow keys to move and Enter to open the full replay."></div>
+   <div id="atlas" aria-label="Incident outcomes. Use arrow keys to move and Enter to compare the selected policy with full telemetry."></div>
    <div class="legend"><span><b class="dot d1"></b>Stable correct</span><span><b class="dot d0"></b>Correct, reversible</span><span><b class="dot d2"></b>Failure</span><span><b class="dot d3"></b>Stable failure</span></div>
    <div id="atlasHover" role="status"></div>
+   <section id="comparison" aria-labelledby="comparisonTitle">
+    <div class="flex">
+     <h2 id="comparisonTitle"></h2>
+     <div class="links"><button id="nextFailure">Next new stable failure</button><a id="inspectFull">Open full replay →</a></div>
+    </div>
+    <div class="comparison" aria-live="polite">
+     <div id="originalReport"></div><div id="retainedReport"></div>
+    </div>
+    <p id="comparisonNote"></p>
+    <details id="retainedDetails"><summary id="retainedTitle"></summary><p id="retainedNumbers"></p></details>
+   </section>
   </section>
   <div class="columns notes">
    <section class="panel"><h2>What training changed</h2><div id="models"></div><p>All four models saw identical full incidents. ERM used accuracy-only training. The pooled model used one channel.</p></section>

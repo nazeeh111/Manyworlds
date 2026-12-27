@@ -77,6 +77,28 @@ const Evidence=(()=>{
     });
     return {values,one,pairs};
   }
+  // A 12-digit hex word records which of 48 original trace positions survived.
+  // Use BigInt because bitwise operators on JS numbers truncate to 32 bits.
+  function inspect(data,scores,tape,i){
+    const word=tape.slice(12*i,12*i+12);
+    insist(/^[0-9a-f]{12}$/.test(word)&&data.records.length===48,"Bad policy mask");
+    const bits=BigInt("0x"+word),keep=new Set();
+    let bytes=0;
+    data.records.forEach((r,j)=>{
+      if(bits&(1n<<BigInt(j))){keep.add(j);bytes+=r[3]}
+    });
+    const base=scores([],keep),label=winner(base),changes=[0,0,0];
+    let depth=3,first=null;
+    eachMask(48,d=>{
+      const a=winner(scores(d)),b=winner(scores(d,keep));
+      if(a!==b){
+        changes[d.length]++;
+        if(!first)first={d,a,b};
+      }
+      if(b!==label)depth=Math.min(depth,d.length);
+    });
+    return {keep,bytes,base,label,depth,first,changes};
+  }
   function receipt(data,scores){
     const {records,receipt:q}=data;
     const n=records.length,bits=Array.from({length:n},(_,i)=>1n<<BigInt(i));
@@ -106,6 +128,6 @@ const Evidence=(()=>{
     insist(min(edges)===cost,"Insufficient lower bound");
     return edges.length;
   }
-  return {encode,plan,matrix,fresh,receipt,eachMask,winner,equal,insist};
+  return {encode,plan,matrix,fresh,inspect,receipt,eachMask,winner,equal,insist};
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=Evidence;
