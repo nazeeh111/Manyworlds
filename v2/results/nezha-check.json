@@ -1,0 +1,452 @@
+{
+  "episodes": [
+    {
+      "id": "2022-08-23-01",
+      "one": 0,
+      "pairs": 58996,
+      "singles": 344,
+      "two": 1,
+      "values": 593410,
+      "worlds": 59341
+    },
+    {
+      "id": "2022-08-23-02",
+      "one": 0,
+      "pairs": 143916,
+      "singles": 537,
+      "two": 0,
+      "values": 1444540,
+      "worlds": 144454
+    },
+    {
+      "id": "2022-08-23-03",
+      "one": 0,
+      "pairs": 74691,
+      "singles": 387,
+      "two": 0,
+      "values": 750790,
+      "worlds": 75079
+    },
+    {
+      "id": "2022-08-23-04",
+      "one": 0,
+      "pairs": 128778,
+      "singles": 508,
+      "two": 0,
+      "values": 1292870,
+      "worlds": 129287
+    },
+    {
+      "id": "2022-08-23-05",
+      "one": 0,
+      "pairs": 114003,
+      "singles": 478,
+      "two": 0,
+      "values": 1144820,
+      "worlds": 114482
+    },
+    {
+      "id": "2022-08-23-06",
+      "one": 0,
+      "pairs": 135981,
+      "singles": 522,
+      "two": 0,
+      "values": 1365040,
+      "worlds": 136504
+    },
+    {
+      "id": "2022-08-23-07",
+      "one": 0,
+      "pairs": 128271,
+      "singles": 507,
+      "two": 0,
+      "values": 1287790,
+      "worlds": 128779
+    },
+    {
+      "id": "2022-08-23-08",
+      "one": 0,
+      "pairs": 133386,
+      "singles": 517,
+      "two": 0,
+      "values": 1339040,
+      "worlds": 133904
+    },
+    {
+      "id": "2022-08-23-09",
+      "one": 0,
+      "pairs": 127765,
+      "singles": 506,
+      "two": 0,
+      "values": 1282720,
+      "worlds": 128272
+    },
+    {
+      "id": "2022-08-23-10",
+      "one": 0,
+      "pairs": 153735,
+      "singles": 555,
+      "two": 0,
+      "values": 1542910,
+      "worlds": 154291
+    },
+    {
+      "id": "2022-08-23-11",
+      "one": 0,
+      "pairs": 12880,
+      "singles": 161,
+      "two": 0,
+      "values": 130420,
+      "worlds": 13042
+    },
+    {
+      "id": "2022-08-23-12",
+      "one": 1,
+      "pairs": 56280,
+      "singles": 336,
+      "two": 335,
+      "values": 566170,
+      "worlds": 56617
+    },
+    {
+      "id": "2022-08-23-13",
+      "one": 0,
+      "pairs": 129795,
+      "singles": 510,
+      "two": 0,
+      "values": 1303060,
+      "worlds": 130306
+    },
+    {
+      "id": "2022-08-23-14",
+      "one": 0,
+      "pairs": 133386,
+      "singles": 517,
+      "two": 0,
+      "values": 1339040,
+      "worlds": 133904
+    },
+    {
+      "id": "2022-08-23-15",
+      "one": 0,
+      "pairs": 142845,
+      "singles": 535,
+      "two": 0,
+      "values": 1433810,
+      "worlds": 143381
+    },
+    {
+      "id": "2022-08-23-16",
+      "one": 0,
+      "pairs": 113050,
+      "singles": 476,
+      "two": 0,
+      "values": 1135270,
+      "worlds": 113527
+    },
+    {
+      "id": "2022-08-23-17",
+      "one": 0,
+      "pairs": 132870,
+      "singles": 516,
+      "two": 0,
+      "values": 1333870,
+      "worlds": 133387
+    },
+    {
+      "id": "2022-08-23-18",
+      "one": 0,
+      "pairs": 94395,
+      "singles": 435,
+      "two": 0,
+      "values": 948310,
+      "worlds": 94831
+    },
+    {
+      "id": "2022-08-23-19",
+      "one": 0,
+      "pairs": 121278,
+      "singles": 493,
+      "two": 0,
+      "values": 1217720,
+      "worlds": 121772
+    },
+    {
+      "id": "2022-08-23-20",
+      "one": 0,
+      "pairs": 104653,
+      "singles": 458,
+      "two": 0,
+      "values": 1051120,
+      "worlds": 105112
+    },
+    {
+      "id": "2022-08-23-21",
+      "one": 0,
+      "pairs": 122265,
+      "singles": 495,
+      "two": 0,
+      "values": 1227610,
+      "worlds": 122761
+    },
+    {
+      "id": "2022-08-23-22",
+      "one": 4,
+      "pairs": 108811,
+      "singles": 467,
+      "two": 1858,
+      "values": 1092790,
+      "worlds": 109279
+    },
+    {
+      "id": "2022-08-23-23",
+      "one": 0,
+      "pairs": 84666,
+      "singles": 412,
+      "two": 0,
+      "values": 850790,
+      "worlds": 85079
+    },
+    {
+      "id": "2022-08-23-24",
+      "one": 0,
+      "pairs": 21945,
+      "singles": 210,
+      "two": 0,
+      "values": 221560,
+      "worlds": 22156
+    },
+    {
+      "id": "2022-08-23-25",
+      "one": 0,
+      "pairs": 115921,
+      "singles": 482,
+      "two": 0,
+      "values": 1164040,
+      "worlds": 116404
+    },
+    {
+      "id": "2022-08-23-26",
+      "one": 0,
+      "pairs": 124750,
+      "singles": 500,
+      "two": 0,
+      "values": 1252510,
+      "worlds": 125251
+    },
+    {
+      "id": "2022-08-23-27",
+      "one": 0,
+      "pairs": 130305,
+      "singles": 511,
+      "two": 0,
+      "values": 1308170,
+      "worlds": 130817
+    },
+    {
+      "id": "2022-08-23-28",
+      "one": 0,
+      "pairs": 107416,
+      "singles": 464,
+      "two": 0,
+      "values": 1078810,
+      "worlds": 107881
+    },
+    {
+      "id": "2022-08-23-29",
+      "one": 0,
+      "pairs": 153735,
+      "singles": 555,
+      "two": 0,
+      "values": 1542910,
+      "worlds": 154291
+    },
+    {
+      "id": "2022-08-23-30",
+      "one": 0,
+      "pairs": 134421,
+      "singles": 519,
+      "two": 0,
+      "values": 1349410,
+      "worlds": 134941
+    },
+    {
+      "id": "2022-08-23-31",
+      "one": 0,
+      "pairs": 108345,
+      "singles": 466,
+      "two": 0,
+      "values": 1088120,
+      "worlds": 108812
+    },
+    {
+      "id": "2022-08-23-32",
+      "one": 0,
+      "pairs": 128778,
+      "singles": 508,
+      "two": 0,
+      "values": 1292870,
+      "worlds": 129287
+    },
+    {
+      "id": "2023-01-30-01",
+      "one": 0,
+      "pairs": 780,
+      "singles": 40,
+      "two": 1,
+      "values": 22988,
+      "worlds": 821
+    },
+    {
+      "id": "2023-01-30-02",
+      "one": 0,
+      "pairs": 1225,
+      "singles": 50,
+      "two": 0,
+      "values": 35728,
+      "worlds": 1276
+    },
+    {
+      "id": "2023-01-30-03",
+      "one": 1,
+      "pairs": 1035,
+      "singles": 46,
+      "two": 45,
+      "values": 30296,
+      "worlds": 1082
+    },
+    {
+      "id": "2023-01-30-04",
+      "one": 0,
+      "pairs": 595,
+      "singles": 35,
+      "two": 0,
+      "values": 17668,
+      "worlds": 631
+    },
+    {
+      "id": "2023-01-30-05",
+      "one": 0,
+      "pairs": 1035,
+      "singles": 46,
+      "two": 0,
+      "values": 30296,
+      "worlds": 1082
+    },
+    {
+      "id": "2023-01-30-06",
+      "one": 2,
+      "pairs": 990,
+      "singles": 45,
+      "two": 86,
+      "values": 29008,
+      "worlds": 1036
+    },
+    {
+      "id": "2023-01-30-07",
+      "one": 5,
+      "pairs": 1485,
+      "singles": 55,
+      "two": 245,
+      "values": 43148,
+      "worlds": 1541
+    },
+    {
+      "id": "2023-01-30-08",
+      "one": 0,
+      "pairs": 1653,
+      "singles": 58,
+      "two": 0,
+      "values": 47936,
+      "worlds": 1712
+    },
+    {
+      "id": "2023-01-30-09",
+      "one": 0,
+      "pairs": 1711,
+      "singles": 59,
+      "two": 3,
+      "values": 49588,
+      "worlds": 1771
+    },
+    {
+      "id": "2023-01-30-10",
+      "one": 0,
+      "pairs": 1770,
+      "singles": 60,
+      "two": 0,
+      "values": 51268,
+      "worlds": 1831
+    },
+    {
+      "id": "2023-01-30-11",
+      "one": 5,
+      "pairs": 780,
+      "singles": 40,
+      "two": 180,
+      "values": 13957,
+      "worlds": 821
+    },
+    {
+      "id": "2023-01-30-12",
+      "one": 0,
+      "pairs": 1225,
+      "singles": 50,
+      "two": 0,
+      "values": 35728,
+      "worlds": 1276
+    },
+    {
+      "id": "2023-01-30-13",
+      "one": 0,
+      "pairs": 1128,
+      "singles": 48,
+      "two": 2,
+      "values": 32956,
+      "worlds": 1177
+    },
+    {
+      "id": "2023-01-30-14",
+      "one": 0,
+      "pairs": 861,
+      "singles": 42,
+      "two": 0,
+      "values": 25312,
+      "worlds": 904
+    },
+    {
+      "id": "2023-01-30-15",
+      "one": 0,
+      "pairs": 703,
+      "singles": 38,
+      "two": 0,
+      "values": 20776,
+      "worlds": 742
+    },
+    {
+      "id": "2023-01-30-16",
+      "one": 0,
+      "pairs": 1596,
+      "singles": 57,
+      "two": 0,
+      "values": 46312,
+      "worlds": 1654
+    },
+    {
+      "id": "2023-01-30-17",
+      "one": 0,
+      "pairs": 1378,
+      "singles": 53,
+      "two": 0,
+      "values": 40096,
+      "worlds": 1432
+    }
+  ],
+  "mismatches": 0,
+  "model": "413c6202b65e3a298cd684dc5bb0064d82bae87e34cae7500e15c5b440e4a8c8",
+  "pairs": 3602262,
+  "singles": 15709,
+  "source": "365d11a23e2c82b367a3a503fcc36c75165643a0e404c4f31c711730a01aba28",
+  "values": 36545371,
+  "worlds": 3618020
+}
