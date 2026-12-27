@@ -43,6 +43,8 @@ Verification times are median elapsed microseconds from encoded votes. Selection
 
 **Every stable mistake counts as a failure.** The full stream in [case 0390](https://nazeeh111.github.io/Manyworlds/#case/0390) led the model to blame quote. No permitted deletion fixed it. The injected fault was in dispatch.
 
+Retention itself can hide a mistake. In [case 0333 at 20%](https://nazeeh111.github.io/Manyworlds/#results/mw_20/0333), catalog was already wrong. Dropping trace 15 from the full stream revealed the correct answer, charge. The capped stream kept catalog first under every removal. In [case 0250 at 10%](https://nazeeh111.github.io/Manyworlds/#results/mw_10/0250), retention turned a correct diagnosis into a stable error.
+
 The minimum archives retained 9,150,196 of 79,316,384 OTLP body bytes. Every winning label survived the allowed deletions, even after **any subset of the discarded traces returned**. Keeping the optional price receipts adds 1,303,805 bytes, bringing the total to 13.18%. At a strict 20% cap the original diagnoses still matched, but 1,229 deletion outcomes changed. Both methods inspect the whole incident before discarding records.
 
 [Compare storage ceilings](https://nazeeh111.github.io/Manyworlds/#results) · [Download the measurements](v2/results/policies.csv) · [Inspect all five stable failures](v2/results/challenge.json)
@@ -59,6 +61,6 @@ V2 got **26 more diagnoses right than v1** on the same 768 windows. Compared wit
 
 A [separate retrospective test](docs/transfer-results.md) used 49 later Online Boutique and TrainTicket incidents from Nezha. A separately fitted readout got 34 right and made seven stable mistakes. The frozen Relay table with a fixed mapping got 33 right. The limited transfer and failure cases matter when considering deployment. This release predicts one service from a fixed roster and has no healthy class.
 
-[Research and alternatives](docs/research-v2.md) · [Data and provenance](v2/data/README.md) · [Evidence index](v2/results/README.md) · [Version 1 replay](https://nazeeh111.github.io/Manyworlds/v1.html) · [Original release](https://github.com/nazeeh111/Manyworlds/tree/v1.0.0)
+[Research and alternatives](docs/research-v2.md) · [Data and provenance](v2/data/README.md) · [Evidence index](v2/results/README.md) · [Release checks](reviews/v2-release.md) · [Version 1 replay](https://nazeeh111.github.io/Manyworlds/v1.html) · [Original release](https://github.com/nazeeh111/Manyworlds/tree/v1.0.0)
 
 Original code, weights and Relay captures use the [MIT license](LICENSE). [Nezha](v2/data/NEZHA-LICENSE), [RCAEval](data/RCALICENSE) and [Public Sans](web/assets/OFL.txt) retain their notices. The [UniSage adapter](experiments/unisage.py) loads pinned upstream code separately.

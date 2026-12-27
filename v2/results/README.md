@@ -21,9 +21,12 @@ Each gzip log is one JSON object per line. The `depth` field in timed policy rec
 
 ## Additional checks and experiments
 
+The policy check counts a new stable failure when full telemetry was either correct or reversible and the retained diagnosis became stable and wrong. A case counted as `stable_wrong_lost` no longer has a stable wrong answer. It might still have a reversible wrong answer. Local masks count distinct removals within each kept set. Original masks also include requests to delete observations that were already discarded.
+
 | File | Contents |
 |---|---|
 | [stress.json](stress.json) | Five C++ methods against explicit scores on 2,500 generated small and boundary cases |
+| [policy-check.json](policy-check.json) | Raw replay of the 20 retained inputs per incident, projected score coverage and transitions into stable failure |
 | [smt.jsonl.gz](smt.jsonl.gz) | Independent Z3 query fingerprints, solver version and individual verdicts |
 | [controls.json](controls.json) | Exploratory hand-built alarm counts, longest worker and route-frequency controls |
 | [cpu.json](cpu.json) | Balanced thread-CPU measurements on all full and minimum archives |

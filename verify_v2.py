@@ -112,6 +112,33 @@ def full(m,model,start,step):
     print("Raw inputs, diagnosis and archive proofs, solver inputs, and policy decisions passed.",flush=True)
 
 
+def policy_summary():
+    """Check both per-policy totals and transitions into stable failure."""
+    from collections import Counter
+    from round2.records import METHODS
+    report=read(DEST/"policy-check.json")
+    ensure(report["model"]==sha(WEIGHTS) and report["trials"]==sha(DEST/"trials.jsonl.gz")
+           and report["score_mismatches"]==0, "policy input binding")
+    totals={k:Counter() for k in METHODS}
+    for trial in archived(DEST,"trials"):
+        base=trial["methods"]["full"]
+        for name,r in trial["methods"].items():
+            n=len(r["keep"])
+            # An observation survives the local masks drawn from the other n−1 positions.
+            fail=r["stable_wrong"]
+            totals[name].update(cases=1, bytes=r["bytes"], local_masks=1+n*(n+1)//2,
+                                fresh_survivors=n*(1+(n-1)*n//2), original_masks=1177, scores=7062,
+                                correct=int(r["correct"]), stable_correct=int(r["stable_correct"]),
+                                stable_wrong=int(fail), new_stable_wrong=int(fail and not base["stable_wrong"]),
+                                correct_to_stable_wrong=int(fail and base["correct"]),
+                                stable_wrong_lost=int(base["stable_wrong"] and not fail),
+                                changed_labels=sum(r["disagreements"]), unsupported=int(not r["positive"]))
+    ensure(report["methods"]=={k:dict(v) for k,v in totals.items()}, "policy outcomes")
+    ensure(report["totals"]=={k:sum(t[k] for t in totals.values()) for k in
+                             ("local_masks","fresh_survivors","original_masks","scores")}, "policy coverage")
+    print("All policy outcomes and transitions into stable failure reconcile.",flush=True)
+
+
 def supplements():
     """Reconcile the post-trial reports with their own per-incident rows."""
     from round2.records import ids
@@ -181,11 +208,15 @@ def main():
     model=Model.read(WEIGHTS)
     m=read(WEIGHTS)
     example(m,model)
+    policy_summary()
     supplements()
     report=aggregate(DEST)
     ensure(report==read(DEST/"summary.json"),"reported numbers differ from the 768 trial records")
     with (DEST/"policies.csv").open() as f:
         table=list(csv.DictReader(f))
+    expected_rows={(k,p) for k in ["all",*report["by_stratum"]] for p in report["methods"]}
+    ensure({(r["stratum"],r["method"]) for r in table}==expected_rows and len(table)==len(expected_rows),
+           "duplicate or missing CSV policy")
     for row in table:
         group=report if row["stratum"]=="all" else report["by_stratum"][row["stratum"]]
         p=group["methods"][row["method"]]
@@ -194,7 +225,6 @@ def main():
                 continue
             expected=p["us"][k.removesuffix("_median_us")]["p50"] if k.endswith("_median_us") else p[k]
             ensure(str(expected)==val,"incorrect CSV cell")
-    ensure(len(table)==5*len(report["methods"]),"CSV coverage")
     print("All 768 recorded outcomes, caps, stable failures and cost summaries reconcile.",flush=True)
     if a.full:
         full(m,model,a.start,a.step)

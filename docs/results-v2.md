@@ -108,6 +108,28 @@ A 20% cap had room for the minimum archive in 739 windows. In 23 more it certifi
 
 At the same 20% ceiling the Manyworlds selector gained 217 correct diagnoses relative to the UniSage adapter and lost 21. The paired difference was 25.52 percentage points, with a nominal interval of 22.02–29.02. Against error-first tail sampling, the gain was 23.57 points with a nominal interval of 19.99–27.15. The matched rows give other rankers the actual minimum-archive price **for each incident**. Whole-trace packing can underspend that ceiling.
 
+### Which mistakes did retention make stable?
+
+Compare each incident with its own full stream. A **new stable failure** is a wrong or unsupported diagnosis that was not already a stable failure with full evidence. It includes an existing mistake that can no longer be overturned by dropping up to two observations. The last column isolates cases that started out correct. Every failure counts, including zero-score ties.
+
+| Policy | Stable failures | Already stable failures | New stable failures | Correct became stable failures |
+| --- | ---: | ---: | ---: | ---: |
+| Minimum archive | 5 | 5 | 0 | 0 |
+| Manyworlds 10% | 24 | 5 | 19 | 1 |
+| Manyworlds 20% | 7 | 5 | 2 | 0 |
+| Manyworlds 30% | 5 | 5 | 0 | 0 |
+| Error first 20% | 8 | 1 | 7 | 7 |
+| Uniform 20% | 32 | 0 | 32 | 31 |
+| UniSage adapter 20% | 11 | 1 | 10 | 7 |
+
+The 20% cap changed neither of the two original diagnoses in [0333](https://nazeeh111.github.io/Manyworlds/#results/mw_20/0333) and [0384](https://nazeeh111.github.io/Manyworlds/#results/mw_20/0384). Both were wrong. In each window, five singles and 200 pairs could previously reverse the answer. None could after retention. In 0333 the first disagreement occurs on trace 15. Removing it from the full input gives charge, the injected service. The capped input still gives catalog. The cheapest archive with the restoration guarantee needed 22,698 bytes. That exceeded the 19,927-byte cap.
+
+At 10%, [0250](https://nazeeh111.github.io/Manyworlds/#results/mw_10/0250) went from a correct charge diagnosis to a stable stock error. Only four traces and 9,244 of 110,466 bytes remained. A stability guarantee on what's left cannot certify that important evidence survived sampling.
+
+These paired counts are an additional analysis of the frozen results. The [policy replay](../round2/policy_check.py) uses the saved trace selections. It recomputes each distinct local deletion directly from raw spans and logs, then maps every original deletion to the retained positions it touches. This also covers deleting only discarded traces, which leaves the input unchanged. See the [reproduction guide](reproduce-v2.md#independent-policy-replay).
+
+The [completed replay](../v2/results/policy-check.json) covered 1,650,104 local masks and re-encoded 49,458,644 surviving traces. Mapping those masks back to the original 48 positions gave 18,078,720 policy decisions. All 108,472,320 service scores matched the optimized batch exactly. These comparisons include repeated projections and the original full policy. They do not count as additional independent incidents.
+
 ### What was actually run
 
 The [static Collector run](../v2/results/collector.json) used Contrib 0.167.0 across all 36,864 traces. All emitted span and joined log identities matched the rule. It kept 20.41% of test bytes. Its 20% limit applied when fitting on training data. It gives no hard storage ceiling on new windows.

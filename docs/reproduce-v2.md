@@ -59,7 +59,7 @@ python -m round2.fit_transfer --out .work/new-weights/transfer.json
 deactivate
 ```
 
-The check mode reconstructs all 4,609 entries of every published Relay table from the selected float32 networks. Training comprises three seeds, two ranks and three recipes. To compare deployments, compare `votes`, `cuts_ns`, `rank` and `channels` or run `cmp` on the JSON files under identical runtimes. The external readout fits only earlier Nezha features.
+The check mode reconstructs all 4,609 entries of every published Relay table from the selected float32 networks. Training comprises three seeds, two ranks and three recipes. To compare deployments, compare `votes`, `cuts_ns`, `rank` and `channels` or run `cmp` on the JSON files under identical runtimes. The external readout fits only earlier Nezha features. The [isolated refit](../reviews/v2-release.md#could-the-later-cases-have-entered-the-fit) uses only 25 files from the pre-test commit and compares all five products byte for byte.
 
 ## Replay the Collector and UniSage
 
@@ -79,6 +79,19 @@ python3 -m round2.report --out .work/replica
 ```
 
 The full report requires all four checkpoint groups, the Collector receipt and the validation report. Do not mix experiments from different commits. For parallel UniSage, run independent commands with `--step 4` and `--start 0`, `1`, `2` and `3`. Each processes a disjoint allocation and retains a setup time. The comparison measures processing of a completed incident. It adapts the published pipeline to fixed log templates, no metric source and trace-atomic byte quotas. Detailed scope is in [the protocol](plan-v2.md). Run the timed evaluator separately once all orders are complete. Compare integer counts and decisions, as timings will vary.
+
+## Independent policy replay
+
+Use this additional check to evaluate what each saved selection did to the diagnosis. It needs a C++17 compiler and Python 3.12. It runs offline from the shipped OTLP captures, integer weights and per-incident records.
+
+~~~sh
+python3 -m round2.policy_check --out .work/policy-check.json
+cmp .work/policy-check.json v2/results/policy-check.json
+~~~
+
+The separate raw-data implementation encodes every surviving observation for each distinct deletion on each retained input. Multiple original deletions can leave the same input after sampling. The checker takes their intersection with the retained trace positions, then compares every service score with the optimized batch. It also recomputes costs, supported diagnoses, reversal depths, stable failures and how often labels changed. A discrepancy stops the run. The quick verifier independently counts the outcomes from the logs.
+
+This test checks all 20 saved policies, including the retained traces chosen with the UniSage adapter. To regenerate those selections from the saved orders, use the full verifier. To fit thresholds or recompute the orders from upstream code, follow the training and sampler instructions above.
 
 ## Check verification costs and simple controls
 
