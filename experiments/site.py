@@ -51,6 +51,13 @@ def render(data,out):
     text=Path("web/replay.html").read_text().replace("/*SCRIPT*/",Path("web/scoring.js").read_text()+Path("web/replay.js").read_text())
     font=b64encode(Path("web/assets/PublicSans.ttf").read_bytes()).decode()
     notice=Path("web/assets/OFL.txt").read_text()
+    stats=read("results/summary.json")
+    fields=("bytes","correct","stable_correct","stable_wrong","changed_worlds","traces")
+    def table(group):
+        return {"n":group["n"],"bytes":group["bytes"],
+                "methods":{k:dict({f:v[f] for f in fields},cost=v["verification"]["us"]["groups_bound"]["p50"])
+                           for k,v in group["policies"].items()}}
+    data["comparisons"]={"all":table(stats),**{k:table(v) for k,v in stats["by_traffic"].items()}}
     encoded=json.dumps(data,separators=(",",":")).replace("<",r"\u003c")
     out.write_text(text.replace("/*FONT*/",font).replace("/*LICENSE*/",notice).replace("/*PAYLOAD*/",encoded))
 

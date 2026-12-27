@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite the software version and the capture digests when reporting results from this release."
+title: "Manyworlds"
+abstract: "Open-weight service diagnosis, minimum trace-deletion witnesses, checkable stability certificates and OpenTelemetry retention experiments."
+type: software
+authors:
+  - family-names: Abdul-Hadi
+    given-names: Nazeeh
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT
+repository-code: "https://github.com/nazeeh111/Manyworlds"
+url: "https://nazeeh111.github.io/Manyworlds/"
+keywords:
+  - telemetry
+  - classification
+  - counterfactual explanations
+  - robustness verification
+  - distributed tracing

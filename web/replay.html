@@ -112,6 +112,24 @@ pre{white-space:pre-wrap;line-break:anywhere;font:13px/1.6 ui-monospace,monospac
 @media(max-width:940px){.workspace{grid-template-columns:1fr}.right{grid-template-columns:1fr 1fr;grid-template-rows:auto;grid-row:1}.head{align-items:flex-start;gap:12px;flex-direction:column}.name span,#context{display:none}.big{font-size:26px}.selectors{gap:8px}.selectors button{padding:0 8px}.labels,.score{gap:6px;grid-template-columns:66px 1fr 44px 44px;font-size:12px}.score{min-height:32px}.score span:last-child{font-size:12px}#scores{margin:8px 0}.ground{padding-top:12px}}
 @media(max-width:740px){.rail{flex-direction:row;top:auto;right:0;bottom:0;width:auto;height:60px;border-top:1px solid var(--line);border-right:none}.rail .mark{display:none}.name .mark{display:block;width:24px;height:24px;margin:0}.rail button,.rail a{height:100%;flex-direction:column;gap:4px;margin:0}.rail button[aria-pressed="true"]{box-shadow:inset 0 1px var(--accent)}.rail span{display:block;font-size:12px}main{margin:0;padding:0 16px 76px}.name{font-size:15px;gap:6px}.top{gap:8px;min-height:68px}#choose{width:min(45vw,200px)}button,select,td button,.preset button{min-height:44px}.head{margin:20px 0 12px}h1{font-size:22px}.links{gap:20px}.right{display:contents}.answer{grid-row:1}.map{grid-row:2}.panel{padding:16px}.score,.labels{grid-template-columns:76px 1fr 48px 48px;gap:8px;font-size:13px}.score{min-height:36px}.plotnote strong{font-size:20px}.plotnote p,.plotnote #singleCount{font-size:12px}.plotnote #singleCount{margin-top:4px}.plotnote p+p{margin-top:2px}.legend{gap:12px}#archiveBar{grid-template-columns:1fr;margin-top:16px}footer{flex-wrap:wrap}.preset{gap:6px}.preset button{padding:0 10px}#hover{font-size:11px}.scroll{margin:16px -4px 0}.big{font-size:28px}#controlLabel{font-size:12px}.map .row{align-items:baseline;flex-wrap:wrap}}
 @media(max-width:400px){.name .mark{width:20px}.panel{padding:16px}.plotnote{right:0}.plotnote strong{font-size:18px}.plotnote p{font-size:11px}.preset button{font-size:12px;flex:auto}.legend{gap:8px}.legend>span{gap:4px}}
+#focusRows{display:grid;gap:8px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+#focusRows div{display:grid;grid-template-columns:68px 1fr auto 1fr;gap:12px;align-items:center;min-height:20px}
+#focusRows span:last-child{text-align:right;color:var(--bright)}
+#focusRows code{font-size:12px}
+#benchRows td,#compare th{text-align:right}
+#benchRows td:first-child,#compare th:first-child{text-align:left}
+#benchRows td{font-size:14px;height:52px}
+#benchRows td:first-child{position:sticky;left:0;background:var(--surface)}
+#compare .scroll{max-width:100%;margin-bottom:24px}
+#benchRows .featured td{background:#232329}
+#benchRows .featured td:first-child{border-left:1px solid var(--accent)}
+#benchRows .rate{font-size:12px;color:var(--muted);margin-left:8px}
+.benchNote{display:grid;gap:24px;grid-template-columns:1fr 1fr;margin:24px 0}
+.benchNote p{margin-top:8px;margin-bottom:8px;font-size:14px}
+#compare .row{flex-wrap:wrap}
+#capBar button{min-width:28px}
+@media(max-width:600px){.benchNote{grid-template-columns:1fr}#focusRows div{gap:6px;grid-template-columns:52px 1fr auto 1fr}#benchRows td{font-size:13px}.panel.map .row{gap:4px}.plotnote strong{font-size:18px}.plotnote p,.plotnote #singleCount{font-size:11px}}
+@media(max-width:360px){.plotnote{top:12%}.plotnote strong{font-size:15px}#focusRows div{grid-template-columns:48px 1fr auto}#focusRows code{display:none}}
 </style>
 </head>
 <body>
@@ -120,11 +138,12 @@ pre{white-space:pre-wrap;line-break:anywhere;font:13px/1.6 ui-monospace,monospac
 <button data-panel="replay" title="Deletion lab" aria-label="Deletion lab" aria-pressed="true"><svg viewBox="0 0 20 20"><path d="M3 3v14h14zM3 9h6v8M3 13h10v4M6 6v11"/></svg><span>Replay</span></button>
 <button data-panel="ledger" title="Trace ledger" aria-label="Trace ledger" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M3 4h14M3 10h14M3 16h14"/><path d="M6 3v2M13 9v2M8 15v2"/></svg><span>Traces</span></button>
 <button data-panel="proof" title="Check the proof" aria-label="Check the proof" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M4 2h8l4 4v12H4zM12 2v5h4M7 12l2 2 4-4"/></svg><span>Proof</span></button>
+<button data-panel="compare" title="Benchmark" aria-label="Benchmark" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M3 2v15h15M6 5h9M6 9h6M6 13h11" /></svg><span>Results</span></button>
 <a title="Source on GitHub" aria-label="Source on GitHub" href="https://github.com/nazeeh111/Manyworlds"><svg viewBox="0 0 20 20"><path d="M8 5H3v12h12v-5M10 10l7-7M11 3h6v6"/></svg><span>Source</span></a>
 </nav>
 <main><div class="wrap">
-<header class="row top"><div class="name">Manyworlds <span>/ &nbsp; Relay store</span></div><div class="pair"><label for="choose" id="context">Held-out incident</label><select id="choose" aria-label="Held-out incident"></select></div></header>
-<div class="row head"><div><h1 id="title">Trace deletion lab</h1><p class="sub" id="finding">Reading the captured windows</p></div>
+<header class="row top"><div class="name">Manyworlds <span>/ &nbsp; Relay store</span></div><div class="pair" id="incidentPick"><label for="choose" id="context">Held-out incident</label><select id="choose" aria-label="Held-out incident"></select></div></header>
+<div class="row head" id="caseTitle"><div><h1 id="title">Trace deletion lab</h1><p class="sub" id="finding">Reading the captured windows</p></div>
 <div class="links" role="group" aria-label="Examples"><button id="pairCase">Unique pair</button><button id="safeCase">Stable</button><button id="badCase">Stable error</button></div></div>
 <noscript>This replay needs JavaScript. The raw scores and certificates are available in the repository’s examples directory.</noscript>
 <section id="replay" aria-label="Replay">
@@ -135,6 +154,7 @@ pre{white-space:pre-wrap;line-break:anywhere;font:13px/1.6 ui-monospace,monospac
 <div class="plotnote"><strong id="pairCount"></strong><p id="pairLabel"></p><span id="singleCount"></span></div></div>
 <div id="hover"></div>
 <div class="legend"><span><i class="key"></i>Large lead</span><span><i class="key n"></i>Small lead</span><span><i class="key r"></i>Reversal</span><span><i class="key s"></i>Selected</span></div>
+<div id="focusRows" class="meta"></div>
 </div>
 <div class="right">
 <div class="panel answer">
@@ -162,6 +182,20 @@ pre{white-space:pre-wrap;line-break:anywhere;font:13px/1.6 ui-monospace,monospac
 <div id="result" role="status"></div><h3>Fresh score matrix · SHA-256</h3><p><code id="sha"></code></p>
 <div class="row"><h3>Full-stream certificate</h3><a href="https://github.com/nazeeh111/Manyworlds/blob/main/docs/verification.md">Proof and assumptions</a></div>
 <pre id="proofText"></pre>
+</section>
+<section id="compare" hidden>
+<div class="row head"><div><h1>Retention benchmark</h1><p class="sub" id="benchLead"></p></div>
+<select id="traffic" aria-label="Workload"><option value="all">Both workloads</option><option value="ordinary">Initial workload</option><option value="shift">Changed workload</option></select></div>
+<div class="panel">
+<div class="row"><h2>Correct diagnoses</h2><div class="links" id="capBar" aria-label="Storage ceiling">
+<button data-cap="10">10%</button><button data-cap="20" aria-pressed="true">20%</button><button data-cap="30">30%</button><button data-cap="equal">Matched</button></div></div>
+<div class="scroll"><table aria-label="Retention comparison"><thead><tr><th>Policy</th><th>Correct</th><th>Bytes kept</th><th>Stable correct</th><th>Stable wrong</th><th>Changed states</th><th>Verify µs</th></tr></thead><tbody id="benchRows"></tbody></table></div>
+<p class="sub" id="budgetNote"></p>
+</div>
+<div class="benchNote">
+<div><h2>Read the columns</h2><p class="sub">Stable correct and stable wrong count incidents that survive every single and double removal. Stable errors count as failures. Changed states compare the retained answer to the original answer under the same removals.</p></div>
+<div><h2>Measurement boundary</h2><p class="sub">Verification is median grouped kernel time on encoded votes. Selection and parsing cost extra. The adapted UniSage sampler and every other policy retain whole traces with their logs.</p><a href="https://github.com/nazeeh111/Manyworlds/blob/main/docs/results.md">Methods and caveats ↗</a></div>
+</div>
 </section>
 <footer><span id="scope"></span><a href="https://github.com/nazeeh111/Manyworlds/tree/main/examples">Raw example and checker ↗</a></footer>
 </div></main>

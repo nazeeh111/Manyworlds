@@ -7,8 +7,20 @@ const html=fs.readFileSync(process.argv[2]||'docs/index.html','utf8');
 const obj=JSON.parse(html.split('<script id="capture" type="application/json">')[1].split('</script>')[0]);
 const {model,cases}=obj;
 assert.equal(cases.length,384);
+const summary=JSON.parse(fs.readFileSync("results/summary.json","utf8"));
+for (const [key,group] of Object.entries(obj.comparisons)) {
+  const report=key==="all"?summary:summary.by_traffic[key];
+  assert.equal(group.n,report.n);
+  assert.equal(group.bytes,report.bytes);
+  for (const [policy,entry] of Object.entries(group.methods)) {
+    for (const [k,v] of Object.entries(entry)) {
+      const want=report.policies[policy];
+      assert.equal(v,k==="cost"?want.verification.us.groups_bound.p50:want[k]);
+    }
+  }
+}
 assert.deepEqual(model,JSON.parse(fs.readFileSync("weights/joint.json","utf8")));
-let total=0,changed=0,count=0,retained=0;
+let total=0,count=0,retained=0;
 for(const data of cases) {
   const ballots=data.records.map(r=>voteVector(model,r));
   const n=ballots.length;

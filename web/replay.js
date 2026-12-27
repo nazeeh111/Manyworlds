@@ -1,6 +1,6 @@
 "use strict";
 const $ = id => document.getElementById(id);
-const {model,cases} = JSON.parse($("capture").textContent);
+const {model,cases,comparisons} = JSON.parse($("capture").textContent);
 const names=model.services;
 const fmt=x=>x.toLocaleString("en-US");
 const signed=x=>(x>0?"+":x<0?"−":"")+fmt(Math.abs(x));
@@ -93,7 +93,7 @@ function load(i){
     const worst=[...cache.values()].sort((a,b)=>a.gap-b.gap)[0];
     add("Try closest margin",worst.d);
   }
-  add("No deletions",[]);
+
   $("keptOnly").checked=false;
   change(signal);
 }
@@ -120,6 +120,11 @@ function change(next){
   const ok=names[idx]===current.truth;
   $("truth").innerHTML='<strong>'+current.truth+'</strong> · '+labels[current.mode]+' · '+(ok?'correct diagnosis':'<span class="signal">incorrect diagnosis</span>')+
    (compressed&&mask.some(i=>!current.keep.includes(i))?'<p class="sub">The archive already omitted a selected trace.</p>':'');
+  $("focusRows").innerHTML=mask.length ? mask.map(i=>{
+    const row=current.records[i],lost=full[lead]-cache.get(code(i,i)).z[lead];
+    return '<div><span>Trace '+pad(i)+'</span><code>'+row[0].slice(0,8)+'…</code><span>'+row[1]+'</span><span>'+fmt(lost)+' lost</span></div>';
+  }).join("")+'<p>Individual losses for '+names[lead]+' on the full stream</p>':
+    '<p>All traces restored. Choose a cell or use the trace selectors.</p>';
   if(view==="ledger")ledger();
   draw();
 }
@@ -199,6 +204,8 @@ $("rows").onclick=e=>{
 $("keptOnly").onchange=ledger;
 function panel(id){
   view=id;
+  $("caseTitle").hidden=$("incidentPick").hidden=id==="compare";
+  if(id==="compare")compareBench();
   for(const b of document.querySelectorAll("[data-panel]")){
     pin(b,b.dataset.panel===id);
     $(b.dataset.panel).hidden=b.dataset.panel!==id;
@@ -226,6 +233,22 @@ $("check").onclick=async()=>{
     $("result").textContent=hex===target.check?fmt(flat.length)+" scores match across "+fmt(flat.length/names.length)+" states":"Mismatch. Verify the published file with checker.py.";
   }catch(error){$("result").textContent="Digest unavailable here. Open over HTTPS or check the files locally with checker.py."}
 };
+let budget="20";
+function compareBench(){
+  const group=comparisons[$("traffic").value];
+  const a=group.methods;
+  const keys=[["full","Full telemetry"],["projection","Exact archive"],["all_scores","All scores"],["collector","Collector rule"],["head20","Head at 20%"],["uniform_"+budget,"Uniform"],["tail_"+budget,"Error first"],["unisage_"+budget,"UniSage adapter"],["mw_"+budget,"Manyworlds"]];
+  const pct=x=>(100*x).toFixed(1)+"%";
+  $("benchLead").textContent=fmt(group.n)+" incidents · "+fmt(group.bytes)+" OTLP bytes · "+pct(a.projection.bytes/group.bytes)+" kept by the exact archive";
+  for(const button of document.querySelectorAll("[data-cap]"))pin(button,button.dataset.cap===budget);
+  $("benchRows").innerHTML=keys.map(([key,label],i)=>{
+    const r=a[key];
+    return '<tr class="'+(key==="projection"||i===8?"featured":"")+'"><td>'+label+'</td><td>'+fmt(r.correct)+'<span class="rate">'+pct(r.correct/group.n)+'</span></td><td title="'+fmt(r.bytes)+' bytes">'+pct(r.bytes/group.bytes)+'</td><td>'+fmt(r.stable_correct)+'</td><td>'+fmt(r.stable_wrong)+'</td><td>'+fmt(r.changed_worlds)+'</td><td>'+r.cost.toFixed(2)+'</td></tr>';
+  }).join("");
+  $("budgetNote").textContent=(budget==="equal"?"Matched uses the exact archive’s byte count as each incident’s ceiling.":"Each incident has a strict "+budget+"% byte ceiling.")+" The ceiling applies to the last four rows. Whole traces may leave unused space.";
+}
+$("traffic").onchange=compareBench;
+for(const button of document.querySelectorAll("[data-cap]"))button.onclick=()=>{budget=button.dataset.cap;compareBench()};
 try{
   checked(c0>=0 && safe>=0,"Missing examples");
   load(c0);
