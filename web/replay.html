@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manyworlds · Trace deletion lab</title>
+<meta name="description" content="Explore 384 measured fault incidents. Remove any trace or pair, recompute the diagnosis and test a smaller telemetry archive.">
+<!-- /*LICENSE*/ -->
+<style>
+@font-face{font-family:"Public Sans";src:url(data:font/ttf;base64,/*FONT*/) format('truetype');font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--ground:#171719;--surface:#131217;--raised:#212023;--line:#303034;--rule:#27262a;--muted:#a6a7ae;--bright:#f2f2f3;--accent:#76b4ff;--flip:#ff7186;--gap:24px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--bright);font:400 14px/1.45 "Public Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}h1{font-size:26px;line-height:1.25;letter-spacing:-.4px;font-weight:600}h2{font-size:16px;font-weight:600}h3{font-size:14px;font-weight:500}
+a{color:inherit;text-underline-offset:4px}a:hover{color:var(--accent)}
+button,input,select{font:inherit;font-variant-numeric:tabular-nums;color:inherit}
+button,select{cursor:pointer;border:1px solid #46464c;background:transparent;border-radius:6px;padding:0 12px;min-height:36px}
+select{background:var(--raised);max-width:100%;padding-right:4px}
+button:hover,select:hover{border-color:#8a8c92}button:active{background:#323236}
+button[disabled]{cursor:default;color:#aaabb0;border-color:var(--line)}
+button:focus-visible,a:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+button, a, select{touch-action:manipulation}
+[hidden]{display:none!important}
+small,.meta{font-size:12px;color:var(--muted)}
+.sub{color:var(--muted);line-height:1.5}
+svg{display:block}code,.num{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-size:.94em;font-variant-numeric:tabular-nums}
+.rail{position:fixed;left:0;top:0;bottom:0;width:56px;display:flex;align-items:center;flex-direction:column;background:var(--ground);border-right:1px solid var(--line);z-index:3}
+.mark{width:32px;height:32px;margin:16px auto 36px;color:var(--bright)}
+.rail button,.rail a{border:0;background:none;height:48px;width:100%;border-radius:0;display:flex;align-items:center;justify-content:center;color:var(--muted);padding:0;text-decoration:none}
+.rail button[aria-pressed="true"]{box-shadow:inset -1px 0 var(--accent);color:white}
+.rail button:hover,.rail a:hover{color:var(--bright);background:var(--raised)}
+.rail a{margin-top:auto;margin-bottom:12px}
+.rail span{display:none}.rail button svg,.rail a svg{height:18px;width:18px;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+main{margin-left:56px;padding:0 32px 36px}
+.wrap{max-width:1248px;margin:0 auto}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top{min-height:64px;border-bottom:1px solid var(--line)}
+.name{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600}.name span{font-size:14px;color:var(--muted);font-weight:400}
+.name .mark{display:none}.pair{display:flex;align-items:center;gap:8px}
+#choose{width:236px;min-width:0;font-size:13px}
+#context{font-weight:400;color:var(--muted);font-size:13px}
+.head{margin:28px 0 20px;gap:24px}
+.head p{margin-top:6px}
+.links{display:flex;gap:16px;align-items:center;white-space:nowrap}
+.links button,.tabs button,.textbtn{border:none;border-radius:0;padding:4px 0;border-bottom:1px solid transparent;color:var(--muted);background:none}
+.links button:hover,.tabs button:hover,.textbtn:hover{color:white}
+.links button[aria-pressed="true"],.tabs button[aria-pressed="true"]{color:white;border-color:var(--accent)}
+/* Desktop grid at 1248px: 612 + 24 + 612. At 768px, the two panes stack. */
+.workspace{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.panel{border-radius:6px;background:var(--surface);padding:24px;min-width:0}
+#mapbox{position:relative;margin:12px auto 4px;width:min(100%,508px)}
+canvas{width:100%;aspect-ratio:1;display:block;cursor:crosshair;touch-action:manipulation}
+.plotnote{position:absolute;right:2%;top:11%;text-align:right;pointer-events:none}
+.plotnote strong{display:block;font-weight:500;font-size:28px;line-height:1.25;margin-bottom:4px}
+.plotnote p{color:var(--muted);font-size:13px}
+.plotnote p+p{margin-top:6px}
+.plotnote #singleCount{display:block;margin-top:12px;font-size:13px}
+.legend{display:flex;align-items:center;flex-wrap:wrap;gap:16px;font-size:12px;color:var(--muted)}
+.legend>span{display:flex;align-items:center;gap:6px}
+.key{width:8px;height:8px;display:inline-block;background:#4d4d54}
+.key.r{background:var(--flip);transform:rotate(45deg)}.key.n{background:#b5b6bd}
+.key.s{background:transparent;outline:1px solid var(--accent)}
+#hover{font:12px/20px ui-monospace,monospace;color:var(--muted);margin-bottom:12px;min-height:20px}
+.right{display:grid;gap:var(--gap);grid-template-rows:auto 1fr}
+.big{font-size:32px;line-height:1.2;font-weight:500;letter-spacing:-.5px;margin:12px 0 4px;display:flex;align-items:center;gap:12px}
+.big span{font-weight:400;color:var(--muted)}
+.signal{color:var(--flip)}
+#gap{font-size:13px;color:var(--muted);margin:8px 0 20px}
+.selectors{display:flex;gap:12px;align-items:flex-end}
+.selectors label{display:grid;gap:6px;flex:1;color:var(--muted);font-size:12px}
+.selectors select{color:white;font-size:14px;min-width:0;width:100%}
+.preset{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.preset button{min-height:32px;font-size:13px}
+.preset button[aria-pressed="true"]{border-color:#73747e;box-shadow:inset 0 -1px var(--accent);color:white}
+#scores{margin:16px 0}
+.labels,.score{display:grid;grid-template-columns:90px 1fr 60px 56px;align-items:center;gap:12px}
+.labels span:nth-last-child(-n+2),.score span:nth-last-child(-n+2){text-align:right}
+.labels{color:var(--muted);font-size:12px;min-height:24px}
+.score{min-height:40px}
+.score span:last-child{color:var(--muted);font-size:13px}
+.score strong{font-weight:400}
+.score.best strong{font-weight:600}
+.track{display:block;background:#2a292f;position:relative;height:6px}
+.track i{display:block;height:100%;background:#85868d}
+.best .track i{background:var(--bright)}
+.best.changed .track i{background:var(--flip)}
+.track b{position:absolute;top:-4px;width:1px;height:14px;background:#b8bac1}
+.ground{padding-top:16px;border-top:1px solid var(--line);font-size:13px}
+#truth{margin-top:4px}
+#truth strong{font-weight:600}
+#archiveBar{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;margin-top:24px}
+#archiveBar h2{font-size:15px}
+#archiveBar p{font-size:13px;margin-top:6px}
+.panel a{color:#d8dbe3}
+footer{padding:20px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:12px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:right;padding:8px 12px;height:44px;border-bottom:1px solid var(--rule);white-space:nowrap}
+th{font-size:12px;font-weight:400;color:var(--muted)}
+th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3){text-align:left}
+td button{min-height:32px;font-size:13px}
+tr.selected{background:var(--raised);box-shadow:inset 1px 0 var(--accent)}
+.scroll{overflow:auto;margin:16px -12px 0}
+#ledger .row{flex-wrap:wrap}
+#proof p{max-width:74ch;color:var(--muted);margin:8px 0 20px}
+#proof h2{font-size:20px}
+pre{white-space:pre-wrap;line-break:anywhere;font:13px/1.6 ui-monospace,monospace;color:#cccdd2}
+#proof code{word-break:break-all;color:#d6d8dc}
+#result{font-size:13px;line-height:1.6;padding:12px 0}
+#proof .row{flex-wrap:wrap}
+#status{min-height:18px}
+@media(max-width:1120px){main{padding:0 20px 24px}.panel{padding:20px}.workspace,.right{gap:16px}.plotnote strong{font-size:24px}.score,.labels{grid-template-columns:72px 1fr 44px 48px;gap:8px}.head{margin-top:24px}.score{min-height:36px}}
+@media(max-width:940px){.workspace{grid-template-columns:1fr}.right{grid-template-columns:1fr 1fr;grid-template-rows:auto;grid-row:1}.head{align-items:flex-start;gap:12px;flex-direction:column}.name span,#context{display:none}.big{font-size:26px}.selectors{gap:8px}.selectors button{padding:0 8px}.labels,.score{gap:6px;grid-template-columns:66px 1fr 44px 44px;font-size:12px}.score{min-height:32px}.score span:last-child{font-size:12px}#scores{margin:8px 0}.ground{padding-top:12px}}
+@media(max-width:740px){.rail{flex-direction:row;top:auto;right:0;bottom:0;width:auto;height:60px;border-top:1px solid var(--line);border-right:none}.rail .mark{display:none}.name .mark{display:block;width:24px;height:24px;margin:0}.rail button,.rail a{height:100%;flex-direction:column;gap:4px;margin:0}.rail button[aria-pressed="true"]{box-shadow:inset 0 1px var(--accent)}.rail span{display:block;font-size:12px}main{margin:0;padding:0 16px 76px}.name{font-size:15px;gap:6px}.top{gap:8px;min-height:68px}#choose{width:min(45vw,200px)}button,select,td button,.preset button{min-height:44px}.head{margin:20px 0 12px}h1{font-size:22px}.links{gap:20px}.right{display:contents}.answer{grid-row:1}.map{grid-row:2}.panel{padding:16px}.score,.labels{grid-template-columns:76px 1fr 48px 48px;gap:8px;font-size:13px}.score{min-height:36px}.plotnote strong{font-size:20px}.plotnote p,.plotnote #singleCount{font-size:12px}.plotnote #singleCount{margin-top:4px}.plotnote p+p{margin-top:2px}.legend{gap:12px}#archiveBar{grid-template-columns:1fr;margin-top:16px}footer{flex-wrap:wrap}.preset{gap:6px}.preset button{padding:0 10px}#hover{font-size:11px}.scroll{margin:16px -4px 0}.big{font-size:28px}#controlLabel{font-size:12px}.map .row{align-items:baseline;flex-wrap:wrap}}
+@media(max-width:400px){.name .mark{width:20px}.panel{padding:16px}.plotnote{right:0}.plotnote strong{font-size:18px}.plotnote p{font-size:11px}.preset button{font-size:12px;flex:auto}.legend{gap:8px}.legend>span{gap:4px}}
+</style>
+</head>
+<body>
+<nav class="rail" aria-label="Views">
+<svg aria-hidden="true" class="mark" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M2 25V7l14 16L30 7v18M2 7l14 5 14-5"/><path stroke="var(--accent)" d="M2 25l14-6 14 6"/></g></svg>
+<button data-panel="replay" title="Deletion lab" aria-label="Deletion lab" aria-pressed="true"><svg viewBox="0 0 20 20"><path d="M3 3v14h14zM3 9h6v8M3 13h10v4M6 6v11"/></svg><span>Replay</span></button>
+<button data-panel="ledger" title="Trace ledger" aria-label="Trace ledger" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M3 4h14M3 10h14M3 16h14"/><path d="M6 3v2M13 9v2M8 15v2"/></svg><span>Traces</span></button>
+<button data-panel="proof" title="Check the proof" aria-label="Check the proof" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M4 2h8l4 4v12H4zM12 2v5h4M7 12l2 2 4-4"/></svg><span>Proof</span></button>
+<a title="Source on GitHub" aria-label="Source on GitHub" href="https://github.com/nazeeh111/Manyworlds"><svg viewBox="0 0 20 20"><path d="M8 5H3v12h12v-5M10 10l7-7M11 3h6v6"/></svg><span>Source</span></a>
+</nav>
+<main><div class="wrap">
+<header class="row top"><div class="name">Manyworlds <span>/ &nbsp; Relay store</span></div><div class="pair"><label for="choose" id="context">Held-out incident</label><select id="choose" aria-label="Held-out incident"></select></div></header>
+<div class="row head"><div><h1 id="title">Trace deletion lab</h1><p class="sub" id="finding">Reading the captured windows</p></div>
+<div class="links" role="group" aria-label="Examples"><button id="pairCase">Unique pair</button><button id="safeCase">Stable</button><button id="badCase">Stable error</button></div></div>
+<noscript>This replay needs JavaScript. The raw scores and certificates are available in the repository’s examples directory.</noscript>
+<section id="replay" aria-label="Replay">
+<div class="workspace">
+<div class="panel map">
+<div class="row"><h2>Full-stream deletion map</h2><span class="meta">Choose a cell to replay</span></div>
+<div id="mapbox"><canvas id="matrix" width="1056" height="1056" role="img" aria-label="Trace pair map. Diagonal cells delete one trace. The two trace selectors provide a keyboard alternative."></canvas>
+<div class="plotnote"><strong id="pairCount"></strong><p id="pairLabel"></p><span id="singleCount"></span></div></div>
+<div id="hover"></div>
+<div class="legend"><span><i class="key"></i>Large lead</span><span><i class="key n"></i>Small lead</span><span><i class="key r"></i>Reversal</span><span><i class="key s"></i>Selected</span></div>
+</div>
+<div class="right">
+<div class="panel answer">
+<div class="row"><h2>Diagnosis</h2><span id="status" class="meta"></span></div>
+<div aria-live="polite" aria-atomic="true"><div class="big" id="diagnosis"></div><div id="gap"></div></div>
+<div class="selectors"><label>First removal<select id="a"></select></label><label>Second removal<select id="b"></select></label><button id="reset">Restore</button></div>
+<div id="preset" class="preset" aria-label="Witness steps"></div>
+</div>
+<div class="panel">
+<div class="row"><h2>Service scores</h2><span class="meta">Tick marks the original</span></div>
+<div id="scores"></div>
+<div class="ground"><span class="meta">Injected fault</span><div id="truth"></div></div>
+</div></div></div>
+<div class="panel" id="archiveBar">
+<div><h2 id="archiveTitle">Retention</h2><p id="archiveNote" class="sub"></p></div>
+<div class="links" aria-label="Evidence source"><button id="full" aria-pressed="true">Full</button><button id="archive" aria-pressed="false">Archive</button></div></div>
+</section>
+<section id="ledger" class="panel" hidden>
+<div class="row"><h2>Trace ledger</h2><div class="pair"><label><input type="checkbox" id="keptOnly"> Archive only</label><button id="back">Replay selection</button></div></div>
+<p id="ledgerInfo" class="sub"></p><div class="scroll"><table><thead><tr><th>No.</th><th>Trace ID</th><th>Route</th><th>Duration</th><th>Logs</th><th>Bytes</th><th id="voteTitle">Votes</th><th>Stored</th><th>Selection</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<section id="proof" class="panel" hidden>
+<div class="row"><h2>Verification record</h2><button id="check">Recompute every score</button></div>
+<p>Each cell covers one deletion set. The replay evaluates every set again and compares the digest of all integer scores against independent fresh inference on raw spans and logs.</p>
+<div id="result" role="status"></div><h3>Fresh score matrix · SHA-256</h3><p><code id="sha"></code></p>
+<div class="row"><h3>Full-stream certificate</h3><a href="https://github.com/nazeeh111/Manyworlds/blob/main/docs/verification.md">Proof and assumptions</a></div>
+<pre id="proofText"></pre>
+</section>
+<footer><span id="scope"></span><a href="https://github.com/nazeeh111/Manyworlds/tree/main/examples">Raw example and checker ↗</a></footer>
+</div></main>
+<script id="capture" type="application/json">/*PAYLOAD*/</script>
+<script>
+/*SCRIPT*/
+</script>
+</body>
+</html>

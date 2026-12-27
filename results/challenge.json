@@ -1,0 +1,21 @@
+{
+  "all_scores_mismatches": 0,
+  "cases": 384,
+  "minimum": {
+    "1": 44,
+    "2": 55,
+    "stable": 285
+  },
+  "mismatched_proofs": 0,
+  "mismatched_scores": 0,
+  "pairs": 433152,
+  "projection_label_mismatches": 0,
+  "raw_survivors_reencoded": 20809728,
+  "singles": 18432,
+  "unique_pair_cases": [
+    "test-0017",
+    "test-0237",
+    "test-0250"
+  ],
+  "worlds": 451968
+}
