@@ -1,0 +1,9 @@
+# Review before later collection
+
+The review question was whether the proposed search, counterfactual replay and telemetry selection could certify a false minimum or conflate persistence with correctness. I checked the proposal against the independent algorithms and tests described below. This was a local technical review. No third-party review or proof-assistant verification is claimed.
+
+* For each candidate, the deletion that most lowers its score discards its largest votes. That deletion might harm a rival too. The bound can close a case, but failure of the bound cannot serve as an attack. The auditor replays a candidate or proceeds to the path search. The overlapping-vote test requires unresolved under a zero search allowance.
+* Recomputing only the final layer on cached survivors could miss feature reuse errors. The fresh reference starts from times, statuses and severities in a separate C++ translation unit. An independent scalar checker uses the raw JSON directly.
+* I compared the general solver, dual margin, group optimization, batch kernels and projection against exhaustive small problems. See [stress results](../results/stress.json) and [tests](../tests/test_core.py). The four-window dry run also covered all 4,704 model states at budget two. The untouched later run is the primary test.
+* Accuracy-only development performance can exceed the chosen joint model. Both the strongest accuracy-only candidate and the equal-rank comparator enter the later evaluation. The error-first trace policy uses true elapsed times. All byte-limited strategies pay for whole traces and linked logs.
+* Temporal isolation, an immutable comparison commit and a separate challenge mitigate inadvertent test reuse. They cannot independently attest the wall clock on the collection machine or guarantee transfer beyond this workload.

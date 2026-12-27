@@ -1,0 +1,8 @@
+# Manyworlds acceptance criteria
+
+Train and release a diagnostic model with open weights and an executable auditor. For an incident consisting of trace observations, return a smallest-cardinality set whose removal changes the model's top service, certify that no deletion through the requested budget changes it, or explicitly report unresolved. A label change is a counterfactual about available evidence. It does not identify a physical intervention.
+
+* Explore KV reuse, branch and merge, counterfactual explanations and verification-aware training. Prefer the strongest mechanism justified by evidence. Compare against accuracy-only learning and fast batched evaluation on the same weights.
+* Before collecting the later test windows freeze the algorithm, weights, reportable metrics, selection rule and independent subset. Log changes after the freeze. On that subset recompute the full model from surviving raw telemetry for every single and double deletion. Check all scores, witnesses, cardinalities and stability, including at ties. Demonstrate a real measured window in which no single deletion flips the answer but a pair does.
+* Measure later incident top-one accuracy, stable **and correct** share, stable errors, storage in actual OTLP payload bytes, retention time and verification cost. Compare full data, conventional head and tail strategies, the published UniSage implementation and the new policy. Use a common downstream model. Do not grant credit for an incorrect answer that happens to be stable.
+* Deliver the weights, proof semantics, independent checker, OTLP rules, captured inputs, experiment source, limitations and an offline replication path. Distinguish local fault injection from production and avoid claims beyond the experiment.

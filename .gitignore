@@ -1,0 +1,12 @@
+.venv/
+.work/
+.stackplus-review/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.dylib
+*.so
+build/
+dist/
+release/
+*.partial

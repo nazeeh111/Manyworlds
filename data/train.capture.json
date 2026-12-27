@@ -1,0 +1,11 @@
+{
+  "split": "train",
+  "seed": 4017,
+  "count": 720,
+  "start_ns": 1798354786399107000,
+  "observations": 48,
+  "generator": "76ebdbd049982393b5b8c9e4ed5f915588f453053bef78b59cc4eb89bab6e9b6",
+  "end_ns": 1798355079575681000,
+  "raw_sha256": "ea1937f99a86b1c41e23227a5ebcbded49e6366c9867f3f4e944c25e9db8d5f5",
+  "labels_sha256": "7d56f07cdfc246b4d305c0087842fe87c02884adaf3f93e06ead36111f378bf1"
+}

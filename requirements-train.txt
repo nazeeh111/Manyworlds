@@ -1,0 +1,4 @@
+# Inference and audit use only the Python standard library.
+# Training run on Python 3.12, macOS arm64, CPU, one Torch thread.
+torch==2.15.0
+numpy==2.5.5

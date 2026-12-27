@@ -1,0 +1,39 @@
+{
+  "budget": 2,
+  "files": {
+    "checker.py": "6cc2811896239f280be833d8b9c350a1bf9f0d184b985618a58644e35653c4ac",
+    "data/dev.capture.json": "c8e82f176f0b9714ab173bce0644f5c2609dae530b5a7592c751851a5ebfe81e",
+    "data/train.capture.json": "dfce03edd1cebbec419c8279c229485a338daec6c37fd1035d1f6afbafb9dbae",
+    "docs/brief.md": "3e66c28c4fb49159ba3f804474fa94a3d7fba4cee038a8a7a7eb42e8e1c3ef61",
+    "docs/plan.md": "e16a5ce607c383499b3a4c2bf525d3ad98a5b158171d00f5b2e31dbc5dd437a9",
+    "experiments/capture.py": "76ebdbd049982393b5b8c9e4ed5f915588f453053bef78b59cc4eb89bab6e9b6",
+    "experiments/challenge.py": "b055ec4dd0921025b7a4d448ae84e442db3bf3d8b09fe8f894dd5871c8da5fce",
+    "experiments/collector.py": "23fbdc582184de7f5569dc6ec1d7a14556a82f54fb4cc5764fef18e6316d1f04",
+    "experiments/derive.py": "81110e97001809b1beaedd13c0cc6976b52545ad570f4873be07da0888130cdc",
+    "experiments/freeze.py": "60b59b5f82196f8b728ce37634167c2346ee9bd014d30056ae65e487bd157cc6",
+    "experiments/fresh.cpp": "4119a196caef70041e053a65b603e612a8a82fad68d35f5fe3032a883e9eab47",
+    "experiments/io.py": "339180655cd140daebbd4edee8592fd4b041d38d8d7da464c508c610078ddca4",
+    "experiments/kernels.cpp": "d78842a91368533150daa9a2ec0ef56863ffb8ef6ccb2fe47292ba9911290bdc",
+    "experiments/native.py": "b7cb6b6693135e62924a863cdea455d8e3ad9740078486345f51d8ed55028341",
+    "experiments/policies.py": "9f9706ee49666534ad99cc02887e76fdbd4e271f6b488a6678caf29f849589aa",
+    "experiments/train.py": "073e4af0265532553f399fb6292897abcb7e8cfc00c0c289383b3e36cb575377",
+    "experiments/unisage.lock.json": "25a01ae1e3462f14c43afdbd26ca3d72936b4880e8d0024843f6f56c8a803b42",
+    "experiments/unisage.py": "3d32e798fe4d59dd74a267c118b48f006b4adf485fd32dec39c8e65fb56e04d0",
+    "manyworlds/audit.py": "d24301f03bab1324838eb718f363b4be0dedc5d8b8213b7e15b5655e66bb35e4",
+    "manyworlds/model.py": "9573376af18c2de678214110d35c785aa829b255ced86798df781bd6985825f7",
+    "manyworlds/pairs.py": "d57b523fab16b0e9ba1c006a428b68bd3934117a56e1067f4b114df1cda10de2",
+    "manyworlds/retention.py": "1f1bc9bc4a37fe9a2801cf91beaf00d6ff3ec7180a385da12f4c76e6a813c28e",
+    "otel/collector.yaml": "6c133a9b6c0aca72f4db7806a006f3c7f89913db64254c7cfa062602c8d8c396",
+    "otel/rule.json": "1203c37b1ccc99ca6aff85e82e04a6e5000cace068bf97871529281855eac84a",
+    "weights/best_erm.json": "44581c75eda2e42cbf67b0f8a2e70b0581233c712206c6feae8f045c21669fef",
+    "weights/development.json": "36feabd61a72bbbaed1ff748b1a8ada780e3523ed9afc039b2088b67f5387623",
+    "weights/joint.json": "b094b9c3cae56d74b3dc8d22901398938cb7d67eeba293ad095ebc2b521be8f3",
+    "weights/matched.json": "1785c495c4fc4f908cbe2f90aed9c8d27ad9085e80f5ef7ddb49b4b508a0c26f"
+  },
+  "test": {
+    "count": 384,
+    "observations": 48,
+    "subset": "all"
+  },
+  "time_ns": 1798356822304731000
+}
