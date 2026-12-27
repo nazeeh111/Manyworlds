@@ -1,0 +1,5415 @@
+{
+  "by_fault": {
+    "compute": {
+      "correct": 46,
+      "correct_ci": [
+        0.860243,
+        0.988498
+      ],
+      "correct_rate": 0.958333,
+      "empty": 0,
+      "n": 48,
+      "pair": 6,
+      "single": 2,
+      "stable_correct": 40,
+      "stable_correct_ci": [
+        0.704222,
+        0.913045
+      ],
+      "stable_correct_rate": 0.833333,
+      "stable_wrong": 0,
+      "unresolved": 0
+    },
+    "reject": {
+      "correct": 86,
+      "correct_ci": [
+        0.818778,
+        0.942428
+      ],
+      "correct_rate": 0.895833,
+      "empty": 0,
+      "n": 96,
+      "pair": 17,
+      "single": 11,
+      "stable_correct": 68,
+      "stable_correct_ci": [
+        0.610801,
+        0.789834
+      ],
+      "stable_correct_rate": 0.708333,
+      "stable_wrong": 0,
+      "unresolved": 0
+    },
+    "retry": {
+      "correct": 90,
+      "correct_ci": [
+        0.870291,
+        0.971043
+      ],
+      "correct_rate": 0.9375,
+      "empty": 0,
+      "n": 96,
+      "pair": 8,
+      "single": 12,
+      "stable_correct": 75,
+      "stable_correct_ci": [
+        0.688621,
+        0.852237
+      ],
+      "stable_correct_rate": 0.78125,
+      "stable_wrong": 1,
+      "unresolved": 0
+    },
+    "scan": {
+      "correct": 41,
+      "correct_ci": [
+        0.728328,
+        0.927518
+      ],
+      "correct_rate": 0.854167,
+      "empty": 0,
+      "n": 48,
+      "pair": 15,
+      "single": 7,
+      "stable_correct": 26,
+      "stable_correct_ci": [
+        0.402911,
+        0.674248
+      ],
+      "stable_correct_rate": 0.541667,
+      "stable_wrong": 0,
+      "unresolved": 0
+    },
+    "wait": {
+      "correct": 92,
+      "correct_ci": [
+        0.897718,
+        0.983679
+      ],
+      "correct_rate": 0.958333,
+      "empty": 0,
+      "n": 96,
+      "pair": 9,
+      "single": 12,
+      "stable_correct": 75,
+      "stable_correct_ci": [
+        0.688621,
+        0.852237
+      ],
+      "stable_correct_rate": 0.78125,
+      "stable_wrong": 0,
+      "unresolved": 0
+    }
+  },
+  "by_traffic": {
+    "ordinary": {
+      "bytes": 20408986,
+      "injected": 1302,
+      "n": 192,
+      "policies": {
+        "all_scores": {
+          "any_change": 0,
+          "byte_rate": 0.3770309,
+          "bytes": 7694819,
+          "capture_rate": 0.93702,
+          "captured": 1220,
+          "changed_rate": 0.0,
+          "changed_worlds": 0,
+          "correct": 183,
+          "correct_ci": [
+            0.913328,
+            0.975146
+          ],
+          "correct_rate": 0.953125,
+          "downstream_us": {
+            "p50": 2926.688,
+            "p95": 432630.917
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 2777.229,
+            "p95": 432320.625
+          },
+          "n": 192,
+          "pair": 19,
+          "replay_us": {
+            "p50": 153335.438,
+            "p95": 762769.042
+          },
+          "select_us": {
+            "p50": 24060.625,
+            "p95": 601688.0
+          },
+          "single": 14,
+          "stable_correct": 159,
+          "stable_correct_ci": [
+            0.76846,
+            0.874918
+          ],
+          "stable_correct_rate": 0.828125,
+          "stable_wrong": 0,
+          "traces": 3299,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 140,
+            "transitions": 252,
+            "us": {
+              "batched": {
+                "p50": 3.744,
+                "p95": 11.449
+              },
+              "early": {
+                "p50": 2.901,
+                "p95": 9.942
+              },
+              "early_bound": {
+                "p50": 2.034,
+                "p95": 3.278
+              },
+              "groups": {
+                "p50": 2.244,
+                "p95": 4.367
+              },
+              "groups_bound": {
+                "p50": 1.998,
+                "p95": 3.435
+              },
+              "portable": {
+                "p50": 24.02,
+                "p95": 94.291
+              }
+            }
+          }
+        },
+        "collector": {
+          "any_change": 78,
+          "byte_rate": 0.2030141,
+          "bytes": 4143312,
+          "capture_rate": 0.731951,
+          "captured": 953,
+          "changed_rate": 0.1745566,
+          "changed_worlds": 39447,
+          "correct": 161,
+          "correct_ci": [
+            0.779942,
+            0.883861
+          ],
+          "correct_rate": 0.838542,
+          "downstream_us": {
+            "p50": 1080.376,
+            "p95": 322163.833
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1060.458,
+            "p95": 322148.333
+          },
+          "n": 192,
+          "pair": 41,
+          "replay_us": {
+            "p50": 10226.103,
+            "p95": 517464.708
+          },
+          "select_us": {
+            "p50": 4026.0,
+            "p95": 440907.042
+          },
+          "single": 39,
+          "stable_correct": 111,
+          "stable_correct_ci": [
+            0.507409,
+            0.645776
+          ],
+          "stable_correct_rate": 0.578125,
+          "stable_wrong": 1,
+          "traces": 1723,
+          "unresolved": 0,
+          "verification": {
+            "hard": 6,
+            "merges": 520,
+            "transitions": 1048,
+            "us": {
+              "batched": {
+                "p50": 2.08,
+                "p95": 3.841
+              },
+              "early": {
+                "p50": 1.87,
+                "p95": 3.198
+              },
+              "early_bound": {
+                "p50": 1.676,
+                "p95": 2.267
+              },
+              "groups": {
+                "p50": 1.745,
+                "p95": 3.367
+              },
+              "groups_bound": {
+                "p50": 1.608,
+                "p95": 2.913
+              },
+              "portable": {
+                "p50": 22.959,
+                "p95": 78.0
+              }
+            }
+          }
+        },
+        "full": {
+          "any_change": 0,
+          "byte_rate": 1.0,
+          "bytes": 20408986,
+          "capture_rate": 1.0,
+          "captured": 1302,
+          "changed_rate": 0.0,
+          "changed_worlds": 0,
+          "correct": 183,
+          "correct_ci": [
+            0.913328,
+            0.975146
+          ],
+          "correct_rate": 0.953125,
+          "downstream_us": {
+            "p50": 70329.958,
+            "p95": 758094.459
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 62989.813,
+            "p95": 758052.25
+          },
+          "n": 192,
+          "pair": 19,
+          "replay_us": {
+            "p50": 70329.958,
+            "p95": 758094.459
+          },
+          "select_us": {
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "single": 14,
+          "stable_correct": 159,
+          "stable_correct_ci": [
+            0.76846,
+            0.874918
+          ],
+          "stable_correct_rate": 0.828125,
+          "stable_wrong": 0,
+          "traces": 9216,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 140,
+            "transitions": 252,
+            "us": {
+              "batched": {
+                "p50": 18.484,
+                "p95": 1122.428
+              },
+              "early": {
+                "p50": 9.694,
+                "p95": 536.575
+              },
+              "early_bound": {
+                "p50": 2.702,
+                "p95": 6.088
+              },
+              "groups": {
+                "p50": 3.38,
+                "p95": 13.515
+              },
+              "groups_bound": {
+                "p50": 2.661,
+                "p95": 5.117
+              },
+              "portable": {
+                "p50": 44.188,
+                "p95": 167.875
+              }
+            }
+          }
+        },
+        "head20": {
+          "any_change": 171,
+          "byte_rate": 0.1997735,
+          "bytes": 4077174,
+          "capture_rate": 0.1851,
+          "captured": 241,
+          "changed_rate": 0.3687739,
+          "changed_worlds": 83337,
+          "correct": 126,
+          "correct_ci": [
+            0.586595,
+            0.719776
+          ],
+          "correct_rate": 0.65625,
+          "downstream_us": {
+            "p50": 1142.958,
+            "p95": 276815.417
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1103.312,
+            "p95": 264629.875
+          },
+          "n": 192,
+          "pair": 33,
+          "replay_us": {
+            "p50": 1688.957,
+            "p95": 282809.125
+          },
+          "select_us": {
+            "p50": 133.75,
+            "p95": 23635.375
+          },
+          "single": 131,
+          "stable_correct": 23,
+          "stable_correct_ci": [
+            0.081164,
+            0.173335
+          ],
+          "stable_correct_rate": 0.119792,
+          "stable_wrong": 5,
+          "traces": 1831,
+          "unresolved": 0,
+          "verification": {
+            "hard": 4,
+            "merges": 314,
+            "transitions": 666,
+            "us": {
+              "batched": {
+                "p50": 2.194,
+                "p95": 3.597
+              },
+              "early": {
+                "p50": 1.683,
+                "p95": 3.336
+              },
+              "early_bound": {
+                "p50": 1.672,
+                "p95": 2.098
+              },
+              "groups": {
+                "p50": 1.693,
+                "p95": 2.689
+              },
+              "groups_bound": {
+                "p50": 1.679,
+                "p95": 2.488
+              },
+              "portable": {
+                "p50": 36.313,
+                "p95": 230.625
+              }
+            }
+          }
+        },
+        "mw_10": {
+          "any_change": 36,
+          "byte_rate": 0.09305,
+          "bytes": 1899056,
+          "capture_rate": 0.488479,
+          "captured": 636,
+          "changed_rate": 0.0411534,
+          "changed_worlds": 9300,
+          "correct": 180,
+          "correct_ci": [
+            0.893947,
+            0.963889
+          ],
+          "correct_rate": 0.9375,
+          "downstream_us": {
+            "p50": 446.375,
+            "p95": 123391.542
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 428.021,
+            "p95": 123376.583
+          },
+          "n": 192,
+          "pair": 7,
+          "replay_us": {
+            "p50": 203065.438,
+            "p95": 825421.75
+          },
+          "select_us": {
+            "p50": 163113.979,
+            "p95": 824236.083
+          },
+          "single": 29,
+          "stable_correct": 156,
+          "stable_correct_ci": [
+            0.751363,
+            0.861378
+          ],
+          "stable_correct_rate": 0.8125,
+          "stable_wrong": 0,
+          "traces": 810,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 66,
+            "transitions": 130,
+            "us": {
+              "batched": {
+                "p50": 0.87,
+                "p95": 1.181
+              },
+              "early": {
+                "p50": 0.881,
+                "p95": 1.186
+              },
+              "early_bound": {
+                "p50": 0.79,
+                "p95": 1.039
+              },
+              "groups": {
+                "p50": 0.808,
+                "p95": 1.065
+              },
+              "groups_bound": {
+                "p50": 0.742,
+                "p95": 0.994
+              },
+              "portable": {
+                "p50": 14.166,
+                "p95": 36.75
+              }
+            }
+          }
+        },
+        "mw_20": {
+          "any_change": 15,
+          "byte_rate": 0.1922767,
+          "bytes": 3924173,
+          "capture_rate": 0.87788,
+          "captured": 1143,
+          "changed_rate": 0.0196563,
+          "changed_worlds": 4442,
+          "correct": 183,
+          "correct_ci": [
+            0.913328,
+            0.975146
+          ],
+          "correct_rate": 0.953125,
+          "downstream_us": {
+            "p50": 1228.313,
+            "p95": 239117.625
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1155.521,
+            "p95": 239081.0
+          },
+          "n": 192,
+          "pair": 13,
+          "replay_us": {
+            "p50": 209442.271,
+            "p95": 943993.418
+          },
+          "select_us": {
+            "p50": 165203.5,
+            "p95": 824231.832
+          },
+          "single": 20,
+          "stable_correct": 159,
+          "stable_correct_ci": [
+            0.76846,
+            0.874918
+          ],
+          "stable_correct_rate": 0.828125,
+          "stable_wrong": 0,
+          "traces": 1652,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 140,
+            "transitions": 252,
+            "us": {
+              "batched": {
+                "p50": 2.087,
+                "p95": 2.95
+              },
+              "early": {
+                "p50": 1.826,
+                "p95": 2.294
+              },
+              "early_bound": {
+                "p50": 1.644,
+                "p95": 2.214
+              },
+              "groups": {
+                "p50": 1.727,
+                "p95": 2.87
+              },
+              "groups_bound": {
+                "p50": 1.598,
+                "p95": 1.904
+              },
+              "portable": {
+                "p50": 17.917,
+                "p95": 49.583
+              }
+            }
+          }
+        },
+        "mw_30": {
+          "any_change": 4,
+          "byte_rate": 0.2922808,
+          "bytes": 5965154,
+          "capture_rate": 0.99232,
+          "captured": 1292,
+          "changed_rate": 4.43e-05,
+          "changed_worlds": 10,
+          "correct": 183,
+          "correct_ci": [
+            0.913328,
+            0.975146
+          ],
+          "correct_rate": 0.953125,
+          "downstream_us": {
+            "p50": 2167.146,
+            "p95": 311611.833
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 2117.271,
+            "p95": 311595.666
+          },
+          "n": 192,
+          "pair": 19,
+          "replay_us": {
+            "p50": 214538.396,
+            "p95": 978384.334
+          },
+          "select_us": {
+            "p50": 163115.396,
+            "p95": 824229.875
+          },
+          "single": 14,
+          "stable_correct": 159,
+          "stable_correct_ci": [
+            0.76846,
+            0.874918
+          ],
+          "stable_correct_rate": 0.828125,
+          "stable_wrong": 0,
+          "traces": 2550,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 140,
+            "transitions": 252,
+            "us": {
+              "batched": {
+                "p50": 2.83,
+                "p95": 6.117
+              },
+              "early": {
+                "p50": 2.435,
+                "p95": 4.861
+              },
+              "early_bound": {
+                "p50": 1.875,
+                "p95": 2.424
+              },
+              "groups": {
+                "p50": 2.032,
+                "p95": 3.682
+              },
+              "groups_bound": {
+                "p50": 1.823,
+                "p95": 2.586
+              },
+              "portable": {
+                "p50": 21.042,
+                "p95": 66.625
+              }
+            }
+          }
+        },
+        "mw_equal": {
+          "any_change": 0,
+          "byte_rate": 0.1911728,
+          "bytes": 3901642,
+          "capture_rate": 0.90937,
+          "captured": 1184,
+          "changed_rate": 0.0,
+          "changed_worlds": 0,
+          "correct": 183,
+          "correct_ci": [
+            0.913328,
+            0.975146
+          ],
+          "correct_rate": 0.953125,
+          "downstream_us": {
+            "p50": 920.792,
+            "p95": 155859.833
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 905.605,
+            "p95": 155848.75
+          },
+          "n": 192,
+          "pair": 19,
+          "replay_us": {
+            "p50": 187739.166,
+            "p95": 865893.832
+          },
+          "select_us": {
+            "p50": 163118.813,
+            "p95": 844183.791
+          },
+          "single": 14,
+          "stable_correct": 159,
+          "stable_correct_ci": [
+            0.76846,
+            0.874918
+          ],
+          "stable_correct_rate": 0.828125,
+          "stable_wrong": 0,
+          "traces": 1633,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 140,
+            "transitions": 252,
+            "us": {
+              "batched": {
+                "p50": 2.072,
+                "p95": 3.862
+              },
+              "early": {
+                "p50": 1.793,
+                "p95": 2.612
+              },
+              "early_bound": {
+                "p50": 1.628,
+                "p95": 2.326
+              },
+              "groups": {
+                "p50": 1.714,
+                "p95": 2.512
+              },
+              "groups_bound": {
+                "p50": 1.597,
+                "p95": 2.147
+              },
+              "portable": {
+                "p50": 17.917,
+                "p95": 53.875
+              }
+            }
+          }
+        },
+        "projection": {
+          "any_change": 0,
+          "byte_rate": 0.1911728,
+          "bytes": 3901642,
+          "capture_rate": 0.90937,
+          "captured": 1184,
+          "changed_rate": 0.0,
+          "changed_worlds": 0,
+          "correct": 183,
+          "correct_ci": [
+            0.913328,
+            0.975146
+          ],
+          "correct_rate": 0.953125,
+          "downstream_us": {
+            "p50": 920.792,
+            "p95": 155859.833
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 905.605,
+            "p95": 155848.75
+          },
+          "n": 192,
+          "pair": 19,
+          "replay_us": {
+            "p50": 53872.646,
+            "p95": 602525.708
+          },
+          "select_us": {
+            "p50": 20921.188,
+            "p95": 601723.666
+          },
+          "single": 14,
+          "stable_correct": 159,
+          "stable_correct_ci": [
+            0.76846,
+            0.874918
+          ],
+          "stable_correct_rate": 0.828125,
+          "stable_wrong": 0,
+          "traces": 1633,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 140,
+            "transitions": 252,
+            "us": {
+              "batched": {
+                "p50": 2.072,
+                "p95": 3.862
+              },
+              "early": {
+                "p50": 1.793,
+                "p95": 2.612
+              },
+              "early_bound": {
+                "p50": 1.628,
+                "p95": 2.326
+              },
+              "groups": {
+                "p50": 1.714,
+                "p95": 2.512
+              },
+              "groups_bound": {
+                "p50": 1.597,
+                "p95": 2.147
+              },
+              "portable": {
+                "p50": 17.917,
+                "p95": 53.875
+              }
+            }
+          }
+        },
+        "tail_10": {
+          "any_change": 157,
+          "byte_rate": 0.0930513,
+          "bytes": 1899082,
+          "capture_rate": 0.222734,
+          "captured": 290,
+          "changed_rate": 0.4234282,
+          "changed_worlds": 95688,
+          "correct": 114,
+          "correct_ci": [
+            0.523101,
+            0.660721
+          ],
+          "correct_rate": 0.59375,
+          "downstream_us": {
+            "p50": 467.332,
+            "p95": 111348.792
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 417.459,
+            "p95": 111319.542
+          },
+          "n": 192,
+          "pair": 47,
+          "replay_us": {
+            "p50": 109161.918,
+            "p95": 821686.75
+          },
+          "select_us": {
+            "p50": 44004.334,
+            "p95": 811647.166
+          },
+          "single": 105,
+          "stable_correct": 38,
+          "stable_correct_ci": [
+            0.147727,
+            0.259957
+          ],
+          "stable_correct_rate": 0.197917,
+          "stable_wrong": 2,
+          "traces": 783,
+          "unresolved": 0,
+          "verification": {
+            "hard": 12,
+            "merges": 1031,
+            "transitions": 2135,
+            "us": {
+              "batched": {
+                "p50": 0.884,
+                "p95": 1.171
+              },
+              "early": {
+                "p50": 0.78,
+                "p95": 1.035
+              },
+              "early_bound": {
+                "p50": 0.78,
+                "p95": 1.005
+              },
+              "groups": {
+                "p50": 0.803,
+                "p95": 1.031
+              },
+              "groups_bound": {
+                "p50": 0.77,
+                "p95": 1.002
+              },
+              "portable": {
+                "p50": 28.688,
+                "p95": 157.167
+              }
+            }
+          }
+        },
+        "tail_20": {
+          "any_change": 108,
+          "byte_rate": 0.192442,
+          "bytes": 3927547,
+          "capture_rate": 0.480031,
+          "captured": 625,
+          "changed_rate": 0.2186836,
+          "changed_worlds": 49419,
+          "correct": 153,
+          "correct_ci": [
+            0.734404,
+            0.847699
+          ],
+          "correct_rate": 0.796875,
+          "downstream_us": {
+            "p50": 1009.062,
+            "p95": 287377.459
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 962.875,
+            "p95": 287339.75
+          },
+          "n": 192,
+          "pair": 43,
+          "replay_us": {
+            "p50": 182804.563,
+            "p95": 853848.54
+          },
+          "select_us": {
+            "p50": 60462.874,
+            "p95": 811204.333
+          },
+          "single": 61,
+          "stable_correct": 88,
+          "stable_correct_ci": [
+            0.389362,
+            0.528939
+          ],
+          "stable_correct_rate": 0.458333,
+          "stable_wrong": 0,
+          "traces": 1655,
+          "unresolved": 0,
+          "verification": {
+            "hard": 9,
+            "merges": 1019,
+            "transitions": 2019,
+            "us": {
+              "batched": {
+                "p50": 2.131,
+                "p95": 5.233
+              },
+              "early": {
+                "p50": 1.757,
+                "p95": 2.8
+              },
+              "early_bound": {
+                "p50": 1.69,
+                "p95": 2.324
+              },
+              "groups": {
+                "p50": 1.764,
+                "p95": 2.223
+              },
+              "groups_bound": {
+                "p50": 1.667,
+                "p95": 2.433
+              },
+              "portable": {
+                "p50": 28.854,
+                "p95": 166.833
+              }
+            }
+          }
+        },
+        "tail_30": {
+          "any_change": 63,
+          "byte_rate": 0.2928004,
+          "bytes": 5975759,
+          "capture_rate": 0.682028,
+          "captured": 888,
+          "changed_rate": 0.1074368,
+          "changed_worlds": 24279,
+          "correct": 173,
+          "correct_ci": [
+            0.850621,
+            0.93573
+          ],
+          "correct_rate": 0.901042,
+          "downstream_us": {
+            "p50": 4043.854,
+            "p95": 352595.999
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 4022.5,
+            "p95": 352578.916
+          },
+          "n": 192,
+          "pair": 31,
+          "replay_us": {
+            "p50": 208344.728,
+            "p95": 958146.832
+          },
+          "select_us": {
+            "p50": 44013.167,
+            "p95": 811281.708
+          },
+          "single": 36,
+          "stable_correct": 125,
+          "stable_correct_ci": [
+            0.581258,
+            0.7149
+          ],
+          "stable_correct_rate": 0.651042,
+          "stable_wrong": 0,
+          "traces": 2542,
+          "unresolved": 0,
+          "verification": {
+            "hard": 2,
+            "merges": 243,
+            "transitions": 443,
+            "us": {
+              "batched": {
+                "p50": 2.858,
+                "p95": 5.028
+              },
+              "early": {
+                "p50": 2.413,
+                "p95": 4.264
+              },
+              "early_bound": {
+                "p50": 1.879,
+                "p95": 2.839
+              },
+              "groups": {
+                "p50": 2.032,
+                "p95": 2.759
+              },
+              "groups_bound": {
+                "p50": 1.837,
+                "p95": 2.405
+              },
+              "portable": {
+                "p50": 21.917,
+                "p95": 70.5
+              }
+            }
+          }
+        },
+        "tail_equal": {
+          "any_change": 119,
+          "byte_rate": 0.1844447,
+          "bytes": 3764330,
+          "capture_rate": 0.460061,
+          "captured": 599,
+          "changed_rate": 0.233844,
+          "changed_worlds": 52845,
+          "correct": 153,
+          "correct_ci": [
+            0.734404,
+            0.847699
+          ],
+          "correct_rate": 0.796875,
+          "downstream_us": {
+            "p50": 931.583,
+            "p95": 201557.875
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 869.917,
+            "p95": 201513.917
+          },
+          "n": 192,
+          "pair": 42,
+          "replay_us": {
+            "p50": 154323.312,
+            "p95": 888489.167
+          },
+          "select_us": {
+            "p50": 59590.584,
+            "p95": 811198.417
+          },
+          "single": 74,
+          "stable_correct": 76,
+          "stable_correct_ci": [
+            0.329356,
+            0.466398
+          ],
+          "stable_correct_rate": 0.395833,
+          "stable_wrong": 0,
+          "traces": 1586,
+          "unresolved": 0,
+          "verification": {
+            "hard": 5,
+            "merges": 552,
+            "transitions": 1016,
+            "us": {
+              "batched": {
+                "p50": 1.822,
+                "p95": 3.299
+              },
+              "early": {
+                "p50": 1.677,
+                "p95": 2.376
+              },
+              "early_bound": {
+                "p50": 1.523,
+                "p95": 2.124
+              },
+              "groups": {
+                "p50": 1.561,
+                "p95": 2.343
+              },
+              "groups_bound": {
+                "p50": 1.46,
+                "p95": 2.159
+              },
+              "portable": {
+                "p50": 30.312,
+                "p95": 64.666
+              }
+            }
+          }
+        },
+        "uniform_10": {
+          "any_change": 178,
+          "byte_rate": 0.0924287,
+          "bytes": 1886377,
+          "capture_rate": 0.096774,
+          "captured": 126,
+          "changed_rate": 0.4583068,
+          "changed_worlds": 103570,
+          "correct": 104,
+          "correct_ci": [
+            0.471061,
+            0.610638
+          ],
+          "correct_rate": 0.541667,
+          "downstream_us": {
+            "p50": 468.084,
+            "p95": 134067.667
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 424.062,
+            "p95": 134049.292
+          },
+          "n": 192,
+          "pair": 27,
+          "replay_us": {
+            "p50": 6264.646,
+            "p95": 627199.167
+          },
+          "select_us": {
+            "p50": 3814.709,
+            "p95": 580893.25
+          },
+          "single": 120,
+          "stable_correct": 14,
+          "stable_correct_ci": [
+            0.043929,
+            0.118659
+          ],
+          "stable_correct_rate": 0.072917,
+          "stable_wrong": 31,
+          "traces": 864,
+          "unresolved": 0,
+          "verification": {
+            "hard": 6,
+            "merges": 406,
+            "transitions": 958,
+            "us": {
+              "batched": {
+                "p50": 0.887,
+                "p95": 1.193
+              },
+              "early": {
+                "p50": 0.858,
+                "p95": 1.15
+              },
+              "early_bound": {
+                "p50": 0.817,
+                "p95": 1.089
+              },
+              "groups": {
+                "p50": 0.815,
+                "p95": 1.086
+              },
+              "groups_bound": {
+                "p50": 0.813,
+                "p95": 1.056
+              },
+              "portable": {
+                "p50": 28.083,
+                "p95": 129.5
+              }
+            }
+          }
+        },
+        "uniform_20": {
+          "any_change": 156,
+          "byte_rate": 0.1918444,
+          "bytes": 3915350,
+          "capture_rate": 0.19278,
+          "captured": 251,
+          "changed_rate": 0.3627115,
+          "changed_worlds": 81967,
+          "correct": 121,
+          "correct_ci": [
+            0.559995,
+            0.695313
+          ],
+          "correct_rate": 0.630208,
+          "downstream_us": {
+            "p50": 972.167,
+            "p95": 178991.208
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 907.896,
+            "p95": 176346.375
+          },
+          "n": 192,
+          "pair": 40,
+          "replay_us": {
+            "p50": 9658.001,
+            "p95": 630703.166
+          },
+          "select_us": {
+            "p50": 3904.709,
+            "p95": 626496.708
+          },
+          "single": 114,
+          "stable_correct": 36,
+          "stable_correct_ci": [
+            0.138622,
+            0.248637
+          ],
+          "stable_correct_rate": 0.1875,
+          "stable_wrong": 2,
+          "traces": 1786,
+          "unresolved": 0,
+          "verification": {
+            "hard": 2,
+            "merges": 153,
+            "transitions": 337,
+            "us": {
+              "batched": {
+                "p50": 2.166,
+                "p95": 4.85
+              },
+              "early": {
+                "p50": 1.788,
+                "p95": 3.244
+              },
+              "early_bound": {
+                "p50": 1.693,
+                "p95": 2.583
+              },
+              "groups": {
+                "p50": 1.771,
+                "p95": 3.203
+              },
+              "groups_bound": {
+                "p50": 1.693,
+                "p95": 2.457
+              },
+              "portable": {
+                "p50": 35.605,
+                "p95": 95.625
+              }
+            }
+          }
+        },
+        "uniform_30": {
+          "any_change": 136,
+          "byte_rate": 0.2920876,
+          "bytes": 5961211,
+          "capture_rate": 0.277266,
+          "captured": 361,
+          "changed_rate": 0.3123407,
+          "changed_worlds": 70584,
+          "correct": 130,
+          "correct_ci": [
+            0.60803,
+            0.73919
+          ],
+          "correct_rate": 0.677083,
+          "downstream_us": {
+            "p50": 1785.791,
+            "p95": 289166.875
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1754.999,
+            "p95": 289123.75
+          },
+          "n": 192,
+          "pair": 40,
+          "replay_us": {
+            "p50": 15798.75,
+            "p95": 631549.75
+          },
+          "select_us": {
+            "p50": 3886.668,
+            "p95": 580897.167
+          },
+          "single": 95,
+          "stable_correct": 56,
+          "stable_correct_ci": [
+            0.231963,
+            0.359543
+          ],
+          "stable_correct_rate": 0.291667,
+          "stable_wrong": 1,
+          "traces": 2701,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 87,
+            "transitions": 207,
+            "us": {
+              "batched": {
+                "p50": 2.936,
+                "p95": 5.443
+              },
+              "early": {
+                "p50": 1.921,
+                "p95": 2.791
+              },
+              "early_bound": {
+                "p50": 1.834,
+                "p95": 2.299
+              },
+              "groups": {
+                "p50": 1.953,
+                "p95": 2.735
+              },
+              "groups_bound": {
+                "p50": 1.832,
+                "p95": 2.374
+              },
+              "portable": {
+                "p50": 41.562,
+                "p95": 100.584
+              }
+            }
+          }
+        },
+        "uniform_equal": {
+          "any_change": 159,
+          "byte_rate": 0.1831357,
+          "bytes": 3737614,
+          "capture_rate": 0.182028,
+          "captured": 237,
+          "changed_rate": 0.383567,
+          "changed_worlds": 86680,
+          "correct": 116,
+          "correct_ci": [
+            0.533602,
+            0.670644
+          ],
+          "correct_rate": 0.604167,
+          "downstream_us": {
+            "p50": 986.125,
+            "p95": 216230.0
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 954.083,
+            "p95": 216174.292
+          },
+          "n": 192,
+          "pair": 40,
+          "replay_us": {
+            "p50": 19540.855,
+            "p95": 630808.876
+          },
+          "select_us": {
+            "p50": 3937.251,
+            "p95": 580896.709
+          },
+          "single": 111,
+          "stable_correct": 33,
+          "stable_correct_ci": [
+            0.125082,
+            0.23154
+          ],
+          "stable_correct_rate": 0.171875,
+          "stable_wrong": 8,
+          "traces": 1699,
+          "unresolved": 0,
+          "verification": {
+            "hard": 6,
+            "merges": 401,
+            "transitions": 873,
+            "us": {
+              "batched": {
+                "p50": 2.045,
+                "p95": 3.263
+              },
+              "early": {
+                "p50": 1.653,
+                "p95": 2.76
+              },
+              "early_bound": {
+                "p50": 1.561,
+                "p95": 1.94
+              },
+              "groups": {
+                "p50": 1.633,
+                "p95": 2.89
+              },
+              "groups_bound": {
+                "p50": 1.626,
+                "p95": 2.457
+              },
+              "portable": {
+                "p50": 33.292,
+                "p95": 123.416
+              }
+            }
+          }
+        },
+        "unisage_10": {
+          "any_change": 156,
+          "byte_rate": 0.0920352,
+          "bytes": 1878345,
+          "capture_rate": 0.233487,
+          "captured": 304,
+          "changed_rate": 0.3966608,
+          "changed_worlds": 89639,
+          "correct": 110,
+          "correct_ci": [
+            0.502193,
+            0.64078
+          ],
+          "correct_rate": 0.572917,
+          "downstream_us": {
+            "p50": 451.647,
+            "p95": 94199.916
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 417.938,
+            "p95": 85955.333
+          },
+          "n": 192,
+          "pair": 59,
+          "replay_us": {
+            "p50": 20574352.5,
+            "p95": 27132250.208
+          },
+          "select_us": {
+            "p50": 20571436.021,
+            "p95": 27125668.958
+          },
+          "single": 96,
+          "stable_correct": 35,
+          "stable_correct_ci": [
+            0.134093,
+            0.242954
+          ],
+          "stable_correct_rate": 0.182292,
+          "stable_wrong": 2,
+          "traces": 847,
+          "unresolved": 0,
+          "verification": {
+            "hard": 9,
+            "merges": 844,
+            "transitions": 1900,
+            "us": {
+              "batched": {
+                "p50": 0.92,
+                "p95": 1.377
+              },
+              "early": {
+                "p50": 0.879,
+                "p95": 1.235
+              },
+              "early_bound": {
+                "p50": 0.835,
+                "p95": 1.093
+              },
+              "groups": {
+                "p50": 0.839,
+                "p95": 1.097
+              },
+              "groups_bound": {
+                "p50": 0.817,
+                "p95": 1.091
+              },
+              "portable": {
+                "p50": 28.916,
+                "p95": 157.208
+              }
+            }
+          }
+        },
+        "unisage_20": {
+          "any_change": 93,
+          "byte_rate": 0.192316,
+          "bytes": 3924975,
+          "capture_rate": 0.539939,
+          "captured": 703,
+          "changed_rate": 0.2238477,
+          "changed_worlds": 50586,
+          "correct": 148,
+          "correct_ci": [
+            0.706417,
+            0.824624
+          ],
+          "correct_rate": 0.770833,
+          "downstream_us": {
+            "p50": 1384.376,
+            "p95": 221320.333
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1316.104,
+            "p95": 221301.708
+          },
+          "n": 192,
+          "pair": 39,
+          "replay_us": {
+            "p50": 20582352.604,
+            "p95": 27138790.874
+          },
+          "select_us": {
+            "p50": 20571447.167,
+            "p95": 27125673.874
+          },
+          "single": 48,
+          "stable_correct": 102,
+          "stable_correct_ci": [
+            0.460744,
+            0.60053
+          ],
+          "stable_correct_rate": 0.53125,
+          "stable_wrong": 3,
+          "traces": 1735,
+          "unresolved": 0,
+          "verification": {
+            "hard": 6,
+            "merges": 573,
+            "transitions": 1093,
+            "us": {
+              "batched": {
+                "p50": 2.15,
+                "p95": 3.566
+              },
+              "early": {
+                "p50": 1.927,
+                "p95": 2.545
+              },
+              "early_bound": {
+                "p50": 1.714,
+                "p95": 3.394
+              },
+              "groups": {
+                "p50": 1.797,
+                "p95": 2.617
+              },
+              "groups_bound": {
+                "p50": 1.678,
+                "p95": 2.318
+              },
+              "portable": {
+                "p50": 24.708,
+                "p95": 134.791
+              }
+            }
+          }
+        },
+        "unisage_30": {
+          "any_change": 65,
+          "byte_rate": 0.2923301,
+          "bytes": 5966160,
+          "capture_rate": 0.722734,
+          "captured": 941,
+          "changed_rate": 0.146298,
+          "changed_worlds": 33061,
+          "correct": 158,
+          "correct_ci": [
+            0.762745,
+            0.870421
+          ],
+          "correct_rate": 0.822917,
+          "downstream_us": {
+            "p50": 2526.521,
+            "p95": 306975.417
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 2501.729,
+            "p95": 306954.667
+          },
+          "n": 192,
+          "pair": 30,
+          "replay_us": {
+            "p50": 20665836.646,
+            "p95": 27126997.875
+          },
+          "select_us": {
+            "p50": 20582401.146,
+            "p95": 27125670.833
+          },
+          "single": 36,
+          "stable_correct": 120,
+          "stable_correct_ci": [
+            0.5547,
+            0.690396
+          ],
+          "stable_correct_rate": 0.625,
+          "stable_wrong": 6,
+          "traces": 2648,
+          "unresolved": 0,
+          "verification": {
+            "hard": 4,
+            "merges": 449,
+            "transitions": 825,
+            "us": {
+              "batched": {
+                "p50": 2.973,
+                "p95": 9.037
+              },
+              "early": {
+                "p50": 2.468,
+                "p95": 6.241
+              },
+              "early_bound": {
+                "p50": 1.895,
+                "p95": 3.502
+              },
+              "groups": {
+                "p50": 2.052,
+                "p95": 5.397
+              },
+              "groups_bound": {
+                "p50": 1.85,
+                "p95": 2.697
+              },
+              "portable": {
+                "p50": 21.812,
+                "p95": 59.417
+              }
+            }
+          }
+        },
+        "unisage_equal": {
+          "any_change": 103,
+          "byte_rate": 0.183444,
+          "bytes": 3743907,
+          "capture_rate": 0.510753,
+          "captured": 665,
+          "changed_rate": 0.2194182,
+          "changed_worlds": 49585,
+          "correct": 146,
+          "correct_ci": [
+            0.695312,
+            0.815306
+          ],
+          "correct_rate": 0.760417,
+          "downstream_us": {
+            "p50": 991.875,
+            "p95": 241438.917
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 962.958,
+            "p95": 239460.792
+          },
+          "n": 192,
+          "pair": 41,
+          "replay_us": {
+            "p50": 20580244.251,
+            "p95": 27147746.792
+          },
+          "select_us": {
+            "p50": 20571439.688,
+            "p95": 27125674.083
+          },
+          "single": 58,
+          "stable_correct": 88,
+          "stable_correct_ci": [
+            0.389362,
+            0.528939
+          ],
+          "stable_correct_rate": 0.458333,
+          "stable_wrong": 5,
+          "traces": 1649,
+          "unresolved": 0,
+          "verification": {
+            "hard": 5,
+            "merges": 441,
+            "transitions": 833,
+            "us": {
+              "batched": {
+                "p50": 1.894,
+                "p95": 3.36
+              },
+              "early": {
+                "p50": 1.726,
+                "p95": 3.042
+              },
+              "early_bound": {
+                "p50": 1.587,
+                "p95": 2.126
+              },
+              "groups": {
+                "p50": 1.649,
+                "p95": 2.144
+              },
+              "groups_bound": {
+                "p50": 1.553,
+                "p95": 2.149
+              },
+              "portable": {
+                "p50": 25.417,
+                "p95": 84.666
+              }
+            }
+          }
+        }
+      },
+      "worlds": 225984
+    },
+    "shift": {
+      "bytes": 19509551,
+      "injected": 1049,
+      "n": 192,
+      "policies": {
+        "all_scores": {
+          "any_change": 0,
+          "byte_rate": 0.3933133,
+          "bytes": 7673365,
+          "capture_rate": 0.979028,
+          "captured": 1027,
+          "changed_rate": 0.0,
+          "changed_worlds": 0,
+          "correct": 172,
+          "correct_ci": [
+            0.844587,
+            0.931551
+          ],
+          "correct_rate": 0.895833,
+          "downstream_us": {
+            "p50": 4132.48,
+            "p95": 384866.666
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 4056.854,
+            "p95": 356868.417
+          },
+          "n": 192,
+          "pair": 36,
+          "replay_us": {
+            "p50": 90787.458,
+            "p95": 569754.166
+          },
+          "select_us": {
+            "p50": 10101.854,
+            "p95": 475090.668
+          },
+          "single": 30,
+          "stable_correct": 125,
+          "stable_correct_ci": [
+            0.581258,
+            0.7149
+          ],
+          "stable_correct_rate": 0.651042,
+          "stable_wrong": 1,
+          "traces": 3431,
+          "unresolved": 0,
+          "verification": {
+            "hard": 3,
+            "merges": 930,
+            "transitions": 1618,
+            "us": {
+              "batched": {
+                "p50": 3.742,
+                "p95": 51.914
+              },
+              "early": {
+                "p50": 2.785,
+                "p95": 13.216
+              },
+              "early_bound": {
+                "p50": 2.013,
+                "p95": 2.987
+              },
+              "groups": {
+                "p50": 2.242,
+                "p95": 3.302
+              },
+              "groups_bound": {
+                "p50": 2.002,
+                "p95": 3.647
+              },
+              "portable": {
+                "p50": 27.541,
+                "p95": 118.167
+              }
+            }
+          }
+        },
+        "collector": {
+          "any_change": 101,
+          "byte_rate": 0.2036226,
+          "bytes": 3972586,
+          "capture_rate": 0.701621,
+          "captured": 736,
+          "changed_rate": 0.2344812,
+          "changed_worlds": 52989,
+          "correct": 141,
+          "correct_ci": [
+            0.66775,
+            0.791805
+          ],
+          "correct_rate": 0.734375,
+          "downstream_us": {
+            "p50": 1163.021,
+            "p95": 245896.708
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1073.604,
+            "p95": 245861.75
+          },
+          "n": 192,
+          "pair": 33,
+          "replay_us": {
+            "p50": 27262.835,
+            "p95": 558507.083
+          },
+          "select_us": {
+            "p50": 5036.063,
+            "p95": 486716.875
+          },
+          "single": 58,
+          "stable_correct": 95,
+          "stable_correct_ci": [
+            0.424871,
+            0.564917
+          ],
+          "stable_correct_rate": 0.494792,
+          "stable_wrong": 6,
+          "traces": 1718,
+          "unresolved": 0,
+          "verification": {
+            "hard": 10,
+            "merges": 1463,
+            "transitions": 2751,
+            "us": {
+              "batched": {
+                "p50": 1.947,
+                "p95": 3.734
+              },
+              "early": {
+                "p50": 1.708,
+                "p95": 3.31
+              },
+              "early_bound": {
+                "p50": 1.534,
+                "p95": 2.308
+              },
+              "groups": {
+                "p50": 1.586,
+                "p95": 2.359
+              },
+              "groups_bound": {
+                "p50": 1.486,
+                "p95": 2.05
+              },
+              "portable": {
+                "p50": 27.313,
+                "p95": 138.166
+              }
+            }
+          }
+        },
+        "full": {
+          "any_change": 0,
+          "byte_rate": 1.0,
+          "bytes": 19509551,
+          "capture_rate": 1.0,
+          "captured": 1049,
+          "changed_rate": 0.0,
+          "changed_worlds": 0,
+          "correct": 172,
+          "correct_ci": [
+            0.844587,
+            0.931551
+          ],
+          "correct_rate": 0.895833,
+          "downstream_us": {
+            "p50": 18258.437,
+            "p95": 648472.166
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 16643.208,
+            "p95": 648443.666
+          },
+          "n": 192,
+          "pair": 36,
+          "replay_us": {
+            "p50": 18258.437,
+            "p95": 648472.166
+          },
+          "select_us": {
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "single": 30,
+          "stable_correct": 125,
+          "stable_correct_ci": [
+            0.581258,
+            0.7149
+          ],
+          "stable_correct_rate": 0.651042,
+          "stable_wrong": 1,
+          "traces": 9216,
+          "unresolved": 0,
+          "verification": {
+            "hard": 3,
+            "merges": 930,
+            "transitions": 1618,
+            "us": {
+              "batched": {
+                "p50": 15.822,
+                "p95": 1381.757
+              },
+              "early": {
+                "p50": 9.497,
+                "p95": 155.436
+              },
+              "early_bound": {
+                "p50": 2.714,
+                "p95": 4.544
+              },
+              "groups": {
+                "p50": 3.335,
+                "p95": 6.301
+              },
+              "groups_bound": {
+                "p50": 2.65,
+                "p95": 4.215
+              },
+              "portable": {
+                "p50": 47.229,
+                "p95": 639.375
+              }
+            }
+          }
+        },
+        "head20": {
+          "any_change": 167,
+          "byte_rate": 0.2060902,
+          "bytes": 4020727,
+          "capture_rate": 0.21163,
+          "captured": 222,
+          "changed_rate": 0.4224945,
+          "changed_worlds": 95477,
+          "correct": 110,
+          "correct_ci": [
+            0.502193,
+            0.64078
+          ],
+          "correct_rate": 0.572917,
+          "downstream_us": {
+            "p50": 1140.833,
+            "p95": 251550.333
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1056.979,
+            "p95": 251512.708
+          },
+          "n": 192,
+          "pair": 37,
+          "replay_us": {
+            "p50": 1439.146,
+            "p95": 283116.083
+          },
+          "select_us": {
+            "p50": 131.895,
+            "p95": 8613.042
+          },
+          "single": 125,
+          "stable_correct": 26,
+          "stable_correct_ci": [
+            0.094115,
+            0.191021
+          ],
+          "stable_correct_rate": 0.135417,
+          "stable_wrong": 4,
+          "traces": 1891,
+          "unresolved": 0,
+          "verification": {
+            "hard": 9,
+            "merges": 759,
+            "transitions": 1623,
+            "us": {
+              "batched": {
+                "p50": 2.099,
+                "p95": 3.225
+              },
+              "early": {
+                "p50": 1.67,
+                "p95": 2.667
+              },
+              "early_bound": {
+                "p50": 1.623,
+                "p95": 2.11
+              },
+              "groups": {
+                "p50": 1.659,
+                "p95": 2.336
+              },
+              "groups_bound": {
+                "p50": 1.637,
+                "p95": 2.093
+              },
+              "portable": {
+                "p50": 35.416,
+                "p95": 164.083
+              }
+            }
+          }
+        },
+        "mw_10": {
+          "any_change": 70,
+          "byte_rate": 0.091691,
+          "bytes": 1788850,
+          "capture_rate": 0.505243,
+          "captured": 530,
+          "changed_rate": 0.1221104,
+          "changed_worlds": 27595,
+          "correct": 161,
+          "correct_ci": [
+            0.779942,
+            0.883861
+          ],
+          "correct_rate": 0.838542,
+          "downstream_us": {
+            "p50": 407.208,
+            "p95": 130169.792
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 381.0,
+            "p95": 130148.375
+          },
+          "n": 192,
+          "pair": 8,
+          "replay_us": {
+            "p50": 42783.291,
+            "p95": 791873.75
+          },
+          "select_us": {
+            "p50": 19902.186,
+            "p95": 785875.375
+          },
+          "single": 60,
+          "stable_correct": 122,
+          "stable_correct_ci": [
+            0.565298,
+            0.700223
+          ],
+          "stable_correct_rate": 0.635417,
+          "stable_wrong": 2,
+          "traces": 788,
+          "unresolved": 0,
+          "verification": {
+            "hard": 2,
+            "merges": 211,
+            "transitions": 475,
+            "us": {
+              "batched": {
+                "p50": 0.87,
+                "p95": 1.157
+              },
+              "early": {
+                "p50": 0.858,
+                "p95": 1.185
+              },
+              "early_bound": {
+                "p50": 0.782,
+                "p95": 1.029
+              },
+              "groups": {
+                "p50": 0.802,
+                "p95": 1.053
+              },
+              "groups_bound": {
+                "p50": 0.745,
+                "p95": 0.991
+              },
+              "portable": {
+                "p50": 14.5,
+                "p95": 58.833
+              }
+            }
+          }
+        },
+        "mw_20": {
+          "any_change": 46,
+          "byte_rate": 0.1921865,
+          "bytes": 3749473,
+          "capture_rate": 0.902765,
+          "captured": 947,
+          "changed_rate": 0.0767532,
+          "changed_worlds": 17345,
+          "correct": 165,
+          "correct_ci": [
+            0.803131,
+            0.901521
+          ],
+          "correct_rate": 0.859375,
+          "downstream_us": {
+            "p50": 958.021,
+            "p95": 187215.208
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 922.729,
+            "p95": 187197.666
+          },
+          "n": 192,
+          "pair": 23,
+          "replay_us": {
+            "p50": 59134.416,
+            "p95": 827810.875
+          },
+          "select_us": {
+            "p50": 19904.395,
+            "p95": 785883.167
+          },
+          "single": 44,
+          "stable_correct": 124,
+          "stable_correct_ci": [
+            0.575929,
+            0.710016
+          ],
+          "stable_correct_rate": 0.645833,
+          "stable_wrong": 1,
+          "traces": 1646,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 140,
+            "transitions": 252,
+            "us": {
+              "batched": {
+                "p50": 1.921,
+                "p95": 3.193
+              },
+              "early": {
+                "p50": 1.724,
+                "p95": 2.884
+              },
+              "early_bound": {
+                "p50": 1.553,
+                "p95": 2.425
+              },
+              "groups": {
+                "p50": 1.622,
+                "p95": 3.763
+              },
+              "groups_bound": {
+                "p50": 1.514,
+                "p95": 2.068
+              },
+              "portable": {
+                "p50": 18.584,
+                "p95": 51.917
+              }
+            }
+          }
+        },
+        "mw_30": {
+          "any_change": 13,
+          "byte_rate": 0.2919421,
+          "bytes": 5695659,
+          "capture_rate": 0.99142,
+          "captured": 1040,
+          "changed_rate": 0.012315,
+          "changed_worlds": 2783,
+          "correct": 169,
+          "correct_ci": [
+            0.826665,
+            0.918836
+          ],
+          "correct_rate": 0.880208,
+          "downstream_us": {
+            "p50": 3281.062,
+            "p95": 297549.709
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 3057.563,
+            "p95": 297518.834
+          },
+          "n": 192,
+          "pair": 34,
+          "replay_us": {
+            "p50": 97759.729,
+            "p95": 931447.623
+          },
+          "select_us": {
+            "p50": 19907.644,
+            "p95": 785887.875
+          },
+          "single": 32,
+          "stable_correct": 125,
+          "stable_correct_ci": [
+            0.581258,
+            0.7149
+          ],
+          "stable_correct_rate": 0.651042,
+          "stable_wrong": 1,
+          "traces": 2519,
+          "unresolved": 0,
+          "verification": {
+            "hard": 3,
+            "merges": 819,
+            "transitions": 1435,
+            "us": {
+              "batched": {
+                "p50": 2.808,
+                "p95": 9.747
+              },
+              "early": {
+                "p50": 2.335,
+                "p95": 3.877
+              },
+              "early_bound": {
+                "p50": 1.856,
+                "p95": 2.347
+              },
+              "groups": {
+                "p50": 2.008,
+                "p95": 3.944
+              },
+              "groups_bound": {
+                "p50": 1.815,
+                "p95": 3.093
+              },
+              "portable": {
+                "p50": 22.062,
+                "p95": 200.125
+              }
+            }
+          }
+        },
+        "mw_equal": {
+          "any_change": 0,
+          "byte_rate": 0.2103391,
+          "bytes": 4103621,
+          "capture_rate": 0.961868,
+          "captured": 1009,
+          "changed_rate": 0.0,
+          "changed_worlds": 0,
+          "correct": 172,
+          "correct_ci": [
+            0.844587,
+            0.931551
+          ],
+          "correct_rate": 0.895833,
+          "downstream_us": {
+            "p50": 932.375,
+            "p95": 221800.917
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 895.625,
+            "p95": 221758.042
+          },
+          "n": 192,
+          "pair": 36,
+          "replay_us": {
+            "p50": 58435.895,
+            "p95": 827812.042
+          },
+          "select_us": {
+            "p50": 19457.729,
+            "p95": 785884.292
+          },
+          "single": 30,
+          "stable_correct": 125,
+          "stable_correct_ci": [
+            0.581258,
+            0.7149
+          ],
+          "stable_correct_rate": 0.651042,
+          "stable_wrong": 1,
+          "traces": 1798,
+          "unresolved": 0,
+          "verification": {
+            "hard": 3,
+            "merges": 930,
+            "transitions": 1618,
+            "us": {
+              "batched": {
+                "p50": 2.109,
+                "p95": 4.531
+              },
+              "early": {
+                "p50": 1.781,
+                "p95": 2.507
+              },
+              "early_bound": {
+                "p50": 1.666,
+                "p95": 2.264
+              },
+              "groups": {
+                "p50": 1.752,
+                "p95": 2.203
+              },
+              "groups_bound": {
+                "p50": 1.615,
+                "p95": 2.089
+              },
+              "portable": {
+                "p50": 18.688,
+                "p95": 65.167
+              }
+            }
+          }
+        },
+        "projection": {
+          "any_change": 0,
+          "byte_rate": 0.2103391,
+          "bytes": 4103621,
+          "capture_rate": 0.961868,
+          "captured": 1009,
+          "changed_rate": 0.0,
+          "changed_worlds": 0,
+          "correct": 172,
+          "correct_ci": [
+            0.844587,
+            0.931551
+          ],
+          "correct_rate": 0.895833,
+          "downstream_us": {
+            "p50": 932.375,
+            "p95": 221800.917
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 895.625,
+            "p95": 221758.042
+          },
+          "n": 192,
+          "pair": 36,
+          "replay_us": {
+            "p50": 34354.27,
+            "p95": 532168.624
+          },
+          "select_us": {
+            "p50": 12427.271,
+            "p95": 475228.334
+          },
+          "single": 30,
+          "stable_correct": 125,
+          "stable_correct_ci": [
+            0.581258,
+            0.7149
+          ],
+          "stable_correct_rate": 0.651042,
+          "stable_wrong": 1,
+          "traces": 1798,
+          "unresolved": 0,
+          "verification": {
+            "hard": 3,
+            "merges": 930,
+            "transitions": 1618,
+            "us": {
+              "batched": {
+                "p50": 2.109,
+                "p95": 4.531
+              },
+              "early": {
+                "p50": 1.781,
+                "p95": 2.507
+              },
+              "early_bound": {
+                "p50": 1.666,
+                "p95": 2.264
+              },
+              "groups": {
+                "p50": 1.752,
+                "p95": 2.203
+              },
+              "groups_bound": {
+                "p50": 1.615,
+                "p95": 2.089
+              },
+              "portable": {
+                "p50": 18.688,
+                "p95": 65.167
+              }
+            }
+          }
+        },
+        "tail_10": {
+          "any_change": 167,
+          "byte_rate": 0.0923357,
+          "bytes": 1801429,
+          "capture_rate": 0.222116,
+          "captured": 233,
+          "changed_rate": 0.4915348,
+          "changed_worlds": 111079,
+          "correct": 96,
+          "correct_ci": [
+            0.429973,
+            0.570027
+          ],
+          "correct_rate": 0.5,
+          "downstream_us": {
+            "p50": 438.375,
+            "p95": 118211.084
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 397.312,
+            "p95": 118168.292
+          },
+          "n": 192,
+          "pair": 47,
+          "replay_us": {
+            "p50": 26695.959,
+            "p95": 800418.042
+          },
+          "select_us": {
+            "p50": 11517.188,
+            "p95": 799837.792
+          },
+          "single": 114,
+          "stable_correct": 30,
+          "stable_correct_ci": [
+            0.111695,
+            0.21429
+          ],
+          "stable_correct_rate": 0.15625,
+          "stable_wrong": 1,
+          "traces": 770,
+          "unresolved": 0,
+          "verification": {
+            "hard": 8,
+            "merges": 773,
+            "transitions": 1677,
+            "us": {
+              "batched": {
+                "p50": 0.872,
+                "p95": 1.148
+              },
+              "early": {
+                "p50": 0.763,
+                "p95": 1.017
+              },
+              "early_bound": {
+                "p50": 0.761,
+                "p95": 0.998
+              },
+              "groups": {
+                "p50": 0.771,
+                "p95": 0.954
+              },
+              "groups_bound": {
+                "p50": 0.755,
+                "p95": 1.013
+              },
+              "portable": {
+                "p50": 28.312,
+                "p95": 111.916
+              }
+            }
+          }
+        },
+        "tail_20": {
+          "any_change": 138,
+          "byte_rate": 0.1923752,
+          "bytes": 3753153,
+          "capture_rate": 0.456625,
+          "captured": 479,
+          "changed_rate": 0.3308951,
+          "changed_worlds": 74777,
+          "correct": 127,
+          "correct_ci": [
+            0.59194,
+            0.724642
+          ],
+          "correct_rate": 0.661458,
+          "downstream_us": {
+            "p50": 892.292,
+            "p95": 177888.5
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 844.104,
+            "p95": 177863.208
+          },
+          "n": 192,
+          "pair": 40,
+          "replay_us": {
+            "p50": 62955.438,
+            "p95": 833976.833
+          },
+          "select_us": {
+            "p50": 11520.416,
+            "p95": 799844.001
+          },
+          "single": 88,
+          "stable_correct": 61,
+          "stable_correct_ci": [
+            0.255979,
+            0.386589
+          ],
+          "stable_correct_rate": 0.317708,
+          "stable_wrong": 3,
+          "traces": 1650,
+          "unresolved": 0,
+          "verification": {
+            "hard": 9,
+            "merges": 977,
+            "transitions": 1865,
+            "us": {
+              "batched": {
+                "p50": 2.027,
+                "p95": 2.818
+              },
+              "early": {
+                "p50": 1.682,
+                "p95": 2.241
+              },
+              "early_bound": {
+                "p50": 1.573,
+                "p95": 2.088
+              },
+              "groups": {
+                "p50": 1.663,
+                "p95": 2.619
+              },
+              "groups_bound": {
+                "p50": 1.604,
+                "p95": 2.0
+              },
+              "portable": {
+                "p50": 32.708,
+                "p95": 105.791
+              }
+            }
+          }
+        },
+        "tail_30": {
+          "any_change": 110,
+          "byte_rate": 0.2919131,
+          "bytes": 5695093,
+          "capture_rate": 0.636797,
+          "captured": 668,
+          "changed_rate": 0.239039,
+          "changed_worlds": 54019,
+          "correct": 143,
+          "correct_ci": [
+            0.678741,
+            0.801239
+          ],
+          "correct_rate": 0.744792,
+          "downstream_us": {
+            "p50": 1704.625,
+            "p95": 350690.666
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1617.313,
+            "p95": 350660.0
+          },
+          "n": 192,
+          "pair": 38,
+          "replay_us": {
+            "p50": 89629.146,
+            "p95": 907701.249
+          },
+          "select_us": {
+            "p50": 11588.709,
+            "p95": 799851.709
+          },
+          "single": 63,
+          "stable_correct": 88,
+          "stable_correct_ci": [
+            0.389362,
+            0.528939
+          ],
+          "stable_correct_rate": 0.458333,
+          "stable_wrong": 3,
+          "traces": 2532,
+          "unresolved": 0,
+          "verification": {
+            "hard": 4,
+            "merges": 412,
+            "transitions": 764,
+            "us": {
+              "batched": {
+                "p50": 2.814,
+                "p95": 5.987
+              },
+              "early": {
+                "p50": 2.129,
+                "p95": 3.426
+              },
+              "early_bound": {
+                "p50": 1.86,
+                "p95": 2.583
+              },
+              "groups": {
+                "p50": 1.999,
+                "p95": 2.637
+              },
+              "groups_bound": {
+                "p50": 1.832,
+                "p95": 3.095
+              },
+              "portable": {
+                "p50": 30.209,
+                "p95": 128.375
+              }
+            }
+          }
+        },
+        "tail_equal": {
+          "any_change": 142,
+          "byte_rate": 0.2021729,
+          "bytes": 3944303,
+          "capture_rate": 0.463298,
+          "captured": 486,
+          "changed_rate": 0.3501974,
+          "changed_worlds": 79139,
+          "correct": 124,
+          "correct_ci": [
+            0.575929,
+            0.710016
+          ],
+          "correct_rate": 0.645833,
+          "downstream_us": {
+            "p50": 1094.667,
+            "p95": 238254.208
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1034.146,
+            "p95": 238169.833
+          },
+          "n": 192,
+          "pair": 42,
+          "replay_us": {
+            "p50": 66991.499,
+            "p95": 825503.499
+          },
+          "select_us": {
+            "p50": 11593.583,
+            "p95": 799840.959
+          },
+          "single": 91,
+          "stable_correct": 57,
+          "stable_correct_ci": [
+            0.236747,
+            0.364971
+          ],
+          "stable_correct_rate": 0.296875,
+          "stable_wrong": 2,
+          "traces": 1736,
+          "unresolved": 0,
+          "verification": {
+            "hard": 6,
+            "merges": 668,
+            "transitions": 1292,
+            "us": {
+              "batched": {
+                "p50": 1.843,
+                "p95": 3.708
+              },
+              "early": {
+                "p50": 1.664,
+                "p95": 2.488
+              },
+              "early_bound": {
+                "p50": 1.503,
+                "p95": 2.024
+              },
+              "groups": {
+                "p50": 1.581,
+                "p95": 2.461
+              },
+              "groups_bound": {
+                "p50": 1.49,
+                "p95": 2.113
+              },
+              "portable": {
+                "p50": 34.022,
+                "p95": 118.291
+              }
+            }
+          }
+        },
+        "uniform_10": {
+          "any_change": 185,
+          "byte_rate": 0.0910806,
+          "bytes": 1776941,
+          "capture_rate": 0.100095,
+          "captured": 105,
+          "changed_rate": 0.5366973,
+          "changed_worlds": 121285,
+          "correct": 93,
+          "correct_ci": [
+            0.414688,
+            0.554675
+          ],
+          "correct_rate": 0.484375,
+          "downstream_us": {
+            "p50": 422.375,
+            "p95": 85267.584
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 390.75,
+            "p95": 85239.542
+          },
+          "n": 192,
+          "pair": 33,
+          "replay_us": {
+            "p50": 5012.291,
+            "p95": 473715.665
+          },
+          "select_us": {
+            "p50": 3371.874,
+            "p95": 427035.124
+          },
+          "single": 124,
+          "stable_correct": 9,
+          "stable_correct_ci": [
+            0.024854,
+            0.086672
+          ],
+          "stable_correct_rate": 0.046875,
+          "stable_wrong": 26,
+          "traces": 851,
+          "unresolved": 0,
+          "verification": {
+            "hard": 1,
+            "merges": 29,
+            "transitions": 69,
+            "us": {
+              "batched": {
+                "p50": 0.876,
+                "p95": 1.232
+              },
+              "early": {
+                "p50": 0.81,
+                "p95": 1.144
+              },
+              "early_bound": {
+                "p50": 0.773,
+                "p95": 1.072
+              },
+              "groups": {
+                "p50": 0.792,
+                "p95": 1.08
+              },
+              "groups_bound": {
+                "p50": 0.768,
+                "p95": 1.034
+              },
+              "portable": {
+                "p50": 27.75,
+                "p95": 55.917
+              }
+            }
+          }
+        },
+        "uniform_20": {
+          "any_change": 178,
+          "byte_rate": 0.1906645,
+          "bytes": 3719778,
+          "capture_rate": 0.192564,
+          "captured": 202,
+          "changed_rate": 0.4248221,
+          "changed_worlds": 96003,
+          "correct": 109,
+          "correct_ci": [
+            0.496986,
+            0.635775
+          ],
+          "correct_rate": 0.567708,
+          "downstream_us": {
+            "p50": 1046.23,
+            "p95": 162437.667
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 966.354,
+            "p95": 162393.125
+          },
+          "n": 192,
+          "pair": 39,
+          "replay_us": {
+            "p50": 8035.687,
+            "p95": 538975.708
+          },
+          "select_us": {
+            "p50": 3492.668,
+            "p95": 427038.832
+          },
+          "single": 133,
+          "stable_correct": 15,
+          "stable_correct_ci": [
+            0.047914,
+            0.124886
+          ],
+          "stable_correct_rate": 0.078125,
+          "stable_wrong": 5,
+          "traces": 1766,
+          "unresolved": 0,
+          "verification": {
+            "hard": 3,
+            "merges": 190,
+            "transitions": 398,
+            "us": {
+              "batched": {
+                "p50": 2.142,
+                "p95": 3.523
+              },
+              "early": {
+                "p50": 1.677,
+                "p95": 3.465
+              },
+              "early_bound": {
+                "p50": 1.665,
+                "p95": 2.497
+              },
+              "groups": {
+                "p50": 1.69,
+                "p95": 2.539
+              },
+              "groups_bound": {
+                "p50": 1.675,
+                "p95": 2.09
+              },
+              "portable": {
+                "p50": 35.084,
+                "p95": 109.291
+              }
+            }
+          }
+        },
+        "uniform_30": {
+          "any_change": 157,
+          "byte_rate": 0.2914671,
+          "bytes": 5686393,
+          "capture_rate": 0.29266,
+          "captured": 307,
+          "changed_rate": 0.3682739,
+          "changed_worlds": 83224,
+          "correct": 116,
+          "correct_ci": [
+            0.533602,
+            0.670644
+          ],
+          "correct_rate": 0.604167,
+          "downstream_us": {
+            "p50": 3237.229,
+            "p95": 328869.334
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 2969.916,
+            "p95": 328819.5
+          },
+          "n": 192,
+          "pair": 36,
+          "replay_us": {
+            "p50": 16441.48,
+            "p95": 565223.418
+          },
+          "select_us": {
+            "p50": 3418.833,
+            "p95": 427042.166
+          },
+          "single": 115,
+          "stable_correct": 37,
+          "stable_correct_ci": [
+            0.143167,
+            0.254305
+          ],
+          "stable_correct_rate": 0.192708,
+          "stable_wrong": 4,
+          "traces": 2694,
+          "unresolved": 0,
+          "verification": {
+            "hard": 2,
+            "merges": 124,
+            "transitions": 268,
+            "us": {
+              "batched": {
+                "p50": 2.93,
+                "p95": 5.677
+              },
+              "early": {
+                "p50": 1.856,
+                "p95": 3.495
+              },
+              "early_bound": {
+                "p50": 1.82,
+                "p95": 3.317
+              },
+              "groups": {
+                "p50": 1.895,
+                "p95": 3.084
+              },
+              "groups_bound": {
+                "p50": 1.815,
+                "p95": 2.662
+              },
+              "portable": {
+                "p50": 42.709,
+                "p95": 197.333
+              }
+            }
+          }
+        },
+        "uniform_equal": {
+          "any_change": 179,
+          "byte_rate": 0.2016456,
+          "bytes": 3934015,
+          "capture_rate": 0.194471,
+          "captured": 204,
+          "changed_rate": 0.4747681,
+          "changed_worlds": 107290,
+          "correct": 98,
+          "correct_ci": [
+            0.4402,
+            0.580224
+          ],
+          "correct_rate": 0.510417,
+          "downstream_us": {
+            "p50": 1234.562,
+            "p95": 178014.333
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1173.479,
+            "p95": 177983.917
+          },
+          "n": 192,
+          "pair": 40,
+          "replay_us": {
+            "p50": 7608.355,
+            "p95": 547672.001
+          },
+          "select_us": {
+            "p50": 3399.146,
+            "p95": 427037.207
+          },
+          "single": 127,
+          "stable_correct": 15,
+          "stable_correct_ci": [
+            0.047914,
+            0.124886
+          ],
+          "stable_correct_rate": 0.078125,
+          "stable_wrong": 10,
+          "traces": 1871,
+          "unresolved": 0,
+          "verification": {
+            "hard": 2,
+            "merges": 132,
+            "transitions": 260,
+            "us": {
+              "batched": {
+                "p50": 2.117,
+                "p95": 5.318
+              },
+              "early": {
+                "p50": 1.654,
+                "p95": 4.125
+              },
+              "early_bound": {
+                "p50": 1.606,
+                "p95": 2.677
+              },
+              "groups": {
+                "p50": 1.656,
+                "p95": 2.307
+              },
+              "groups_bound": {
+                "p50": 1.635,
+                "p95": 2.282
+              },
+              "portable": {
+                "p50": 34.604,
+                "p95": 78.667
+              }
+            }
+          }
+        },
+        "unisage_10": {
+          "any_change": 173,
+          "byte_rate": 0.0927608,
+          "bytes": 1809721,
+          "capture_rate": 0.176358,
+          "captured": 185,
+          "changed_rate": 0.5354229,
+          "changed_worlds": 120997,
+          "correct": 88,
+          "correct_ci": [
+            0.389362,
+            0.528939
+          ],
+          "correct_rate": 0.458333,
+          "downstream_us": {
+            "p50": 438.604,
+            "p95": 113691.375
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 402.625,
+            "p95": 113605.416
+          },
+          "n": 192,
+          "pair": 33,
+          "replay_us": {
+            "p50": 24134867.332,
+            "p95": 32340832.375
+          },
+          "select_us": {
+            "p50": 24134609.061,
+            "p95": 32335179.292
+          },
+          "single": 132,
+          "stable_correct": 21,
+          "stable_correct_ci": [
+            0.072659,
+            0.161416
+          ],
+          "stable_correct_rate": 0.109375,
+          "stable_wrong": 6,
+          "traces": 875,
+          "unresolved": 0,
+          "verification": {
+            "hard": 4,
+            "merges": 446,
+            "transitions": 926,
+            "us": {
+              "batched": {
+                "p50": 0.946,
+                "p95": 1.223
+              },
+              "early": {
+                "p50": 0.865,
+                "p95": 1.154
+              },
+              "early_bound": {
+                "p50": 0.832,
+                "p95": 1.066
+              },
+              "groups": {
+                "p50": 0.843,
+                "p95": 1.093
+              },
+              "groups_bound": {
+                "p50": 0.83,
+                "p95": 1.091
+              },
+              "portable": {
+                "p50": 28.895,
+                "p95": 99.416
+              }
+            }
+          }
+        },
+        "unisage_20": {
+          "any_change": 131,
+          "byte_rate": 0.1912274,
+          "bytes": 3730760,
+          "capture_rate": 0.465205,
+          "captured": 488,
+          "changed_rate": 0.2898391,
+          "changed_worlds": 65499,
+          "correct": 126,
+          "correct_ci": [
+            0.586595,
+            0.719776
+          ],
+          "correct_rate": 0.65625,
+          "downstream_us": {
+            "p50": 963.562,
+            "p95": 181118.542
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 941.583,
+            "p95": 181084.709
+          },
+          "n": 192,
+          "pair": 46,
+          "replay_us": {
+            "p50": 24183601.645,
+            "p95": 32339978.999
+          },
+          "select_us": {
+            "p50": 24134621.394,
+            "p95": 32335175.958
+          },
+          "single": 77,
+          "stable_correct": 63,
+          "stable_correct_ci": [
+            0.26565,
+            0.397342
+          ],
+          "stable_correct_rate": 0.328125,
+          "stable_wrong": 6,
+          "traces": 1756,
+          "unresolved": 0,
+          "verification": {
+            "hard": 8,
+            "merges": 985,
+            "transitions": 1857,
+            "us": {
+              "batched": {
+                "p50": 2.149,
+                "p95": 4.583
+              },
+              "early": {
+                "p50": 1.771,
+                "p95": 3.09
+              },
+              "early_bound": {
+                "p50": 1.708,
+                "p95": 2.934
+              },
+              "groups": {
+                "p50": 1.786,
+                "p95": 2.145
+              },
+              "groups_bound": {
+                "p50": 1.672,
+                "p95": 2.601
+              },
+              "portable": {
+                "p50": 33.791,
+                "p95": 103.208
+              }
+            }
+          }
+        },
+        "unisage_30": {
+          "any_change": 103,
+          "byte_rate": 0.2914464,
+          "bytes": 5685989,
+          "capture_rate": 0.666349,
+          "captured": 699,
+          "changed_rate": 0.2183562,
+          "changed_worlds": 49345,
+          "correct": 140,
+          "correct_ci": [
+            0.662271,
+            0.787072
+          ],
+          "correct_rate": 0.729167,
+          "downstream_us": {
+            "p50": 2151.271,
+            "p95": 266562.458
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 2130.146,
+            "p95": 266546.583
+          },
+          "n": 192,
+          "pair": 40,
+          "replay_us": {
+            "p50": 24214737.021,
+            "p95": 32336125.958
+          },
+          "select_us": {
+            "p50": 24134616.874,
+            "p95": 32335187.958
+          },
+          "single": 59,
+          "stable_correct": 88,
+          "stable_correct_ci": [
+            0.389362,
+            0.528939
+          ],
+          "stable_correct_rate": 0.458333,
+          "stable_wrong": 5,
+          "traces": 2666,
+          "unresolved": 0,
+          "verification": {
+            "hard": 4,
+            "merges": 589,
+            "transitions": 1077,
+            "us": {
+              "batched": {
+                "p50": 2.961,
+                "p95": 9.252
+              },
+              "early": {
+                "p50": 2.192,
+                "p95": 2.932
+              },
+              "early_bound": {
+                "p50": 1.874,
+                "p95": 2.741
+              },
+              "groups": {
+                "p50": 2.01,
+                "p95": 4.25
+              },
+              "groups_bound": {
+                "p50": 1.845,
+                "p95": 2.784
+              },
+              "portable": {
+                "p50": 29.709,
+                "p95": 116.083
+              }
+            }
+          }
+        },
+        "unisage_equal": {
+          "any_change": 138,
+          "byte_rate": 0.2021438,
+          "bytes": 3943735,
+          "capture_rate": 0.464252,
+          "captured": 487,
+          "changed_rate": 0.3198899,
+          "changed_worlds": 72290,
+          "correct": 120,
+          "correct_ci": [
+            0.5547,
+            0.690396
+          ],
+          "correct_rate": 0.625,
+          "downstream_us": {
+            "p50": 1207.124,
+            "p95": 214275.458
+          },
+          "empty": 0,
+          "encode_us": {
+            "p50": 1162.708,
+            "p95": 214260.583
+          },
+          "n": 192,
+          "pair": 36,
+          "replay_us": {
+            "p50": 24185696.666,
+            "p95": 32393004.335
+          },
+          "select_us": {
+            "p50": 24134621.249,
+            "p95": 32335177.334
+          },
+          "single": 90,
+          "stable_correct": 58,
+          "stable_correct_ci": [
+            0.241541,
+            0.37039
+          ],
+          "stable_correct_rate": 0.302083,
+          "stable_wrong": 8,
+          "traces": 1853,
+          "unresolved": 0,
+          "verification": {
+            "hard": 6,
+            "merges": 713,
+            "transitions": 1345,
+            "us": {
+              "batched": {
+                "p50": 2.134,
+                "p95": 4.551
+              },
+              "early": {
+                "p50": 1.759,
+                "p95": 2.961
+              },
+              "early_bound": {
+                "p50": 1.682,
+                "p95": 2.047
+              },
+              "groups": {
+                "p50": 1.784,
+                "p95": 2.616
+              },
+              "groups_bound": {
+                "p50": 1.667,
+                "p95": 6.235
+              },
+              "portable": {
+                "p50": 32.688,
+                "p95": 104.959
+              }
+            }
+          }
+        }
+      },
+      "worlds": 225984
+    }
+  },
+  "bytes": 39918537,
+  "challenge_cost_us": {
+    "audit_ns": {
+      "p50": 194257.333,
+      "p95": 627882.084
+    },
+    "check_ns": {
+      "p50": 348202.834,
+      "p95": 789047.542
+    },
+    "fresh_ns": {
+      "p50": 441221.812,
+      "p95": 906640.125
+    }
+  },
+  "faults_by_service": {
+    "basket": {
+      "correct": 58,
+      "correct_ci": [
+        0.810171,
+        0.956322
+      ],
+      "correct_rate": 0.90625,
+      "empty": 0,
+      "n": 64,
+      "pair": 9,
+      "single": 9,
+      "stable_correct": 46,
+      "stable_correct_ci": [
+        0.598661,
+        0.814066
+      ],
+      "stable_correct_rate": 0.71875,
+      "stable_wrong": 0,
+      "unresolved": 0
+    },
+    "catalog": {
+      "correct": 59,
+      "correct_ci": [
+        0.829805,
+        0.966169
+      ],
+      "correct_rate": 0.921875,
+      "empty": 0,
+      "n": 64,
+      "pair": 10,
+      "single": 5,
+      "stable_correct": 49,
+      "stable_correct_ci": [
+        0.648667,
+        0.852501
+      ],
+      "stable_correct_rate": 0.765625,
+      "stable_wrong": 0,
+      "unresolved": 0
+    },
+    "charge": {
+      "correct": 58,
+      "correct_ci": [
+        0.810171,
+        0.956322
+      ],
+      "correct_rate": 0.90625,
+      "empty": 0,
+      "n": 64,
+      "pair": 8,
+      "single": 10,
+      "stable_correct": 45,
+      "stable_correct_ci": [
+        0.582298,
+        0.800948
+      ],
+      "stable_correct_rate": 0.703125,
+      "stable_wrong": 1,
+      "unresolved": 0
+    },
+    "dispatch": {
+      "correct": 56,
+      "correct_ci": [
+        0.772254,
+        0.935278
+      ],
+      "correct_rate": 0.875,
+      "empty": 0,
+      "n": 64,
+      "pair": 9,
+      "single": 12,
+      "stable_correct": 43,
+      "stable_correct_ci": [
+        0.549991,
+        0.774294
+      ],
+      "stable_correct_rate": 0.671875,
+      "stable_wrong": 0,
+      "unresolved": 0
+    },
+    "quote": {
+      "correct": 62,
+      "correct_ci": [
+        0.893027,
+        0.991388
+      ],
+      "correct_rate": 0.96875,
+      "empty": 0,
+      "n": 64,
+      "pair": 10,
+      "single": 2,
+      "stable_correct": 52,
+      "stable_correct_ci": [
+        0.700256,
+        0.889354
+      ],
+      "stable_correct_rate": 0.8125,
+      "stable_wrong": 0,
+      "unresolved": 0
+    },
+    "stock": {
+      "correct": 62,
+      "correct_ci": [
+        0.893027,
+        0.991388
+      ],
+      "correct_rate": 0.96875,
+      "empty": 0,
+      "n": 64,
+      "pair": 9,
+      "single": 6,
+      "stable_correct": 49,
+      "stable_correct_ci": [
+        0.648667,
+        0.852501
+      ],
+      "stable_correct_rate": 0.765625,
+      "stable_wrong": 0,
+      "unresolved": 0
+    }
+  },
+  "injected": 2351,
+  "n": 384,
+  "paired": {
+    "joint vs best_erm": {
+      "correct": {
+        "ci_pp": [
+          -1.5625,
+          1.5625
+        ],
+        "delta_pp": 0.0,
+        "losses": 6,
+        "wins": 6
+      },
+      "stable_correct": {
+        "ci_pp": [
+          -1.0417,
+          2.0833
+        ],
+        "delta_pp": 0.5208,
+        "losses": 8,
+        "wins": 10
+      }
+    },
+    "joint vs matched": {
+      "correct": {
+        "ci_pp": [
+          -2.0833,
+          1.0417
+        ],
+        "delta_pp": -0.5208,
+        "losses": 7,
+        "wins": 5
+      },
+      "stable_correct": {
+        "ci_pp": [
+          -1.0417,
+          2.8646
+        ],
+        "delta_pp": 1.0417,
+        "losses": 11,
+        "wins": 15
+      }
+    },
+    "mw_20 vs tail_20": {
+      "correct": {
+        "ci_pp": [
+          14.0625,
+          21.6146
+        ],
+        "delta_pp": 17.7083,
+        "losses": 12,
+        "wins": 80
+      },
+      "stable_correct": {
+        "ci_pp": [
+          30.9896,
+          38.5417
+        ],
+        "delta_pp": 34.8958,
+        "losses": 14,
+        "wins": 148
+      }
+    },
+    "mw_20 vs uniform_20": {
+      "correct": {
+        "ci_pp": [
+          24.7396,
+          37.2396
+        ],
+        "delta_pp": 30.7292,
+        "losses": 5,
+        "wins": 123
+      },
+      "stable_correct": {
+        "ci_pp": [
+          56.5104,
+          64.5833
+        ],
+        "delta_pp": 60.4167,
+        "losses": 1,
+        "wins": 233
+      }
+    },
+    "mw_20 vs unisage_20": {
+      "correct": {
+        "ci_pp": [
+          14.8438,
+          23.4375
+        ],
+        "delta_pp": 19.2708,
+        "losses": 10,
+        "wins": 84
+      },
+      "stable_correct": {
+        "ci_pp": [
+          26.3021,
+          35.1628
+        ],
+        "delta_pp": 30.7292,
+        "losses": 8,
+        "wins": 126
+      }
+    },
+    "projection vs tail_equal": {
+      "correct": {
+        "ci_pp": [
+          16.6667,
+          24.2188
+        ],
+        "delta_pp": 20.3125,
+        "losses": 13,
+        "wins": 91
+      },
+      "stable_correct": {
+        "ci_pp": [
+          34.8958,
+          43.4961
+        ],
+        "delta_pp": 39.3229,
+        "losses": 15,
+        "wins": 166
+      }
+    },
+    "projection vs uniform_equal": {
+      "correct": {
+        "ci_pp": [
+          31.25,
+          42.1875
+        ],
+        "delta_pp": 36.7188,
+        "losses": 2,
+        "wins": 143
+      },
+      "stable_correct": {
+        "ci_pp": [
+          56.5104,
+          66.4062
+        ],
+        "delta_pp": 61.4583,
+        "losses": 2,
+        "wins": 238
+      }
+    },
+    "projection vs unisage_equal": {
+      "correct": {
+        "ci_pp": [
+          18.2292,
+          27.6042
+        ],
+        "delta_pp": 23.1771,
+        "losses": 6,
+        "wins": 95
+      },
+      "stable_correct": {
+        "ci_pp": [
+          30.2083,
+          41.4062
+        ],
+        "delta_pp": 35.9375,
+        "losses": 10,
+        "wins": 148
+      }
+    }
+  },
+  "policies": {
+    "all_scores": {
+      "any_change": 0,
+      "byte_rate": 0.3849887,
+      "bytes": 15368184,
+      "capture_rate": 0.955764,
+      "captured": 2247,
+      "changed_rate": 0.0,
+      "changed_worlds": 0,
+      "correct": 355,
+      "correct_ci": [
+        0.893644,
+        0.946906
+      ],
+      "correct_rate": 0.924479,
+      "downstream_us": {
+        "p50": 3699.458,
+        "p95": 421988.666
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 3588.896,
+        "p95": 415903.834
+      },
+      "n": 384,
+      "pair": 55,
+      "replay_us": {
+        "p50": 103426.375,
+        "p95": 689159.043
+      },
+      "select_us": {
+        "p50": 13062.542,
+        "p95": 503427.667
+      },
+      "single": 44,
+      "stable_correct": 284,
+      "stable_correct_ci": [
+        0.693469,
+        0.780951
+      ],
+      "stable_correct_rate": 0.739583,
+      "stable_wrong": 1,
+      "traces": 6730,
+      "unresolved": 0,
+      "verification": {
+        "hard": 4,
+        "merges": 1070,
+        "transitions": 1870,
+        "us": {
+          "batched": {
+            "p50": 3.744,
+            "p95": 14.073
+          },
+          "early": {
+            "p50": 2.834,
+            "p95": 10.153
+          },
+          "early_bound": {
+            "p50": 2.033,
+            "p95": 3.047
+          },
+          "groups": {
+            "p50": 2.244,
+            "p95": 4.076
+          },
+          "groups_bound": {
+            "p50": 2.001,
+            "p95": 3.435
+          },
+          "portable": {
+            "p50": 26.0,
+            "p95": 103.5
+          }
+        }
+      }
+    },
+    "collector": {
+      "any_change": 179,
+      "byte_rate": 0.2033115,
+      "bytes": 8115898,
+      "capture_rate": 0.718418,
+      "captured": 1689,
+      "changed_rate": 0.2045189,
+      "changed_worlds": 92436,
+      "correct": 302,
+      "correct_ci": [
+        0.742738,
+        0.824505
+      ],
+      "correct_rate": 0.786458,
+      "downstream_us": {
+        "p50": 1091.416,
+        "p95": 281229.958
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 1062.146,
+        "p95": 281204.375
+      },
+      "n": 384,
+      "pair": 74,
+      "replay_us": {
+        "p50": 18523.355,
+        "p95": 517464.708
+      },
+      "select_us": {
+        "p50": 4412.355,
+        "p95": 440907.042
+      },
+      "single": 97,
+      "stable_correct": 206,
+      "stable_correct_ci": [
+        0.486467,
+        0.585727
+      ],
+      "stable_correct_rate": 0.536458,
+      "stable_wrong": 7,
+      "traces": 3441,
+      "unresolved": 0,
+      "verification": {
+        "hard": 16,
+        "merges": 1983,
+        "transitions": 3799,
+        "us": {
+          "batched": {
+            "p50": 2.01,
+            "p95": 3.75
+          },
+          "early": {
+            "p50": 1.762,
+            "p95": 3.198
+          },
+          "early_bound": {
+            "p50": 1.589,
+            "p95": 2.267
+          },
+          "groups": {
+            "p50": 1.693,
+            "p95": 2.528
+          },
+          "groups_bound": {
+            "p50": 1.557,
+            "p95": 2.487
+          },
+          "portable": {
+            "p50": 24.104,
+            "p95": 101.042
+          }
+        }
+      }
+    },
+    "full": {
+      "any_change": 0,
+      "byte_rate": 1.0,
+      "bytes": 39918537,
+      "capture_rate": 1.0,
+      "captured": 2351,
+      "changed_rate": 0.0,
+      "changed_worlds": 0,
+      "correct": 355,
+      "correct_ci": [
+        0.893644,
+        0.946906
+      ],
+      "correct_rate": 0.924479,
+      "downstream_us": {
+        "p50": 33063.793,
+        "p95": 697402.709
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 26927.375,
+        "p95": 697360.917
+      },
+      "n": 384,
+      "pair": 55,
+      "replay_us": {
+        "p50": 33063.793,
+        "p95": 697402.709
+      },
+      "select_us": {
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "single": 44,
+      "stable_correct": 284,
+      "stable_correct_ci": [
+        0.693469,
+        0.780951
+      ],
+      "stable_correct_rate": 0.739583,
+      "stable_wrong": 1,
+      "traces": 18432,
+      "unresolved": 0,
+      "verification": {
+        "hard": 4,
+        "merges": 1070,
+        "transitions": 1870,
+        "us": {
+          "batched": {
+            "p50": 16.984,
+            "p95": 1122.428
+          },
+          "early": {
+            "p50": 9.545,
+            "p95": 375.325
+          },
+          "early_bound": {
+            "p50": 2.707,
+            "p95": 5.39
+          },
+          "groups": {
+            "p50": 3.357,
+            "p95": 9.169
+          },
+          "groups_bound": {
+            "p50": 2.655,
+            "p95": 4.698
+          },
+          "portable": {
+            "p50": 45.0,
+            "p95": 370.583
+          }
+        }
+      }
+    },
+    "head20": {
+      "any_change": 338,
+      "byte_rate": 0.2028607,
+      "bytes": 8097901,
+      "capture_rate": 0.196937,
+      "captured": 463,
+      "changed_rate": 0.3956342,
+      "changed_worlds": 178814,
+      "correct": 236,
+      "correct_ci": [
+        0.564998,
+        0.661899
+      ],
+      "correct_rate": 0.614583,
+      "downstream_us": {
+        "p50": 1140.833,
+        "p95": 264673.542
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 1092.354,
+        "p95": 260384.083
+      },
+      "n": 384,
+      "pair": 70,
+      "replay_us": {
+        "p50": 1527.396,
+        "p95": 282809.125
+      },
+      "select_us": {
+        "p50": 132.667,
+        "p95": 19148.917
+      },
+      "single": 256,
+      "stable_correct": 49,
+      "stable_correct_ci": [
+        0.097883,
+        0.164702
+      ],
+      "stable_correct_rate": 0.127604,
+      "stable_wrong": 9,
+      "traces": 3722,
+      "unresolved": 0,
+      "verification": {
+        "hard": 13,
+        "merges": 1073,
+        "transitions": 2289,
+        "us": {
+          "batched": {
+            "p50": 2.152,
+            "p95": 3.42
+          },
+          "early": {
+            "p50": 1.68,
+            "p95": 3.243
+          },
+          "early_bound": {
+            "p50": 1.656,
+            "p95": 2.103
+          },
+          "groups": {
+            "p50": 1.678,
+            "p95": 2.343
+          },
+          "groups_bound": {
+            "p50": 1.667,
+            "p95": 2.267
+          },
+          "portable": {
+            "p50": 35.853,
+            "p95": 173.583
+          }
+        }
+      }
+    },
+    "mw_10": {
+      "any_change": 106,
+      "byte_rate": 0.0923858,
+      "bytes": 3687906,
+      "capture_rate": 0.495959,
+      "captured": 1166,
+      "changed_rate": 0.0816319,
+      "changed_worlds": 36895,
+      "correct": 341,
+      "correct_ci": [
+        0.85256,
+        0.915796
+      ],
+      "correct_rate": 0.888021,
+      "downstream_us": {
+        "p50": 421.375,
+        "p95": 123391.542
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 400.334,
+        "p95": 123376.583
+      },
+      "n": 384,
+      "pair": 15,
+      "replay_us": {
+        "p50": 105795.563,
+        "p95": 818368.293
+      },
+      "select_us": {
+        "p50": 57133.209,
+        "p95": 806445.999
+      },
+      "single": 89,
+      "stable_correct": 278,
+      "stable_correct_ci": [
+        0.677195,
+        0.766286
+      ],
+      "stable_correct_rate": 0.723958,
+      "stable_wrong": 2,
+      "traces": 1598,
+      "unresolved": 0,
+      "verification": {
+        "hard": 3,
+        "merges": 277,
+        "transitions": 605,
+        "us": {
+          "batched": {
+            "p50": 0.87,
+            "p95": 1.172
+          },
+          "early": {
+            "p50": 0.877,
+            "p95": 1.185
+          },
+          "early_bound": {
+            "p50": 0.788,
+            "p95": 1.029
+          },
+          "groups": {
+            "p50": 0.804,
+            "p95": 1.06
+          },
+          "groups_bound": {
+            "p50": 0.744,
+            "p95": 0.994
+          },
+          "portable": {
+            "p50": 14.25,
+            "p95": 40.791
+          }
+        }
+      }
+    },
+    "mw_20": {
+      "any_change": 61,
+      "byte_rate": 0.1922326,
+      "bytes": 7673646,
+      "capture_rate": 0.888983,
+      "captured": 2090,
+      "changed_rate": 0.0482047,
+      "changed_worlds": 21787,
+      "correct": 348,
+      "correct_ci": [
+        0.87294,
+        0.931513
+      ],
+      "correct_rate": 0.90625,
+      "downstream_us": {
+        "p50": 1071.688,
+        "p95": 212612.833
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 1017.396,
+        "p95": 212568.333
+      },
+      "n": 384,
+      "pair": 36,
+      "replay_us": {
+        "p50": 129930.77,
+        "p95": 902011.792
+      },
+      "select_us": {
+        "p50": 58912.147,
+        "p95": 806441.791
+      },
+      "single": 64,
+      "stable_correct": 283,
+      "stable_correct_ci": [
+        0.690752,
+        0.778512
+      ],
+      "stable_correct_rate": 0.736979,
+      "stable_wrong": 1,
+      "traces": 3298,
+      "unresolved": 0,
+      "verification": {
+        "hard": 2,
+        "merges": 280,
+        "transitions": 504,
+        "us": {
+          "batched": {
+            "p50": 1.983,
+            "p95": 2.95
+          },
+          "early": {
+            "p50": 1.751,
+            "p95": 2.59
+          },
+          "early_bound": {
+            "p50": 1.59,
+            "p95": 2.324
+          },
+          "groups": {
+            "p50": 1.666,
+            "p95": 2.87
+          },
+          "groups_bound": {
+            "p50": 1.549,
+            "p95": 2.059
+          },
+          "portable": {
+            "p50": 18.208,
+            "p95": 49.583
+          }
+        }
+      }
+    },
+    "mw_30": {
+      "any_change": 17,
+      "byte_rate": 0.2921152,
+      "bytes": 11660813,
+      "capture_rate": 0.991918,
+      "captured": 2332,
+      "changed_rate": 0.0061796,
+      "changed_worlds": 2793,
+      "correct": 352,
+      "correct_ci": [
+        0.884725,
+        0.940354
+      ],
+      "correct_rate": 0.916667,
+      "downstream_us": {
+        "p50": 2668.0,
+        "p95": 301008.0
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 2543.0,
+        "p95": 298466.375
+      },
+      "n": 384,
+      "pair": 53,
+      "replay_us": {
+        "p50": 150966.771,
+        "p95": 937348.335
+      },
+      "select_us": {
+        "p50": 56131.874,
+        "p95": 806447.332
+      },
+      "single": 46,
+      "stable_correct": 284,
+      "stable_correct_ci": [
+        0.693469,
+        0.780951
+      ],
+      "stable_correct_rate": 0.739583,
+      "stable_wrong": 1,
+      "traces": 5069,
+      "unresolved": 0,
+      "verification": {
+        "hard": 4,
+        "merges": 959,
+        "transitions": 1687,
+        "us": {
+          "batched": {
+            "p50": 2.817,
+            "p95": 6.444
+          },
+          "early": {
+            "p50": 2.411,
+            "p95": 4.21
+          },
+          "early_bound": {
+            "p50": 1.865,
+            "p95": 2.355
+          },
+          "groups": {
+            "p50": 2.022,
+            "p95": 3.706
+          },
+          "groups_bound": {
+            "p50": 1.819,
+            "p95": 3.015
+          },
+          "portable": {
+            "p50": 21.27,
+            "p95": 133.459
+          }
+        }
+      }
+    },
+    "mw_equal": {
+      "any_change": 0,
+      "byte_rate": 0.20054,
+      "bytes": 8005263,
+      "capture_rate": 0.932795,
+      "captured": 2193,
+      "changed_rate": 0.0,
+      "changed_worlds": 0,
+      "correct": 355,
+      "correct_ci": [
+        0.893644,
+        0.946906
+      ],
+      "correct_rate": 0.924479,
+      "downstream_us": {
+        "p50": 932.375,
+        "p95": 192477.833
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 899.958,
+        "p95": 183066.791
+      },
+      "n": 384,
+      "pair": 55,
+      "replay_us": {
+        "p50": 116234.25,
+        "p95": 844776.209
+      },
+      "select_us": {
+        "p50": 56131.937,
+        "p95": 808607.915
+      },
+      "single": 44,
+      "stable_correct": 284,
+      "stable_correct_ci": [
+        0.693469,
+        0.780951
+      ],
+      "stable_correct_rate": 0.739583,
+      "stable_wrong": 1,
+      "traces": 3431,
+      "unresolved": 0,
+      "verification": {
+        "hard": 4,
+        "merges": 1070,
+        "transitions": 1870,
+        "us": {
+          "batched": {
+            "p50": 2.089,
+            "p95": 4.183
+          },
+          "early": {
+            "p50": 1.786,
+            "p95": 2.507
+          },
+          "early_bound": {
+            "p50": 1.652,
+            "p95": 2.296
+          },
+          "groups": {
+            "p50": 1.727,
+            "p95": 2.332
+          },
+          "groups_bound": {
+            "p50": 1.605,
+            "p95": 2.101
+          },
+          "portable": {
+            "p50": 18.208,
+            "p95": 56.208
+          }
+        }
+      }
+    },
+    "projection": {
+      "any_change": 0,
+      "byte_rate": 0.20054,
+      "bytes": 8005263,
+      "capture_rate": 0.932795,
+      "captured": 2193,
+      "changed_rate": 0.0,
+      "changed_worlds": 0,
+      "correct": 355,
+      "correct_ci": [
+        0.893644,
+        0.946906
+      ],
+      "correct_rate": 0.924479,
+      "downstream_us": {
+        "p50": 932.375,
+        "p95": 192477.833
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 899.958,
+        "p95": 183066.791
+      },
+      "n": 384,
+      "pair": 55,
+      "replay_us": {
+        "p50": 38984.959,
+        "p95": 581556.0
+      },
+      "select_us": {
+        "p50": 14772.416,
+        "p95": 503442.75
+      },
+      "single": 44,
+      "stable_correct": 284,
+      "stable_correct_ci": [
+        0.693469,
+        0.780951
+      ],
+      "stable_correct_rate": 0.739583,
+      "stable_wrong": 1,
+      "traces": 3431,
+      "unresolved": 0,
+      "verification": {
+        "hard": 4,
+        "merges": 1070,
+        "transitions": 1870,
+        "us": {
+          "batched": {
+            "p50": 2.089,
+            "p95": 4.183
+          },
+          "early": {
+            "p50": 1.786,
+            "p95": 2.507
+          },
+          "early_bound": {
+            "p50": 1.652,
+            "p95": 2.296
+          },
+          "groups": {
+            "p50": 1.727,
+            "p95": 2.332
+          },
+          "groups_bound": {
+            "p50": 1.605,
+            "p95": 2.101
+          },
+          "portable": {
+            "p50": 18.208,
+            "p95": 56.208
+          }
+        }
+      }
+    },
+    "tail_10": {
+      "any_change": 324,
+      "byte_rate": 0.0927016,
+      "bytes": 3700511,
+      "capture_rate": 0.222459,
+      "captured": 523,
+      "changed_rate": 0.4574815,
+      "changed_worlds": 206767,
+      "correct": 210,
+      "correct_ci": [
+        0.496866,
+        0.595955
+      ],
+      "correct_rate": 0.546875,
+      "downstream_us": {
+        "p50": 453.917,
+        "p95": 111348.792
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 407.646,
+        "p95": 111319.542
+      },
+      "n": 384,
+      "pair": 94,
+      "replay_us": {
+        "p50": 66496.833,
+        "p95": 812143.957
+      },
+      "select_us": {
+        "p50": 12708.021,
+        "p95": 807001.375
+      },
+      "single": 219,
+      "stable_correct": 68,
+      "stable_correct_ci": [
+        0.142156,
+        0.218408
+      ],
+      "stable_correct_rate": 0.177083,
+      "stable_wrong": 3,
+      "traces": 1553,
+      "unresolved": 0,
+      "verification": {
+        "hard": 20,
+        "merges": 1804,
+        "transitions": 3812,
+        "us": {
+          "batched": {
+            "p50": 0.88,
+            "p95": 1.164
+          },
+          "early": {
+            "p50": 0.771,
+            "p95": 1.028
+          },
+          "early_bound": {
+            "p50": 0.771,
+            "p95": 1.002
+          },
+          "groups": {
+            "p50": 0.79,
+            "p95": 1.015
+          },
+          "groups_bound": {
+            "p50": 0.764,
+            "p95": 1.002
+          },
+          "portable": {
+            "p50": 28.541,
+            "p95": 134.125
+          }
+        }
+      }
+    },
+    "tail_20": {
+      "any_change": 246,
+      "byte_rate": 0.1924094,
+      "bytes": 7680700,
+      "capture_rate": 0.469587,
+      "captured": 1104,
+      "changed_rate": 0.2747894,
+      "changed_worlds": 124196,
+      "correct": 280,
+      "correct_ci": [
+        0.682612,
+        0.771182
+      ],
+      "correct_rate": 0.729167,
+      "downstream_us": {
+        "p50": 972.77,
+        "p95": 251063.292
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 912.02,
+        "p95": 251040.167
+      },
+      "n": 384,
+      "pair": 83,
+      "replay_us": {
+        "p50": 92459.041,
+        "p95": 848537.792
+      },
+      "select_us": {
+        "p50": 13834.916,
+        "p95": 807010.458
+      },
+      "single": 149,
+      "stable_correct": 149,
+      "stable_correct_ci": [
+        0.34062,
+        0.43764
+      ],
+      "stable_correct_rate": 0.388021,
+      "stable_wrong": 3,
+      "traces": 3305,
+      "unresolved": 0,
+      "verification": {
+        "hard": 18,
+        "merges": 1996,
+        "transitions": 3884,
+        "us": {
+          "batched": {
+            "p50": 2.116,
+            "p95": 3.775
+          },
+          "early": {
+            "p50": 1.72,
+            "p95": 2.419
+          },
+          "early_bound": {
+            "p50": 1.649,
+            "p95": 2.095
+          },
+          "groups": {
+            "p50": 1.719,
+            "p95": 2.332
+          },
+          "groups_bound": {
+            "p50": 1.648,
+            "p95": 2.265
+          },
+          "portable": {
+            "p50": 31.854,
+            "p95": 143.792
+          }
+        }
+      }
+    },
+    "tail_30": {
+      "any_change": 173,
+      "byte_rate": 0.2923667,
+      "bytes": 11670852,
+      "capture_rate": 0.661846,
+      "captured": 1556,
+      "changed_rate": 0.1732379,
+      "changed_worlds": 78298,
+      "correct": 316,
+      "correct_ci": [
+        0.781592,
+        0.857844
+      ],
+      "correct_rate": 0.822917,
+      "downstream_us": {
+        "p50": 2187.188,
+        "p95": 350690.666
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 2127.791,
+        "p95": 350660.0
+      },
+      "n": 384,
+      "pair": 69,
+      "replay_us": {
+        "p50": 161318.979,
+        "p95": 915677.29
+      },
+      "select_us": {
+        "p50": 13146.292,
+        "p95": 807005.25
+      },
+      "single": 99,
+      "stable_correct": 213,
+      "stable_correct_ci": [
+        0.50468,
+        0.603611
+      ],
+      "stable_correct_rate": 0.554688,
+      "stable_wrong": 3,
+      "traces": 5074,
+      "unresolved": 0,
+      "verification": {
+        "hard": 6,
+        "merges": 655,
+        "transitions": 1207,
+        "us": {
+          "batched": {
+            "p50": 2.825,
+            "p95": 5.028
+          },
+          "early": {
+            "p50": 2.344,
+            "p95": 4.027
+          },
+          "early_bound": {
+            "p50": 1.869,
+            "p95": 2.794
+          },
+          "groups": {
+            "p50": 2.021,
+            "p95": 2.737
+          },
+          "groups_bound": {
+            "p50": 1.834,
+            "p95": 2.874
+          },
+          "portable": {
+            "p50": 25.916,
+            "p95": 78.917
+          }
+        }
+      }
+    },
+    "tail_equal": {
+      "any_change": 261,
+      "byte_rate": 0.1931091,
+      "bytes": 7708633,
+      "capture_rate": 0.461506,
+      "captured": 1085,
+      "changed_rate": 0.2920207,
+      "changed_worlds": 131984,
+      "correct": 277,
+      "correct_ci": [
+        0.674489,
+        0.763835
+      ],
+      "correct_rate": 0.721354,
+      "downstream_us": {
+        "p50": 1003.333,
+        "p95": 208768.083
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 957.0,
+        "p95": 208738.041
+      },
+      "n": 384,
+      "pair": 84,
+      "replay_us": {
+        "p50": 97984.146,
+        "p95": 846098.959
+      },
+      "select_us": {
+        "p50": 13151.146,
+        "p95": 807010.541
+      },
+      "single": 165,
+      "stable_correct": 133,
+      "stable_correct_ci": [
+        0.300498,
+        0.395254
+      ],
+      "stable_correct_rate": 0.346354,
+      "stable_wrong": 2,
+      "traces": 3322,
+      "unresolved": 0,
+      "verification": {
+        "hard": 11,
+        "merges": 1220,
+        "transitions": 2308,
+        "us": {
+          "batched": {
+            "p50": 1.832,
+            "p95": 3.383
+          },
+          "early": {
+            "p50": 1.673,
+            "p95": 2.479
+          },
+          "early_bound": {
+            "p50": 1.505,
+            "p95": 2.028
+          },
+          "groups": {
+            "p50": 1.566,
+            "p95": 2.343
+          },
+          "groups_bound": {
+            "p50": 1.481,
+            "p95": 2.122
+          },
+          "portable": {
+            "p50": 32.479,
+            "p95": 90.75
+          }
+        }
+      }
+    },
+    "uniform_10": {
+      "any_change": 363,
+      "byte_rate": 0.0917698,
+      "bytes": 3663318,
+      "capture_rate": 0.098256,
+      "captured": 231,
+      "changed_rate": 0.497502,
+      "changed_worlds": 224855,
+      "correct": 197,
+      "correct_ci": [
+        0.463147,
+        0.562636
+      ],
+      "correct_rate": 0.513021,
+      "downstream_us": {
+        "p50": 450.959,
+        "p95": 111324.376
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 416.646,
+        "p95": 111293.834
+      },
+      "n": 384,
+      "pair": 60,
+      "replay_us": {
+        "p50": 5317.02,
+        "p95": 579166.666
+      },
+      "select_us": {
+        "p50": 3616.938,
+        "p95": 538317.667
+      },
+      "single": 244,
+      "stable_correct": 23,
+      "stable_correct_ci": [
+        0.04024,
+        0.08827
+      ],
+      "stable_correct_rate": 0.059896,
+      "stable_wrong": 57,
+      "traces": 1715,
+      "unresolved": 0,
+      "verification": {
+        "hard": 7,
+        "merges": 435,
+        "transitions": 1027,
+        "us": {
+          "batched": {
+            "p50": 0.88,
+            "p95": 1.193
+          },
+          "early": {
+            "p50": 0.822,
+            "p95": 1.144
+          },
+          "early_bound": {
+            "p50": 0.789,
+            "p95": 1.074
+          },
+          "groups": {
+            "p50": 0.801,
+            "p95": 1.081
+          },
+          "groups_bound": {
+            "p50": 0.784,
+            "p95": 1.05
+          },
+          "portable": {
+            "p50": 27.895,
+            "p95": 59.084
+          }
+        }
+      }
+    },
+    "uniform_20": {
+      "any_change": 334,
+      "byte_rate": 0.1912677,
+      "bytes": 7635128,
+      "capture_rate": 0.192684,
+      "captured": 453,
+      "changed_rate": 0.3937668,
+      "changed_worlds": 177970,
+      "correct": 230,
+      "correct_ci": [
+        0.549191,
+        0.646765
+      ],
+      "correct_rate": 0.598958,
+      "downstream_us": {
+        "p50": 997.958,
+        "p95": 167765.583
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 949.417,
+        "p95": 166817.917
+      },
+      "n": 384,
+      "pair": 79,
+      "replay_us": {
+        "p50": 8783.875,
+        "p95": 565858.457
+      },
+      "select_us": {
+        "p50": 3708.729,
+        "p95": 538318.25
+      },
+      "single": 247,
+      "stable_correct": 51,
+      "stable_correct_ci": [
+        0.102479,
+        0.17042
+      ],
+      "stable_correct_rate": 0.132812,
+      "stable_wrong": 7,
+      "traces": 3552,
+      "unresolved": 0,
+      "verification": {
+        "hard": 5,
+        "merges": 343,
+        "transitions": 735,
+        "us": {
+          "batched": {
+            "p50": 2.158,
+            "p95": 3.972
+          },
+          "early": {
+            "p50": 1.699,
+            "p95": 3.244
+          },
+          "early_bound": {
+            "p50": 1.678,
+            "p95": 2.497
+          },
+          "groups": {
+            "p50": 1.726,
+            "p95": 2.539
+          },
+          "groups_bound": {
+            "p50": 1.682,
+            "p95": 2.144
+          },
+          "portable": {
+            "p50": 35.27,
+            "p95": 101.834
+          }
+        }
+      }
+    },
+    "uniform_30": {
+      "any_change": 293,
+      "byte_rate": 0.2917843,
+      "bytes": 11647604,
+      "capture_rate": 0.284134,
+      "captured": 668,
+      "changed_rate": 0.3403073,
+      "changed_worlds": 153808,
+      "correct": 246,
+      "correct_ci": [
+        0.591459,
+        0.687005
+      ],
+      "correct_rate": 0.640625,
+      "downstream_us": {
+        "p50": 2017.334,
+        "p95": 301154.916
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 1990.167,
+        "p95": 301112.666
+      },
+      "n": 384,
+      "pair": 76,
+      "replay_us": {
+        "p50": 16010.542,
+        "p95": 583894.207
+      },
+      "select_us": {
+        "p50": 3663.668,
+        "p95": 538339.042
+      },
+      "single": 210,
+      "stable_correct": 93,
+      "stable_correct_ci": [
+        0.202029,
+        0.287454
+      ],
+      "stable_correct_rate": 0.242188,
+      "stable_wrong": 5,
+      "traces": 5395,
+      "unresolved": 0,
+      "verification": {
+        "hard": 3,
+        "merges": 211,
+        "transitions": 475,
+        "us": {
+          "batched": {
+            "p50": 2.933,
+            "p95": 5.479
+          },
+          "early": {
+            "p50": 1.883,
+            "p95": 3.02
+          },
+          "early_bound": {
+            "p50": 1.83,
+            "p95": 2.699
+          },
+          "groups": {
+            "p50": 1.929,
+            "p95": 2.97
+          },
+          "groups_bound": {
+            "p50": 1.826,
+            "p95": 2.502
+          },
+          "portable": {
+            "p50": 41.938,
+            "p95": 123.459
+          }
+        }
+      }
+    },
+    "uniform_equal": {
+      "any_change": 338,
+      "byte_rate": 0.1921821,
+      "bytes": 7671629,
+      "capture_rate": 0.18758,
+      "captured": 441,
+      "changed_rate": 0.4291676,
+      "changed_worlds": 193970,
+      "correct": 214,
+      "correct_ci": [
+        0.507287,
+        0.606161
+      ],
+      "correct_rate": 0.557292,
+      "downstream_us": {
+        "p50": 1109.167,
+        "p95": 210108.708
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 1066.75,
+        "p95": 210066.875
+      },
+      "n": 384,
+      "pair": 80,
+      "replay_us": {
+        "p50": 9239.46,
+        "p95": 580465.166
+      },
+      "select_us": {
+        "p50": 3663.938,
+        "p95": 538319.375
+      },
+      "single": 238,
+      "stable_correct": 48,
+      "stable_correct_ci": [
+        0.095591,
+        0.161837
+      ],
+      "stable_correct_rate": 0.125,
+      "stable_wrong": 18,
+      "traces": 3570,
+      "unresolved": 0,
+      "verification": {
+        "hard": 8,
+        "merges": 533,
+        "transitions": 1133,
+        "us": {
+          "batched": {
+            "p50": 2.097,
+            "p95": 4.147
+          },
+          "early": {
+            "p50": 1.653,
+            "p95": 3.867
+          },
+          "early_bound": {
+            "p50": 1.597,
+            "p95": 2.208
+          },
+          "groups": {
+            "p50": 1.639,
+            "p95": 2.519
+          },
+          "groups_bound": {
+            "p50": 1.63,
+            "p95": 2.41
+          },
+          "portable": {
+            "p50": 34.125,
+            "p95": 101.375
+          }
+        }
+      }
+    },
+    "unisage_10": {
+      "any_change": 329,
+      "byte_rate": 0.0923898,
+      "bytes": 3688066,
+      "capture_rate": 0.207997,
+      "captured": 489,
+      "changed_rate": 0.4660418,
+      "changed_worlds": 210636,
+      "correct": 198,
+      "correct_ci": [
+        0.465733,
+        0.565207
+      ],
+      "correct_rate": 0.515625,
+      "downstream_us": {
+        "p50": 447.542,
+        "p95": 112544.5
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 410.334,
+        "p95": 100645.0
+      },
+      "n": 384,
+      "pair": 92,
+      "replay_us": {
+        "p50": 22050432.771,
+        "p95": 30685560.5
+      },
+      "select_us": {
+        "p50": 21999775.812,
+        "p95": 30684899.667
+      },
+      "single": 228,
+      "stable_correct": 56,
+      "stable_correct_ci": [
+        0.114041,
+        0.184641
+      ],
+      "stable_correct_rate": 0.145833,
+      "stable_wrong": 8,
+      "traces": 1722,
+      "unresolved": 0,
+      "verification": {
+        "hard": 13,
+        "merges": 1290,
+        "transitions": 2826,
+        "us": {
+          "batched": {
+            "p50": 0.926,
+            "p95": 1.286
+          },
+          "early": {
+            "p50": 0.869,
+            "p95": 1.172
+          },
+          "early_bound": {
+            "p50": 0.833,
+            "p95": 1.076
+          },
+          "groups": {
+            "p50": 0.84,
+            "p95": 1.096
+          },
+          "groups_bound": {
+            "p50": 0.824,
+            "p95": 1.091
+          },
+          "portable": {
+            "p50": 28.916,
+            "p95": 135.917
+          }
+        }
+      }
+    },
+    "unisage_20": {
+      "any_change": 224,
+      "byte_rate": 0.191784,
+      "bytes": 7655735,
+      "capture_rate": 0.506593,
+      "captured": 1191,
+      "changed_rate": 0.2568434,
+      "changed_worlds": 116085,
+      "correct": 274,
+      "correct_ci": [
+        0.666382,
+        0.756471
+      ],
+      "correct_rate": 0.713542,
+      "downstream_us": {
+        "p50": 1141.126,
+        "p95": 219382.083
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 1091.542,
+        "p95": 219369.083
+      },
+      "n": 384,
+      "pair": 85,
+      "replay_us": {
+        "p50": 22050305.938,
+        "p95": 30685510.501
+      },
+      "select_us": {
+        "p50": 21999773.229,
+        "p95": 30684905.625
+      },
+      "single": 125,
+      "stable_correct": 165,
+      "stable_correct_ci": [
+        0.381112,
+        0.479656
+      ],
+      "stable_correct_rate": 0.429688,
+      "stable_wrong": 9,
+      "traces": 3491,
+      "unresolved": 0,
+      "verification": {
+        "hard": 14,
+        "merges": 1558,
+        "transitions": 2950,
+        "us": {
+          "batched": {
+            "p50": 2.149,
+            "p95": 3.708
+          },
+          "early": {
+            "p50": 1.832,
+            "p95": 2.696
+          },
+          "early_bound": {
+            "p50": 1.711,
+            "p95": 2.934
+          },
+          "groups": {
+            "p50": 1.793,
+            "p95": 2.42
+          },
+          "groups_bound": {
+            "p50": 1.675,
+            "p95": 2.512
+          },
+          "portable": {
+            "p50": 28.104,
+            "p95": 105.083
+          }
+        }
+      }
+    },
+    "unisage_30": {
+      "any_change": 168,
+      "byte_rate": 0.2918982,
+      "bytes": 11652149,
+      "capture_rate": 0.697575,
+      "captured": 1640,
+      "changed_rate": 0.1823271,
+      "changed_worlds": 82406,
+      "correct": 298,
+      "correct_ci": [
+        0.731727,
+        0.814888
+      ],
+      "correct_rate": 0.776042,
+      "downstream_us": {
+        "p50": 2418.687,
+        "p95": 300938.874
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 2379.083,
+        "p95": 287327.083
+      },
+      "n": 384,
+      "pair": 70,
+      "replay_us": {
+        "p50": 22035943.25,
+        "p95": 30685593.25
+      },
+      "select_us": {
+        "p50": 21999779.916,
+        "p95": 30684908.958
+      },
+      "single": 95,
+      "stable_correct": 208,
+      "stable_correct_ci": [
+        0.491664,
+        0.590844
+      ],
+      "stable_correct_rate": 0.541667,
+      "stable_wrong": 11,
+      "traces": 5314,
+      "unresolved": 0,
+      "verification": {
+        "hard": 8,
+        "merges": 1038,
+        "transitions": 1902,
+        "us": {
+          "batched": {
+            "p50": 2.968,
+            "p95": 9.037
+          },
+          "early": {
+            "p50": 2.374,
+            "p95": 3.863
+          },
+          "early_bound": {
+            "p50": 1.884,
+            "p95": 2.907
+          },
+          "groups": {
+            "p50": 2.041,
+            "p95": 4.986
+          },
+          "groups_bound": {
+            "p50": 1.85,
+            "p95": 2.697
+          },
+          "portable": {
+            "p50": 23.459,
+            "p95": 89.125
+          }
+        }
+      }
+    },
+    "unisage_equal": {
+      "any_change": 241,
+      "byte_rate": 0.1925833,
+      "bytes": 7687642,
+      "capture_rate": 0.490004,
+      "captured": 1152,
+      "changed_rate": 0.269654,
+      "changed_worlds": 121875,
+      "correct": 266,
+      "correct_ci": [
+        0.644843,
+        0.736756
+      ],
+      "correct_rate": 0.692708,
+      "downstream_us": {
+        "p50": 1122.499,
+        "p95": 219382.083
+      },
+      "empty": 0,
+      "encode_us": {
+        "p50": 1076.604,
+        "p95": 218599.792
+      },
+      "n": 384,
+      "pair": 77,
+      "replay_us": {
+        "p50": 22001639.02,
+        "p95": 30685567.083
+      },
+      "select_us": {
+        "p50": 21999778.604,
+        "p95": 30684906.25
+      },
+      "single": 148,
+      "stable_correct": 146,
+      "stable_correct_ci": [
+        0.333068,
+        0.429721
+      ],
+      "stable_correct_rate": 0.380208,
+      "stable_wrong": 13,
+      "traces": 3502,
+      "unresolved": 0,
+      "verification": {
+        "hard": 11,
+        "merges": 1154,
+        "transitions": 2178,
+        "us": {
+          "batched": {
+            "p50": 2.098,
+            "p95": 3.943
+          },
+          "early": {
+            "p50": 1.729,
+            "p95": 2.961
+          },
+          "early_bound": {
+            "p50": 1.641,
+            "p95": 2.09
+          },
+          "groups": {
+            "p50": 1.709,
+            "p95": 2.341
+          },
+          "groups_bound": {
+            "p50": 1.624,
+            "p95": 2.891
+          },
+          "portable": {
+            "p50": 29.083,
+            "p95": 96.084
+          }
+        }
+      }
+    }
+  },
+  "stable_errors": [
+    "test-0202"
+  ],
+  "training": {
+    "best_erm": {
+      "correct": 355,
+      "correct_ci": [
+        0.893644,
+        0.946906
+      ],
+      "correct_rate": 0.924479,
+      "depth": {
+        "1": {
+          "hard": 11,
+          "merges": 5016,
+          "stable_correct": 327,
+          "stable_wrong": 6,
+          "transitions": 8734,
+          "unresolved": 0
+        },
+        "2": {
+          "hard": 23,
+          "merges": 21411,
+          "stable_correct": 282,
+          "stable_wrong": 1,
+          "transitions": 35802,
+          "unresolved": 0
+        },
+        "4": {
+          "hard": 53,
+          "merges": 129528,
+          "stable_correct": 171,
+          "stable_wrong": 1,
+          "transitions": 210336,
+          "unresolved": 0
+        },
+        "8": {
+          "hard": 91,
+          "merges": 861724,
+          "stable_correct": 50,
+          "stable_wrong": 0,
+          "transitions": 1372065,
+          "unresolved": 0
+        }
+      },
+      "empty": 0,
+      "n": 384,
+      "pair": 50,
+      "rank": 12,
+      "single": 51,
+      "stable_correct": 282,
+      "stable_correct_ci": [
+        0.688037,
+        0.77607
+      ],
+      "stable_correct_rate": 0.734375,
+      "stable_wrong": 1,
+      "unresolved": 0,
+      "verification": {
+        "hard": 23,
+        "merges": 21411,
+        "transitions": 35802,
+        "us": {
+          "batched": {
+            "p50": 32.849,
+            "p95": 1354.559
+          },
+          "early": {
+            "p50": 13.685,
+            "p95": 530.46
+          },
+          "early_bound": {
+            "p50": 4.742,
+            "p95": 91.271
+          },
+          "groups": {
+            "p50": 5.337,
+            "p95": 123.343
+          },
+          "groups_bound": {
+            "p50": 4.632,
+            "p95": 39.812
+          },
+          "portable": {
+            "p50": 53.938,
+            "p95": 1482.25
+          }
+        }
+      }
+    },
+    "joint": {
+      "correct": 355,
+      "correct_ci": [
+        0.893644,
+        0.946906
+      ],
+      "correct_rate": 0.924479,
+      "depth": {
+        "1": {
+          "hard": 1,
+          "merges": 139,
+          "stable_correct": 334,
+          "stable_wrong": 6,
+          "transitions": 251,
+          "unresolved": 0
+        },
+        "2": {
+          "hard": 4,
+          "merges": 1070,
+          "stable_correct": 284,
+          "stable_wrong": 1,
+          "transitions": 1870,
+          "unresolved": 0
+        },
+        "4": {
+          "hard": 11,
+          "merges": 5238,
+          "stable_correct": 173,
+          "stable_wrong": 1,
+          "transitions": 9030,
+          "unresolved": 0
+        },
+        "8": {
+          "hard": 25,
+          "merges": 35781,
+          "stable_correct": 52,
+          "stable_wrong": 0,
+          "transitions": 61477,
+          "unresolved": 0
+        }
+      },
+      "empty": 0,
+      "n": 384,
+      "pair": 55,
+      "rank": 7,
+      "single": 44,
+      "stable_correct": 284,
+      "stable_correct_ci": [
+        0.693469,
+        0.780951
+      ],
+      "stable_correct_rate": 0.739583,
+      "stable_wrong": 1,
+      "unresolved": 0,
+      "verification": {
+        "hard": 4,
+        "merges": 1070,
+        "transitions": 1870,
+        "us": {
+          "batched": {
+            "p50": 30.925,
+            "p95": 1190.601
+          },
+          "early": {
+            "p50": 9.847,
+            "p95": 596.903
+          },
+          "early_bound": {
+            "p50": 2.75,
+            "p95": 21.012
+          },
+          "groups": {
+            "p50": 3.391,
+            "p95": 57.522
+          },
+          "groups_bound": {
+            "p50": 2.673,
+            "p95": 11.378
+          },
+          "portable": {
+            "p50": 44.791,
+            "p95": 1033.583
+          }
+        }
+      }
+    },
+    "matched": {
+      "correct": 357,
+      "correct_ci": [
+        0.899633,
+        0.95123
+      ],
+      "correct_rate": 0.929688,
+      "depth": {
+        "1": {
+          "hard": 8,
+          "merges": 1288,
+          "stable_correct": 324,
+          "stable_wrong": 7,
+          "transitions": 2312,
+          "unresolved": 0
+        },
+        "2": {
+          "hard": 16,
+          "merges": 5184,
+          "stable_correct": 280,
+          "stable_wrong": 1,
+          "transitions": 8928,
+          "unresolved": 0
+        },
+        "4": {
+          "hard": 38,
+          "merges": 34046,
+          "stable_correct": 172,
+          "stable_wrong": 1,
+          "transitions": 56782,
+          "unresolved": 0
+        },
+        "8": {
+          "hard": 72,
+          "merges": 268905,
+          "stable_correct": 44,
+          "stable_wrong": 0,
+          "transitions": 437537,
+          "unresolved": 0
+        }
+      },
+      "empty": 0,
+      "n": 384,
+      "pair": 50,
+      "rank": 7,
+      "single": 53,
+      "stable_correct": 280,
+      "stable_correct_ci": [
+        0.682612,
+        0.771182
+      ],
+      "stable_correct_rate": 0.729167,
+      "stable_wrong": 1,
+      "unresolved": 0,
+      "verification": {
+        "hard": 16,
+        "merges": 5184,
+        "transitions": 8928,
+        "us": {
+          "batched": {
+            "p50": 23.875,
+            "p95": 1001.031
+          },
+          "early": {
+            "p50": 11.704,
+            "p95": 449.293
+          },
+          "early_bound": {
+            "p50": 3.499,
+            "p95": 13.653
+          },
+          "groups": {
+            "p50": 4.184,
+            "p95": 51.004
+          },
+          "groups_bound": {
+            "p50": 3.446,
+            "p95": 14.796
+          },
+          "portable": {
+            "p50": 55.355,
+            "p95": 1206.208
+          }
+        }
+      }
+    }
+  },
+  "unisage_no_signal": 60,
+  "worlds": 451968
+}

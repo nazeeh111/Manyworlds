@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="incident-title incident-desc">
+<title id="incident-title">Only traces 9 and 10 together reverse the diagnosis</title>
+<desc id="incident-desc">Charge scores 1,296 with all observations, 850 without trace 9, 864 without trace 10, and 418 without both. Stock holds at 434 and wins the final comparison by 16 points.</desc>
+<rect width="960" height="600" rx="10" fill="#151519"/>
+<g font-family="Public Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" fill="#f5f5f7" style="font-variant-numeric:tabular-nums">
+<text x="46" y="58" font-size="34" font-weight="600">When two traces disappear</text>
+<text x="46" y="96" fill="#b5b6bd">Charge wins every single deletion. One of 1,128 pairs gives stock the lead.</text>
+<text x="916" y="54" text-anchor="end" font-size="17" fill="#b5b6bd">Manyworlds  /  test-0017</text>
+<path d="M96 456.00H900" stroke="#ffffff" stroke-opacity="0.28"/>
+<text x="80" y="462.00" fill="#b5b6bd" font-size="16" text-anchor="end">0</text>
+<path d="M96 378.30H900" stroke="#ffffff" stroke-opacity="0.09"/>
+<text x="80" y="384.30" fill="#b5b6bd" font-size="16" text-anchor="end">350</text>
+<path d="M96 300.60H900" stroke="#ffffff" stroke-opacity="0.09"/>
+<text x="80" y="306.60" fill="#b5b6bd" font-size="16" text-anchor="end">700</text>
+<path d="M96 222.90H900" stroke="#ffffff" stroke-opacity="0.09"/>
+<text x="80" y="228.90" fill="#b5b6bd" font-size="16" text-anchor="end">1,050</text>
+<path d="M96 145.20H900" stroke="#ffffff" stroke-opacity="0.09"/>
+<text x="80" y="151.20" fill="#b5b6bd" font-size="16" text-anchor="end">1,400</text>
+<rect x="137" y="168.29" width="122" height="287.71" fill="#f5f5f7" fill-opacity="0.105" stroke="#f5f5f7" stroke-opacity="0.55"/>
+<path d="M137 168.29h122" stroke="#f5f5f7" stroke-width="3"/>
+<text x="198" y="207.29" fill="#f5f5f7" text-anchor="middle" font-size="25" font-weight="600">1,296</text>
+<text x="198" y="494" text-anchor="middle" font-size="21">Full input</text>
+<text x="198" y="532" text-anchor="middle" font-size="24" fill="#f5f5f7">+862</text>
+<rect x="337" y="267.30" width="122" height="188.70" fill="#f5f5f7" fill-opacity="0.105" stroke="#f5f5f7" stroke-opacity="0.55"/>
+<path d="M337 267.30h122" stroke="#f5f5f7" stroke-width="3"/>
+<text x="398" y="306.30" fill="#f5f5f7" text-anchor="middle" font-size="25" font-weight="600">850</text>
+<text x="398" y="494" text-anchor="middle" font-size="21">Without 9</text>
+<text x="398" y="532" text-anchor="middle" font-size="24" fill="#f5f5f7">+416</text>
+<rect x="537" y="264.19" width="122" height="191.81" fill="#f5f5f7" fill-opacity="0.105" stroke="#f5f5f7" stroke-opacity="0.55"/>
+<path d="M537 264.19h122" stroke="#f5f5f7" stroke-width="3"/>
+<text x="598" y="303.19" fill="#f5f5f7" text-anchor="middle" font-size="25" font-weight="600">864</text>
+<text x="598" y="494" text-anchor="middle" font-size="21">Without 10</text>
+<text x="598" y="532" text-anchor="middle" font-size="24" fill="#f5f5f7">+430</text>
+<rect x="737" y="363.20" width="122" height="92.80" fill="#ff8192" fill-opacity="0.2" stroke="#ff8192" stroke-opacity="0.9"/>
+<path d="M737 363.20h122" stroke="#ff8192" stroke-width="3"/>
+<text x="798" y="402.20" fill="#ff8192" text-anchor="middle" font-size="25" font-weight="600">418</text>
+<text x="798" y="494" text-anchor="middle" font-size="21">Without both</text>
+<text x="798" y="532" text-anchor="middle" font-size="24" fill="#ff8192">−16</text>
+<path d="M96 359.65H900" stroke="#95c4fb" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="796" y="344.65" text-anchor="middle" fill="#acd2ff" font-size="19">Stock 434</text>
+<text x="46" y="576" font-size="17" fill="#b5b6bd">Bars show the charge score. Signed values give its lead over stock.</text>
+</g></svg>

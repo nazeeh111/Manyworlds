@@ -1,41 +1,60 @@
 # Manyworlds
 
-**How much telemetry has to disappear before the diagnosis changes?**
+**Which traces would have to disappear to change the diagnosis?**
 
-Manyworlds is an open-weight diagnostic model for trace windows. It names a service, then finds a smallest set of observations that changes its answer, certifies stability through a deletion budget, or explicitly returns unresolved. Each observation is one complete trace and the logs it links to.
+Manyworlds is an open-weight service classifier with an exact deletion auditor. It finds a smallest set of traces that changes its answer, proves stability through a requested budget, or returns **unresolved**. One observation is a whole trace and its linked logs.
 
-## One pair reverses the diagnosis
+[**Open the interactive replay**](https://nazeeh111.github.io/Manyworlds/) · [Weights](weights/README.md) · [Results](docs/results.md) · [Proof](docs/verification.md) · [Reproduce](docs/reproduce.md)
 
-In [incident 0017](examples/README.md), **every one of the 48 single deletions leaves charge in front**. Exactly one of 1,128 pairs flips the answer to stock.
+[![Charge scores 1296, 850, 864, and 418 for the full incident, removing trace 9, removing trace 10, and removing both. Only the last falls below stock at 434.](docs/incident.svg)](https://nazeeh111.github.io/Manyworlds/)
 
-| Traces removed | Charge score | Stock score | Winner |
-|---|---:|---:|---|
-| None | 1,296 | 434 | charge |
-| 9 | 850 | 434 | charge |
-| 10 | 864 | 434 | charge |
-| Both | 418 | 434 | stock |
+In [held-out incident 0017](examples/README.md), **all 48 single deletions kept the correct answer**. Exactly one of the 1,128 pairs changed it. Remove both traces 9 and 10 and stock beats charge by 16 points. [Inspect every score](examples/worlds.csv) or [check the proof](examples/flip.json).
 
-The [score table](examples/worlds.csv) contains fresh inference on every surviving set. The [six-trace archive](examples/retained.json) preserves all those winning labels. The full incident occupied 104,669 OTLP body bytes. Its archive occupied 13,088 bytes.
+## Run it locally
 
-[The pre-collection commit](https://github.com/nazeeh111/Manyworlds/commit/6096d45c16eb06ff08a998062d37e101f578fa43) pins the [plan](docs/plan.md), [weights](weights/joint.json) and [retention rule](otel/rule.json). The [later run](results/data.json) collected 384 incidents on a local fault-injection workload. The aggregate comparison is in progress at this revision.
-
-## Try it
-
-From this directory, use Python 3.12. The deployed model, auditor and standalone checker use the standard library.
+Use Python 3.12. Inference, the auditor and the independent checker need only the standard library.
 
 ```sh
+git clone https://github.com/nazeeh111/Manyworlds.git
+cd Manyworlds
 python3 -m manyworlds audit examples/incident.json --budget 2
 python3 checker.py weights/joint.json examples/incident.json examples/flip.json --budget 2
-python3 -m experiments.freeze
+python3 verify.py
 ```
 
-The checker verifies that no smaller deletion can flip the model and checks the witness against freshly encoded telemetry. [Read the proof](docs/verification.md) for the exact scope. A stable wrong answer is a diagnostic failure.
+The checker should return `valid: true`, `status: flip`, and `certified_through: 1`. The [limit example](docs/reproduce.md#three-auditor-outcomes) shows what happens when the proof search runs out of work.
 
-## What is here
+## What held up on later incidents
 
-* The [auditor](manyworlds/audit.py) merges paths with the same remaining decisions. The [checker](checker.py) independently optimizes the opposing margin using a threshold identity.
-* [Training](experiments/train.py) combines classification loss with pressure to close the auditor's cheap bound. The deployed weights are the complete integer lookup table of the finite feature domain.
-* [OpenTelemetry rules](otel/collector.yaml) use error status and service-specific duration thresholds. The [window policy](manyworlds/retention.py) can also preserve every diagnosis through the stated budget.
-* The [workload](experiments/capture.py) runs six local service processes and a gateway. The trace and log timings are measured under fault injection. This benchmark does not establish effectiveness on a production fleet.
+We froze [the trained model and evaluation plan](https://github.com/nazeeh111/Manyworlds/commit/6096d45c16eb06ff08a998062d37e101f578fa43) before collecting **384 new fault windows** on a six-worker local store. The [independent oracle](experiments/fresh.cpp) re-encoded every survivor for all 18,432 singleton and 433,152 pair deletions. **Zero integer score discrepancies.** [Z3](results/smt.json) also checked each claimed safe depth and witness.
 
-Original code, generated telemetry and trained weights are released under the [MIT license](LICENSE). The [UniSage adapter](experiments/unisage.py) fetches independently pinned upstream files when requested. Those files are excluded from this repository and retain their upstream terms.
+| Retention on later windows | OTLP bytes | Correct / 384 | Stable and correct | Stable and wrong |
+|---|---:|---:|---:|---:|
+| Full telemetry | 100% | 355 | 284 | 1 |
+| Manyworlds exact archive | 20.05% | 355 | 284 | 1 |
+| Manyworlds, strict 20% cap | 19.22% | 348 | 283 | 1 |
+| UniSage adapter, 20% cap | 19.18% | 274 | 165 | 9 |
+| Error-first tail, 20% cap | 19.24% | 280 | 149 | 3 |
+| Uniform, 20% cap | 19.13% | 230 | 51 | 7 |
+| Head, 20% probability | 20.29% | 236 | 49 | 9 |
+
+**Stable errors count as failures.** Try the stable error shortcut in the replay. On incident 0202 the model consistently blamed quote when the fault was in charge.
+
+The exact archive preserved every winning label through two deletions and used **8,005,263 of 39,918,537 bytes**. Its per-incident size varies. A hard cap gives up that guarantee. Both window policies inspect the full incident before choosing what to store. [The full comparison](docs/results.md) includes the tested native [OpenTelemetry rule](otel/README.md), UniSage adaptations, timing boundaries and negative results.
+
+## How the search works
+
+1. **Learn votes that can be reused.** A shared neural network reads service context within one trace. Three trained networks compile to [one integer table](weights/joint.json). The strongest seven votes per service decide its score.
+2. **Train for a cheap first proof.** Reward the true service for staying ahead after losing its strongest observations. Joint training reduced fallback search from 16 incidents to 4 against equal-rank accuracy-only training. It also got two fewer diagnoses right.
+3. **Join equivalent paths.** The [general auditor](manyworlds/audit.py) merges deletion paths with identical future options. For pairs, [four interaction groups](manyworlds/pairs.py) suffice. The [checker](checker.py) uses a different threshold optimization.
+4. **Keep the backup evidence.** Retain the traces needed by every service still capable of winning. [The retention theorem](docs/verification.md#a-lossless-retention-theorem) explains why any allowed removal produces the same diagnosis in the exact archive.
+
+On encoded full windows, the bounded group kernel took a median **2.66 µs**, compared with **16.98 µs** for an optimized batch and **2.71 µs** for early exit given the same bound. These timings exclude ingestion and proof serialization. Selection increased median collection-plus-replay cost for a single pass. [Research and alternatives](docs/research.md) · [All measurements](results/README.md)
+
+## Scope
+
+This model predicts one of six services. It cannot diagnose an unseen topology without adaptation. The certificate verifies a model answer under missing evidence. It does not establish a physical cause. On a separate [90-case RCAEval metrics probe](docs/results.md#transfer-to-rcaeval), a simple peak-change rule outscored the transferred model, 73 to 71 across eleven candidates.
+
+[Data and provenance](data/README.md) · [Floating parameters](weights/networks.json.gz) · [Reproduction guide](docs/reproduce.md) · [Report an issue](https://github.com/nazeeh111/Manyworlds/issues)
+
+Original code, trained weights and Relay captures use the [MIT license](LICENSE). [RCAEval data](data/RCALICENSE) and [Public Sans](web/assets/OFL.txt) retain their own notices. The [UniSage comparison](experiments/unisage.py) obtains pinned upstream modules separately.

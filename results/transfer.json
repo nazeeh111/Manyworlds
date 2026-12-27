@@ -1,0 +1,1934 @@
+{
+  "cases": [
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_cpu_1",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "frontend",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_loss_1",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_cpu_1",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_loss_1",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_cpu_1",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_loss_1",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_cpu_1",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "frontend",
+        "minimum": 1,
+        "peak": "productcatalogservice",
+        "stable": false
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_mem_1",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_disk_1",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_disk_1",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_disk_1",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_disk_1",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "frontend",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_loss_1",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_disk_1",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "frontend",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_loss_1",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_socket_1",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "frontend",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "recommendationservice",
+        "minimum": 1,
+        "peak": "productcatalogservice",
+        "stable": false
+      },
+      "id": "re2ob_productcatalogservice_delay_1",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_socket_1",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_delay_1",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_mem_1",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_mem_1",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": 1,
+        "peak": "currencyservice",
+        "stable": false
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": 1,
+        "peak": "currencyservice",
+        "stable": false
+      },
+      "id": "re2ob_currencyservice_mem_1",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": 1,
+        "peak": "emailservice",
+        "stable": false
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": 1,
+        "peak": "emailservice",
+        "stable": false
+      },
+      "id": "re2ob_emailservice_mem_1",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_socket_1",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": 1,
+        "peak": "productcatalogservice",
+        "stable": false
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": 1,
+        "peak": "productcatalogservice",
+        "stable": false
+      },
+      "id": "re2ob_productcatalogservice_cpu_2",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "productcatalogservice",
+        "diagnosis": "recommendationservice",
+        "minimum": 1,
+        "peak": "productcatalogservice",
+        "stable": false
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "recommendationservice",
+        "minimum": 1,
+        "peak": "productcatalogservice",
+        "stable": false
+      },
+      "id": "re2ob_productcatalogservice_cpu_3",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "checkoutservice",
+        "minimum": 1,
+        "peak": "recommendationservice",
+        "stable": false
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "checkoutservice",
+        "minimum": 1,
+        "peak": "recommendationservice",
+        "stable": false
+      },
+      "id": "re2ob_productcatalogservice_mem_2",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "adservice",
+        "stable": true
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_mem_3",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_disk_2",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_socket_2",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_socket_3",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": 1,
+        "peak": "productcatalogservice",
+        "stable": false
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": 1,
+        "peak": "productcatalogservice",
+        "stable": false
+      },
+      "id": "re2ob_productcatalogservice_delay_2",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "frontend",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_delay_3",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "frontend",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": 1,
+        "peak": "productcatalogservice",
+        "stable": false
+      },
+      "id": "re2ob_productcatalogservice_loss_2",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_cpu_2",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_cpu_3",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_mem_2",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_mem_3",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_disk_2",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_disk_3",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_socket_2",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_socket_3",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_delay_2",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_delay_3",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_loss_2",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_cpu_2",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_cpu_3",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": 1,
+        "peak": "emailservice",
+        "stable": false
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": 1,
+        "peak": "emailservice",
+        "stable": false
+      },
+      "id": "re2ob_emailservice_mem_2",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": 2,
+        "peak": "emailservice",
+        "stable": false
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": 2,
+        "peak": "emailservice",
+        "stable": false
+      },
+      "id": "re2ob_emailservice_mem_3",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_disk_2",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_cpu_3",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_mem_2",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_mem_3",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_socket_1",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_socket_2",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_socket_3",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "paymentservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_delay_1",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_delay_2",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_delay_3",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_loss_2",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "currencyservice",
+        "minimum": 1,
+        "peak": "currencyservice",
+        "stable": false
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": 1,
+        "peak": "currencyservice",
+        "stable": false
+      },
+      "id": "re2ob_currencyservice_cpu_1",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "checkoutservice",
+        "minimum": 1,
+        "peak": "checkoutservice",
+        "stable": false
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_cpu_2",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "redis",
+        "minimum": 1,
+        "peak": "redis",
+        "stable": false
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_cpu_3",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "checkoutservice",
+        "minimum": 1,
+        "peak": "checkoutservice",
+        "stable": false
+      },
+      "id": "re2ob_currencyservice_mem_3",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_disk_2",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_disk_3",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_socket_2",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "cartservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "currencyservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_socket_3",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_delay_1",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_delay_2",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_delay_3",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "frontend",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "frontend",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_loss_2",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "frontend",
+        "minimum": null,
+        "peak": "frontend",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "currencyservice",
+        "minimum": 1,
+        "peak": "currencyservice",
+        "stable": false
+      },
+      "id": "re2ob_currencyservice_loss_3",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": 1,
+        "peak": "recommendationservice",
+        "stable": false
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_loss_3",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_disk_3",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_socket_1",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_socket_2",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "socket",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_socket_3",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_delay_1",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_delay_2",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "delay",
+      "five": {
+        "candidates": 5,
+        "clipped": "emailservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_delay_3",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_loss_2",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "emailservice",
+        "minimum": null,
+        "peak": "emailservice",
+        "stable": true
+      },
+      "id": "re2ob_emailservice_loss_3",
+      "target": "emailservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "currencyservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "fault": "mem",
+      "five": {
+        "candidates": 5,
+        "clipped": "currencyservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "currencyservice",
+        "stable": true
+      },
+      "id": "re2ob_currencyservice_mem_2",
+      "target": "currencyservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "recommendationservice",
+        "diagnosis": "recommendationservice",
+        "minimum": null,
+        "peak": "recommendationservice",
+        "stable": true
+      },
+      "id": "re2ob_recommendationservice_loss_3",
+      "target": "recommendationservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_disk_2",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_disk_3",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "fault": "disk",
+      "five": {
+        "candidates": 5,
+        "clipped": "productcatalogservice",
+        "diagnosis": "productcatalogservice",
+        "minimum": null,
+        "peak": "productcatalogservice",
+        "stable": true
+      },
+      "id": "re2ob_productcatalogservice_disk_3",
+      "target": "productcatalogservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "cpu",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_cpu_2",
+      "target": "checkoutservice"
+    },
+    {
+      "all": {
+        "candidates": 11,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "fault": "loss",
+      "five": {
+        "candidates": 5,
+        "clipped": "checkoutservice",
+        "diagnosis": "checkoutservice",
+        "minimum": null,
+        "peak": "checkoutservice",
+        "stable": true
+      },
+      "id": "re2ob_checkoutservice_loss_3",
+      "target": "checkoutservice"
+    }
+  ],
+  "model": "535d28aee9f5e7f1b606813b3d48d0ec07234574c0dc51f2c111f65715a55f4e",
+  "summary": {
+    "all": {
+      "by_fault": {
+        "cpu": 11,
+        "delay": 9,
+        "disk": 15,
+        "loss": 11,
+        "mem": 10,
+        "socket": 15
+      },
+      "candidate_counts": [
+        11
+      ],
+      "clipped": 66,
+      "diagnosis": 71,
+      "peak": 73,
+      "stable_correct": 65,
+      "stable_wrong": 12
+    },
+    "five": {
+      "by_fault": {
+        "cpu": 10,
+        "delay": 10,
+        "disk": 15,
+        "loss": 13,
+        "mem": 11,
+        "socket": 15
+      },
+      "candidate_counts": [
+        5
+      ],
+      "clipped": 74,
+      "diagnosis": 74,
+      "peak": 78,
+      "stable_correct": 69,
+      "stable_wrong": 8
+    }
+  },
+  "windows": 12
+}

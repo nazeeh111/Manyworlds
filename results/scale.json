@@ -1,0 +1,410 @@
+[
+  {
+    "repetitions": 200,
+    "trace_count": 48,
+    "us": {
+      "batched": 291.282,
+      "early": 79.998,
+      "early_bound": 5.355,
+      "groups": 9.108,
+      "groups_bound": 5.881
+    },
+    "windows": [
+      {
+        "depth": null,
+        "ns": {
+          "batched": 62333.54,
+          "early": 399055.0,
+          "early_bound": 2828.75,
+          "groups": 8929.58,
+          "groups_bound": 3821.88
+        },
+        "offset": 0
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 402523.75,
+          "early": 9717.29,
+          "early_bound": 2610.0,
+          "groups": 65615.84,
+          "groups_bound": 2539.58
+        },
+        "offset": 48
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 172786.46,
+          "early": 83312.71,
+          "early_bound": 5313.75,
+          "groups": 5100.62,
+          "groups_bound": 4446.88
+        },
+        "offset": 96
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 20478.33,
+          "early": 14428.33,
+          "early_bound": 2490.62,
+          "groups": 3589.58,
+          "groups_bound": 2463.33
+        },
+        "offset": 144
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 244785.0,
+          "early": 63439.38,
+          "early_bound": 68774.38,
+          "groups": 13785.62,
+          "groups_bound": 44072.92
+        },
+        "offset": 192
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 833988.12,
+          "early": 258049.17,
+          "early_bound": 230617.92,
+          "groups": 4226.25,
+          "groups_bound": 88120.83
+        },
+        "offset": 240
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 337779.58,
+          "early": 128273.12,
+          "early_bound": 5396.67,
+          "groups": 9287.08,
+          "groups_bound": 7314.16
+        },
+        "offset": 288
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 693073.12,
+          "early": 76684.16,
+          "early_bound": 68253.96,
+          "groups": 44352.92,
+          "groups_bound": 128852.5
+        },
+        "offset": 336
+      }
+    ],
+    "worlds": 1177
+  },
+  {
+    "repetitions": 60,
+    "trace_count": 192,
+    "us": {
+      "batched": 9744.151,
+      "early": 1271.986,
+      "early_bound": 6.546,
+      "groups": 9.967,
+      "groups_bound": 8.718
+    },
+    "windows": [
+      {
+        "depth": 1,
+        "ns": {
+          "batched": 8805552.08,
+          "early": 14239.58,
+          "early_bound": 6557.63,
+          "groups": 8045.13,
+          "groups_bound": 7293.75
+        },
+        "offset": 0
+      },
+      {
+        "depth": 1,
+        "ns": {
+          "batched": 5684859.03,
+          "early": 88364.58,
+          "early_bound": 6530.55,
+          "groups": 5567.37,
+          "groups_bound": 32985.42
+        },
+        "offset": 48
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 12167269.45,
+          "early": 3228813.88,
+          "early_bound": 6221.53,
+          "groups": 9682.63,
+          "groups_bound": 6084.73
+        },
+        "offset": 96
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 6515838.18,
+          "early": 2186012.5,
+          "early_bound": 6534.02,
+          "groups": 10250.7,
+          "groups_bound": 10142.37
+        },
+        "offset": 144
+      },
+      {
+        "depth": 1,
+        "ns": {
+          "batched": 13897330.57,
+          "early": 7013.9,
+          "early_bound": 6392.35,
+          "groups": 11596.53,
+          "groups_bound": 13456.95
+        },
+        "offset": 192
+      },
+      {
+        "depth": 2,
+        "ns": {
+          "batched": 7859221.53,
+          "early": 2599243.75,
+          "early_bound": 8847.22,
+          "groups": 32446.53,
+          "groups_bound": 21390.97
+        },
+        "offset": 240
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 10682750.7,
+          "early": 357959.73,
+          "early_bound": 6581.95,
+          "groups": 16172.22,
+          "groups_bound": 6275.7
+        },
+        "offset": 288
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 11225037.5,
+          "early": 5228490.98,
+          "early_bound": 361563.2,
+          "groups": 9361.8,
+          "groups_bound": 6121.53
+        },
+        "offset": 336
+      }
+    ],
+    "worlds": 18529
+  },
+  {
+    "repetitions": 8,
+    "trace_count": 768,
+    "us": {
+      "batched": 149872.753,
+      "early": 78874.419,
+      "early_bound": 20.221,
+      "groups": 31.799,
+      "groups_bound": 18.841
+    },
+    "windows": [
+      {
+        "depth": null,
+        "ns": {
+          "batched": 148749130.25,
+          "early": 61901234.38,
+          "early_bound": 20817.75,
+          "groups": 40849.0,
+          "groups_bound": 18755.12
+        },
+        "offset": 0
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 168408677.12,
+          "early": 94720359.38,
+          "early_bound": 19072.88,
+          "groups": 31474.0,
+          "groups_bound": 18859.38
+        },
+        "offset": 48
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 161004328.12,
+          "early": 79570140.62,
+          "early_bound": 20270.75,
+          "groups": 33770.88,
+          "groups_bound": 18270.88
+        },
+        "offset": 96
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 143426708.38,
+          "early": 78178697.88,
+          "early_bound": 18875.0,
+          "groups": 30343.75,
+          "groups_bound": 18302.12
+        },
+        "offset": 144
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 100352494.75,
+          "early": 81437265.62,
+          "early_bound": 21187.5,
+          "groups": 32088.62,
+          "groups_bound": 18937.5
+        },
+        "offset": 192
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 183303869.88,
+          "early": 38237994.75,
+          "early_bound": 20171.88,
+          "groups": 40234.38,
+          "groups_bound": 20609.38
+        },
+        "offset": 240
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 150996375.0,
+          "early": 81139557.25,
+          "early_bound": 19812.5,
+          "groups": 29885.38,
+          "groups_bound": 20192.62
+        },
+        "offset": 288
+      },
+      {
+        "depth": null,
+        "ns": {
+          "batched": 125123468.75,
+          "early": 56490010.38,
+          "early_bound": 20390.62,
+          "groups": 31510.38,
+          "groups_bound": 18822.88
+        },
+        "offset": 336
+      }
+    ],
+    "worlds": 295297
+  },
+  {
+    "repetitions": 3,
+    "trace_count": 1536,
+    "us": {
+      "batched": 507072.076,
+      "early": 446.257,
+      "early_bound": 192.923,
+      "groups": 59.854,
+      "groups_bound": 40.188
+    },
+    "windows": [
+      {
+        "depth": 1,
+        "ns": {
+          "batched": 557137180.67,
+          "early": 44722.33,
+          "early_bound": 35916.67,
+          "groups": 45944.33,
+          "groups_bound": 44264.0
+        },
+        "offset": 0
+      },
+      {
+        "depth": 1,
+        "ns": {
+          "batched": 559717666.67,
+          "early": 41778.0,
+          "early_bound": 35916.67,
+          "groups": 51778.0,
+          "groups_bound": 37527.67
+        },
+        "offset": 48
+      },
+      {
+        "depth": 1,
+        "ns": {
+          "batched": 450263208.33,
+          "early": 38847.33,
+          "early_bound": 95208.33,
+          "groups": 77000.0,
+          "groups_bound": 40416.67
+        },
+        "offset": 96
+      },
+      {
+        "depth": 1,
+        "ns": {
+          "batched": 529035361.0,
+          "early": 44388.67,
+          "early_bound": 36305.33,
+          "groups": 48416.67,
+          "groups_bound": 37569.67
+        },
+        "offset": 144
+      },
+      {
+        "depth": 2,
+        "ns": {
+          "batched": 397065652.67,
+          "early": 13651555.67,
+          "early_bound": 20107111.33,
+          "groups": 61458.33,
+          "groups_bound": 46500.0
+        },
+        "offset": 192
+      },
+      {
+        "depth": 2,
+        "ns": {
+          "batched": 559046569.33,
+          "early": 3643264.0,
+          "early_bound": 1836375.0,
+          "groups": 66639.0,
+          "groups_bound": 39236.0
+        },
+        "offset": 240
+      },
+      {
+        "depth": 2,
+        "ns": {
+          "batched": 408933180.67,
+          "early": 847791.67,
+          "early_bound": 775930.67,
+          "groups": 58250.0,
+          "groups_bound": 39958.33
+        },
+        "offset": 288
+      },
+      {
+        "depth": 2,
+        "ns": {
+          "batched": 485108791.67,
+          "early": 1280638.67,
+          "early_bound": 290638.67,
+          "groups": 62500.0,
+          "groups_bound": 54375.0
+        },
+        "offset": 336
+      }
+    ],
+    "worlds": 1180417
+  }
+]
