@@ -3,7 +3,7 @@ const fs=require('node:fs');
 const {createHash}=require('node:crypto');
 const assert=require('node:assert/strict');
 const {voteVector,pool}=require('../web/scoring.js');
-const html=fs.readFileSync(process.argv[2]||'docs/index.html','utf8');
+const html=fs.readFileSync(process.argv[2]||'docs/v1.html','utf8');
 const obj=JSON.parse(html.split('<script id="capture" type="application/json">')[1].split('</script>')[0]);
 const {model,cases}=obj;
 assert.equal(cases.length,384);

@@ -1,6 +1,6 @@
 # Manyworlds 1.0.0
 
-[Replay a real deletion](https://nazeeh111.github.io/Manyworlds/) · [Read the evidence](https://github.com/nazeeh111/Manyworlds/blob/v1.0.0/docs/results.md) · [Reproduce the study](https://github.com/nazeeh111/Manyworlds/blob/v1.0.0/docs/reproduce.md)
+[Replay a real deletion](https://nazeeh111.github.io/Manyworlds/v1.html) · [Read the evidence](https://github.com/nazeeh111/Manyworlds/blob/v1.0.0/docs/results.md) · [Reproduce the study](https://github.com/nazeeh111/Manyworlds/blob/v1.0.0/docs/reproduce.md)
 
 **Start with Manyworlds-v1.0.0.zip.** It includes the later capture, weights, CLI, standalone checker, model card, training code, experiments and all paired results. Extract it and run these commands in the extracted folder with Python 3.12.
 

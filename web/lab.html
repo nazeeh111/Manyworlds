@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manyworlds 2 · Which traces change the diagnosis?</title>
+<meta name="description" content="Try any two deletions on 768 measured incidents. Restore omitted traces, verify the minimum byte price and compare telemetry retention policies.">
+<!-- /*NOTICE*/ -->
+<style>
+@font-face{font-family:"Public Sans";src:url(data:font/ttf;base64,/*FONT*/) format("truetype");font-style:normal;font-weight:100 900;font-display:swap}
+/*STYLE*/
+</style>
+</head>
+<body>
+<header><div class="wrap mast">
+ <a class="brand" href="#case/0200" aria-label="Manyworlds 2 example">
+  <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M2 25V7l14 16L30 7v18M2 7l14 5 14-5"/><path stroke="var(--accent)" d="M2 25l14-6 14 6"/></g></svg>
+  Manyworlds <span>2</span>
+ </a>
+ <nav aria-label="Research views">
+  <button data-panel="case" aria-pressed="true">Replay</button>
+  <button data-panel="archive">Archive</button>
+  <button data-panel="proof">Proof</button>
+  <button data-panel="results">Results</button>
+ </nav>
+ <a class="github" href="https://github.com/nazeeh111/Manyworlds">GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M4 12l8-8m-7 0h7v7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+</div></header>
+<main class="wrap">
+ <noscript>Enable JavaScript to replay the observations, or read the <a href="https://github.com/nazeeh111/Manyworlds/tree/main/v2/examples">published scores and proofs</a>.</noscript>
+ <p id="problem" role="alert" hidden></p>
+ <div id="pick" class="flex pick">
+  <div class="picker"><label for="window">Incident</label><select id="window"></select>
+   <button id="prev" title="Previous incident" aria-label="Previous incident">‹</button><button id="next" title="Next incident" aria-label="Next incident">›</button>
+  </div>
+  <div class="group" aria-label="Examples"><button id="unique">Unique pair</button><button id="stable">Stable</button><button id="mistake">Stable error</button></div>
+ </div>
+ <section data-view="case" aria-labelledby="finding">
+  <div class="intro flex">
+   <div><h1 id="finding">Which traces change the diagnosis?</h1><p id="description"></p></div>
+   <div class="group" aria-label="Replay source"><button id="full">Full stream</button><button id="subset">Archive</button></div>
+  </div>
+  <div class="columns">
+   <section class="panel map">
+    <div class="flex"><h2>Deletion map</h2><span class="muted">Choose any cell</span></div>
+    <div class="plot">
+     <canvas id="matrix" width="1056" height="1056" role="img" aria-label="Lower triangle of all trace pairs. The diagonal shows single removals. Use the two trace selectors for a keyboard alternative."></canvas>
+     <div class="plot-note"><strong id="flips"></strong><span id="flip-label"></span><span id="held"></span></div>
+    </div>
+    <div id="hover" class="num"></div>
+    <div class="legend"><span><i></i>Wide lead</span><span><i></i>Narrow lead</span><span><i></i>Reversal</span><span><i></i>Selected</span></div>
+   </section>
+   <div class="stack">
+    <section class="panel">
+     <div class="flex"><h2>Diagnosis</h2><span class="muted" id="source"></span></div>
+     <div aria-live="polite" aria-atomic="true"><div class="outcome" id="outcome"></div><p id="margin"></p></div>
+     <div class="controls"><label>First removal<select id="first"></select></label><label>Second removal<select id="second"></select></label><button id="reset">Reset</button></div>
+     <p class="muted" id="stepLabel">Full-stream margin in points</p>
+     <div id="steps" class="steps" aria-label="Replay the minimum reversal"></div>
+    </section>
+    <section class="panel scorebox">
+     <div class="flex"><h2>Service scores</h2><span class="muted">Tick marks the original</span></div>
+     <div id="scores"></div>
+     <div class="foot"><span>Injected fault</span><div id="truth"></div></div>
+    </section>
+   </div>
+  </div>
+  <div class="flex shortcut">
+   <div><h2 id="saveTitle"></h2><p id="saveText"></p></div>
+   <a id="openArchive" href="#archive/0200">Restore traces →</a>
+  </div>
+ </section>
+ <section data-view="archive" aria-labelledby="archiveTitle" hidden>
+  <div class="intro flex"><div><h1 id="archiveTitle">What must be retained?</h1><p id="archiveMessage"></p></div><button id="return">Replay this set →</button></div>
+  <div class="columns archive">
+   <section class="panel">
+    <div class="flex"><h2>Restore omitted traces</h2><span id="restored" class="muted"></span></div>
+    <p>Numbers in blue form the minimum archive. Add any other traces to test the same deletions.</p>
+    <div id="cells" class="cells"></div>
+    <div class="flex restore-tools"><span id="heldBytes"></span><div class="group"><button id="only">Minimum</button><button id="every">All 48</button></div></div>
+    <div class="meter" aria-hidden="true"><div id="totalMeter"></div><div id="minMeter"></div></div>
+    <div id="priceNote"></div>
+   </section>
+   <section class="panel">
+    <div class="flex"><h2>Decision check</h2><span id="arcDrop" class="muted"></span></div>
+    <div id="arcResult" class="outcome"></div><p id="arcStatus" aria-live="polite"></p>
+    <div id="arcScores"></div>
+    <p class="rule">Selected deletions apply after restoration. A deletion outside the current set has no effect.</p>
+   </section>
+  </div>
+  <section class="panel ledger">
+   <div class="flex"><h2>Trace ledger</h2><label><input id="stored" type="checkbox"> Minimum archive only</label></div>
+   <p id="ledgerText"></p>
+   <div class="scroll"><table><thead><tr><th>Trace</th><th>Route</th><th>Duration</th><th>Logs</th><th>Bytes</th><th id="leadVote">Vote</th><th>Channel</th><th>Retention</th><th>Deletion</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+ </section>
+ <section data-view="proof" aria-labelledby="proofTitle" hidden>
+  <div class="intro"><h1 id="proofTitle">Check the proof</h1><p>All checks run locally in this browser. No incident data leaves your device.</p></div>
+  <div class="columns proof">
+   <section class="panel">
+    <h2 id="proofQuestion">Is the reversal minimum?</h2><p id="minimum"></p>
+    <div id="proofSteps"></div>
+    <button class="action" id="check">Recompute every score</button>
+    <div class="verdict" id="verified" role="status"></div>
+    <p>Compare the integer scores with the digest from raw, independent C++ inference.</p>
+    <code id="sha"></code>
+   </section>
+   <section class="panel">
+    <h2>Could fewer bytes work?</h2><p id="missing"></p>
+    <div id="receiptFacts"></div>
+    <button class="action" id="receipt">Check the byte lower bound</button>
+    <div id="verifiedPrice" class="verdict" role="status"></div>
+    <p>Each failing omission forces any valid archive to include one of the missing traces. The checker finds the cheapest set that meets all those requirements.</p>
+    <p>Use <a href="https://github.com/nazeeh111/Manyworlds/blob/main/check_archive.py">the independent checker</a> for the full restoration guarantee and raw input binding.</p>
+   </section>
+  </div>
+  <section class="panel records"><h2>Machine-readable records</h2>
+   <details><summary>Full-stream certificate</summary><pre id="cert"></pre></details>
+   <details><summary>Minimum archive receipt</summary><pre id="price"></pre></details>
+  </section>
+ </section>
+ <section data-view="results" aria-labelledby="resultsTitle" hidden>
+  <div class="intro flex">
+   <div><h1 id="resultsTitle">Retention benchmark</h1><p id="benchLead"></p></div>
+   <select id="traffic" aria-label="Workload"><option value="all">All incidents</option><option value="ordinary">Ordinary</option><option value="shift">Shifted</option><option value="overlap">Two faults</option><option value="loss">Missing signals</option></select>
+  </div>
+  <section class="panel">
+   <div class="flex cap"><h2>Byte ceiling for capped methods</h2><div class="group">
+    <button data-cap="10">10%</button><button data-cap="20">20%</button><button data-cap="30">30%</button><button data-cap="equal">Match archive</button>
+   </div></div>
+   <div class="scroll"><table class="bench"><thead><tr><th>Retention policy</th><th>Correct</th><th>Bytes kept</th><th>Stable correct</th><th>Stable failures</th><th>Verify µs</th><th>Selection ms</th></tr></thead><tbody id="bench"></tbody></table></div>
+   <p id="budgetNote"></p>
+   <p>Times are medians. Verification starts with encoded votes. Selection measures the policy including any full-window analysis. The adapted UniSage implementation ran in separate workers. Wall times depend on host load.</p>
+  </section>
+  <section class="panel atlas">
+   <div class="flex"><h2>Every incident</h2><label>Policy <select id="policy"></select></label></div>
+   <p id="atlasNote"></p>
+   <div id="atlas" aria-label="Incident outcomes. Use arrow keys to move and Enter to open the full replay."></div>
+   <div class="legend"><span><b class="dot d1"></b>Stable correct</span><span><b class="dot d0"></b>Correct, reversible</span><span><b class="dot d2"></b>Failure</span><span><b class="dot d3"></b>Stable failure</span></div>
+   <div id="atlasHover" role="status"></div>
+  </section>
+  <div class="columns notes">
+   <section class="panel"><h2>What training changed</h2><div id="models"></div><p>All four models saw identical full incidents. ERM used accuracy-only training. The pooled model used one channel.</p></section>
+   <section class="panel"><h2>Stable failures</h2><p id="failedText"></p><div class="errors" id="failures"></div><p>A stable label can still be wrong. These cases receive no success credit.</p><a href="https://github.com/nazeeh111/Manyworlds/blob/main/docs/results-v2.md">Read the full results →</a></section>
+  </div>
+ </section>
+</main>
+<footer class="wrap flex"><span>768 local fault injections · 48 traces per incident · Two deletions</span><span><a href="https://nazeeh111.github.io/Manyworlds/v1.html">Version 1</a> &nbsp; <a href="https://github.com/nazeeh111/Manyworlds/tree/main/v2">Weights and data</a></span></footer>
+<script id="capture" type="application/json">/*DATA*/</script>
+<script>/*SCRIPT*/</script>
+</body></html>

@@ -1,0 +1,1688 @@
+{
+  "rows": [
+    {
+      "id": "test-0016",
+      "measurements_ns": {
+        "archive": {
+          "encode": 319250,
+          "replay": 361708,
+          "select": 12551250,
+          "solve": 42458,
+          "total": 12912958
+        },
+        "collector": {
+          "encode": 1262375,
+          "replay": 1346250,
+          "select": 1830750,
+          "solve": 83875,
+          "total": 3177000
+        },
+        "full": {
+          "encode": 3278458,
+          "replay": 4107749,
+          "select": 0,
+          "solve": 829291,
+          "total": 4107749
+        },
+        "head20": {
+          "encode": 1039500,
+          "replay": 1235084,
+          "select": 126792,
+          "solve": 195584,
+          "total": 1361876
+        },
+        "mw_20": {
+          "encode": 587458,
+          "replay": 658749,
+          "select": 12603625,
+          "solve": 71291,
+          "total": 13262374
+        },
+        "tail_20": {
+          "encode": 755083,
+          "replay": 880666,
+          "select": 6872875,
+          "solve": 125583,
+          "total": 7753541
+        },
+        "uniform_20": {
+          "encode": 912291,
+          "replay": 1000583,
+          "select": 4128501,
+          "solve": 88292,
+          "total": 5129084
+        },
+        "unisage_20": {
+          "encode": 626125,
+          "replay": 714083,
+          "select": 756754125,
+          "solve": 87958,
+          "total": 757468208
+        }
+      }
+    },
+    {
+      "id": "test-0048",
+      "measurements_ns": {
+        "archive": {
+          "encode": 157792,
+          "replay": 182125,
+          "select": 19060417,
+          "solve": 24333,
+          "total": 19242542
+        },
+        "collector": {
+          "encode": 140125,
+          "replay": 175208,
+          "select": 1831791,
+          "solve": 35083,
+          "total": 2006999
+        },
+        "full": {
+          "encode": 4298542,
+          "replay": 4477709,
+          "select": 0,
+          "solve": 179167,
+          "total": 4477709
+        },
+        "head20": {
+          "encode": 422417,
+          "replay": 476708,
+          "select": 59333,
+          "solve": 54291,
+          "total": 536041
+        },
+        "mw_20": {
+          "encode": 292042,
+          "replay": 319001,
+          "select": 19085625,
+          "solve": 26959,
+          "total": 19404626
+        },
+        "tail_20": {
+          "encode": 310542,
+          "replay": 337209,
+          "select": 3512875,
+          "solve": 26667,
+          "total": 3850084
+        },
+        "uniform_20": {
+          "encode": 335500,
+          "replay": 363541,
+          "select": 2097501,
+          "solve": 28041,
+          "total": 2461042
+        },
+        "unisage_20": {
+          "encode": 287167,
+          "replay": 313209,
+          "select": 454966542,
+          "solve": 26042,
+          "total": 455279751
+        }
+      }
+    },
+    {
+      "id": "test-0080",
+      "measurements_ns": {
+        "archive": {
+          "encode": 346875,
+          "replay": 403416,
+          "select": 7296584,
+          "solve": 56541,
+          "total": 7700000
+        },
+        "collector": {
+          "encode": 1118584,
+          "replay": 1257459,
+          "select": 2783334,
+          "solve": 138875,
+          "total": 4040793
+        },
+        "full": {
+          "encode": 3875708,
+          "replay": 4143750,
+          "select": 0,
+          "solve": 268042,
+          "total": 4143750
+        },
+        "head20": {
+          "encode": 579750,
+          "replay": 655459,
+          "select": 191625,
+          "solve": 75709,
+          "total": 847084
+        },
+        "mw_20": {
+          "encode": 434875,
+          "replay": 476291,
+          "select": 7335917,
+          "solve": 41416,
+          "total": 7812208
+        },
+        "tail_20": {
+          "encode": 798583,
+          "replay": 881208,
+          "select": 6863292,
+          "solve": 82625,
+          "total": 7744500
+        },
+        "uniform_20": {
+          "encode": 1438333,
+          "replay": 1551958,
+          "select": 4037917,
+          "solve": 113625,
+          "total": 5589875
+        },
+        "unisage_20": {
+          "encode": 476833,
+          "replay": 525791,
+          "select": 727176627,
+          "solve": 48958,
+          "total": 727702418
+        }
+      }
+    },
+    {
+      "id": "test-0112",
+      "measurements_ns": {
+        "archive": {
+          "encode": 242083,
+          "replay": 278166,
+          "select": 8021250,
+          "solve": 36083,
+          "total": 8299416
+        },
+        "collector": {
+          "encode": 351666,
+          "replay": 392958,
+          "select": 2148625,
+          "solve": 41292,
+          "total": 2541583
+        },
+        "full": {
+          "encode": 3166625,
+          "replay": 3351292,
+          "select": 0,
+          "solve": 184667,
+          "total": 3351292
+        },
+        "head20": {
+          "encode": 799167,
+          "replay": 890959,
+          "select": 130584,
+          "solve": 91792,
+          "total": 1021543
+        },
+        "mw_20": {
+          "encode": 616667,
+          "replay": 681333,
+          "select": 8095375,
+          "solve": 64666,
+          "total": 8776708
+        },
+        "tail_20": {
+          "encode": 710584,
+          "replay": 771625,
+          "select": 5804417,
+          "solve": 61041,
+          "total": 6576042
+        },
+        "uniform_20": {
+          "encode": 1090166,
+          "replay": 1328458,
+          "select": 3727291,
+          "solve": 238292,
+          "total": 5055749
+        },
+        "unisage_20": {
+          "encode": 665333,
+          "replay": 734125,
+          "select": 687863958,
+          "solve": 68792,
+          "total": 688598083
+        }
+      }
+    },
+    {
+      "id": "test-0144",
+      "measurements_ns": {
+        "archive": {
+          "encode": 247916,
+          "replay": 287666,
+          "select": 10913500,
+          "solve": 39750,
+          "total": 11201166
+        },
+        "collector": {
+          "encode": 806667,
+          "replay": 862626,
+          "select": 2817916,
+          "solve": 55959,
+          "total": 3680542
+        },
+        "full": {
+          "encode": 3921209,
+          "replay": 4160042,
+          "select": 0,
+          "solve": 238833,
+          "total": 4160042
+        },
+        "head20": {
+          "encode": 332167,
+          "replay": 406083,
+          "select": 64334,
+          "solve": 73916,
+          "total": 470417
+        },
+        "mw_20": {
+          "encode": 569458,
+          "replay": 625583,
+          "select": 10969875,
+          "solve": 56125,
+          "total": 11595458
+        },
+        "tail_20": {
+          "encode": 672333,
+          "replay": 729167,
+          "select": 5314583,
+          "solve": 56834,
+          "total": 6043750
+        },
+        "uniform_20": {
+          "encode": 787375,
+          "replay": 916334,
+          "select": 2584667,
+          "solve": 128959,
+          "total": 3501001
+        },
+        "unisage_20": {
+          "encode": 942250,
+          "replay": 1051208,
+          "select": 711281457,
+          "solve": 108958,
+          "total": 712332665
+        }
+      }
+    },
+    {
+      "id": "test-0176",
+      "measurements_ns": {
+        "archive": {
+          "encode": 206250,
+          "replay": 244209,
+          "select": 13766626,
+          "solve": 37959,
+          "total": 14010835
+        },
+        "collector": {
+          "encode": 942834,
+          "replay": 1014001,
+          "select": 2578125,
+          "solve": 71167,
+          "total": 3592126
+        },
+        "full": {
+          "encode": 3363166,
+          "replay": 3608625,
+          "select": 0,
+          "solve": 245459,
+          "total": 3608625
+        },
+        "head20": {
+          "encode": 627167,
+          "replay": 720542,
+          "select": 127833,
+          "solve": 93375,
+          "total": 848375
+        },
+        "mw_20": {
+          "encode": 524333,
+          "replay": 623833,
+          "select": 13810751,
+          "solve": 99500,
+          "total": 14434584
+        },
+        "tail_20": {
+          "encode": 537333,
+          "replay": 585208,
+          "select": 5632917,
+          "solve": 47875,
+          "total": 6218125
+        },
+        "uniform_20": {
+          "encode": 584417,
+          "replay": 663417,
+          "select": 3191334,
+          "solve": 79000,
+          "total": 3854751
+        },
+        "unisage_20": {
+          "encode": 526959,
+          "replay": 569667,
+          "select": 670038042,
+          "solve": 42708,
+          "total": 670607709
+        }
+      }
+    },
+    {
+      "id": "test-0208",
+      "measurements_ns": {
+        "archive": {
+          "encode": 232542,
+          "replay": 268501,
+          "select": 12797417,
+          "solve": 35959,
+          "total": 13065918
+        },
+        "collector": {
+          "encode": 860500,
+          "replay": 915833,
+          "select": 3447375,
+          "solve": 55333,
+          "total": 4363208
+        },
+        "full": {
+          "encode": 3603750,
+          "replay": 3820875,
+          "select": 0,
+          "solve": 217125,
+          "total": 3820875
+        },
+        "head20": {
+          "encode": 572792,
+          "replay": 650917,
+          "select": 138625,
+          "solve": 78125,
+          "total": 789542
+        },
+        "mw_20": {
+          "encode": 654917,
+          "replay": 704876,
+          "select": 12834959,
+          "solve": 49959,
+          "total": 13539835
+        },
+        "tail_20": {
+          "encode": 529042,
+          "replay": 574876,
+          "select": 7326625,
+          "solve": 45834,
+          "total": 7901501
+        },
+        "uniform_20": {
+          "encode": 672375,
+          "replay": 733542,
+          "select": 3856917,
+          "solve": 61167,
+          "total": 4590459
+        },
+        "unisage_20": {
+          "encode": 634333,
+          "replay": 717958,
+          "select": 773017624,
+          "solve": 83625,
+          "total": 773735582
+        }
+      }
+    },
+    {
+      "id": "test-0240",
+      "measurements_ns": {
+        "archive": {
+          "encode": 475917,
+          "replay": 585417,
+          "select": 5730917,
+          "solve": 109500,
+          "total": 6316334
+        },
+        "collector": {
+          "encode": 963541,
+          "replay": 1061041,
+          "select": 1247291,
+          "solve": 97500,
+          "total": 2308332
+        },
+        "full": {
+          "encode": 2075084,
+          "replay": 2240625,
+          "select": 0,
+          "solve": 165541,
+          "total": 2240625
+        },
+        "head20": {
+          "encode": 1093250,
+          "replay": 1222417,
+          "select": 65125,
+          "solve": 129167,
+          "total": 1287542
+        },
+        "mw_20": {
+          "encode": 560375,
+          "replay": 624875,
+          "select": 5784667,
+          "solve": 64500,
+          "total": 6409542
+        },
+        "tail_20": {
+          "encode": 1298334,
+          "replay": 1418209,
+          "select": 3706375,
+          "solve": 119875,
+          "total": 5124584
+        },
+        "uniform_20": {
+          "encode": 719667,
+          "replay": 782084,
+          "select": 2166084,
+          "solve": 62417,
+          "total": 2948168
+        },
+        "unisage_20": {
+          "encode": 817167,
+          "replay": 903083,
+          "select": 482366084,
+          "solve": 85916,
+          "total": 483269167
+        }
+      }
+    },
+    {
+      "id": "test-0272",
+      "measurements_ns": {
+        "archive": {
+          "encode": 193333,
+          "replay": 224874,
+          "select": 11780167,
+          "solve": 31541,
+          "total": 12005041
+        },
+        "collector": {
+          "encode": 137291,
+          "replay": 184374,
+          "select": 2996708,
+          "solve": 47083,
+          "total": 3181082
+        },
+        "full": {
+          "encode": 3126667,
+          "replay": 3377000,
+          "select": 0,
+          "solve": 250333,
+          "total": 3377000
+        },
+        "head20": {
+          "encode": 513542,
+          "replay": 581792,
+          "select": 90833,
+          "solve": 68250,
+          "total": 672625
+        },
+        "mw_20": {
+          "encode": 823583,
+          "replay": 877250,
+          "select": 11837333,
+          "solve": 53667,
+          "total": 12714583
+        },
+        "tail_20": {
+          "encode": 784458,
+          "replay": 858917,
+          "select": 6207042,
+          "solve": 74459,
+          "total": 7065959
+        },
+        "uniform_20": {
+          "encode": 766875,
+          "replay": 914917,
+          "select": 2839959,
+          "solve": 148042,
+          "total": 3754876
+        },
+        "unisage_20": {
+          "encode": 643458,
+          "replay": 718791,
+          "select": 710462292,
+          "solve": 75333,
+          "total": 711181083
+        }
+      }
+    },
+    {
+      "id": "test-0304",
+      "measurements_ns": {
+        "archive": {
+          "encode": 283375,
+          "replay": 328334,
+          "select": 10432499,
+          "solve": 44959,
+          "total": 10760833
+        },
+        "collector": {
+          "encode": 795500,
+          "replay": 908792,
+          "select": 2368875,
+          "solve": 113292,
+          "total": 3277667
+        },
+        "full": {
+          "encode": 3918833,
+          "replay": 4161874,
+          "select": 0,
+          "solve": 243041,
+          "total": 4161874
+        },
+        "head20": {
+          "encode": 363000,
+          "replay": 550917,
+          "select": 92416,
+          "solve": 187917,
+          "total": 643333
+        },
+        "mw_20": {
+          "encode": 527917,
+          "replay": 589084,
+          "select": 10480832,
+          "solve": 61167,
+          "total": 11069916
+        },
+        "tail_20": {
+          "encode": 482542,
+          "replay": 549542,
+          "select": 5644083,
+          "solve": 67000,
+          "total": 6193625
+        },
+        "uniform_20": {
+          "encode": 677833,
+          "replay": 749083,
+          "select": 3126375,
+          "solve": 71250,
+          "total": 3875458
+        },
+        "unisage_20": {
+          "encode": 351542,
+          "replay": 388959,
+          "select": 447894834,
+          "solve": 37417,
+          "total": 448283793
+        }
+      }
+    },
+    {
+      "id": "test-0336",
+      "measurements_ns": {
+        "archive": {
+          "encode": 623042,
+          "replay": 734667,
+          "select": 9038792,
+          "solve": 111625,
+          "total": 9773459
+        },
+        "collector": {
+          "encode": 562709,
+          "replay": 625501,
+          "select": 2064709,
+          "solve": 62792,
+          "total": 2690210
+        },
+        "full": {
+          "encode": 2754000,
+          "replay": 3843833,
+          "select": 0,
+          "solve": 1089833,
+          "total": 3843833
+        },
+        "head20": {
+          "encode": 1257583,
+          "replay": 1739666,
+          "select": 124791,
+          "solve": 482083,
+          "total": 1864457
+        },
+        "mw_20": {
+          "encode": 494458,
+          "replay": 562708,
+          "select": 9088875,
+          "solve": 68250,
+          "total": 9651583
+        },
+        "tail_20": {
+          "encode": 652667,
+          "replay": 735542,
+          "select": 4960250,
+          "solve": 82875,
+          "total": 5695792
+        },
+        "uniform_20": {
+          "encode": 837000,
+          "replay": 944083,
+          "select": 3261667,
+          "solve": 107083,
+          "total": 4205750
+        },
+        "unisage_20": {
+          "encode": 472333,
+          "replay": 544166,
+          "select": 678571167,
+          "solve": 71833,
+          "total": 679115333
+        }
+      }
+    },
+    {
+      "id": "test-0368",
+      "measurements_ns": {
+        "archive": {
+          "encode": 304500,
+          "replay": 434292,
+          "select": 6053374,
+          "solve": 129792,
+          "total": 6487666
+        },
+        "collector": {
+          "encode": 634958,
+          "replay": 727958,
+          "select": 1433666,
+          "solve": 93000,
+          "total": 2161624
+        },
+        "full": {
+          "encode": 3206375,
+          "replay": 3508167,
+          "select": 0,
+          "solve": 301792,
+          "total": 3508167
+        },
+        "head20": {
+          "encode": 780416,
+          "replay": 855166,
+          "select": 66333,
+          "solve": 74750,
+          "total": 921499
+        },
+        "mw_20": {
+          "encode": 587292,
+          "replay": 665542,
+          "select": 6103874,
+          "solve": 78250,
+          "total": 6769416
+        },
+        "tail_20": {
+          "encode": 646042,
+          "replay": 742167,
+          "select": 3848376,
+          "solve": 96125,
+          "total": 4590543
+        },
+        "uniform_20": {
+          "encode": 541208,
+          "replay": 639583,
+          "select": 2312458,
+          "solve": 98375,
+          "total": 2952041
+        },
+        "unisage_20": {
+          "encode": 557917,
+          "replay": 646126,
+          "select": 631263792,
+          "solve": 88209,
+          "total": 631909918
+        }
+      }
+    },
+    {
+      "id": "test-0400",
+      "measurements_ns": {
+        "archive": {
+          "encode": 348458,
+          "replay": 389083,
+          "select": 6950291,
+          "solve": 40625,
+          "total": 7339374
+        },
+        "collector": {
+          "encode": 569708,
+          "replay": 643916,
+          "select": 2362958,
+          "solve": 74208,
+          "total": 3006874
+        },
+        "full": {
+          "encode": 3007125,
+          "replay": 3232542,
+          "select": 0,
+          "solve": 225417,
+          "total": 3232542
+        },
+        "head20": {
+          "encode": 490208,
+          "replay": 566041,
+          "select": 118500,
+          "solve": 75833,
+          "total": 684541
+        },
+        "mw_20": {
+          "encode": 840500,
+          "replay": 905708,
+          "select": 7029791,
+          "solve": 65208,
+          "total": 7935499
+        },
+        "tail_20": {
+          "encode": 523375,
+          "replay": 730083,
+          "select": 5992957,
+          "solve": 206708,
+          "total": 6723040
+        },
+        "uniform_20": {
+          "encode": 628625,
+          "replay": 679916,
+          "select": 3161376,
+          "solve": 51291,
+          "total": 3841292
+        },
+        "unisage_20": {
+          "encode": 1264625,
+          "replay": 1452250,
+          "select": 625114208,
+          "solve": 187625,
+          "total": 626566458
+        }
+      }
+    },
+    {
+      "id": "test-0432",
+      "measurements_ns": {
+        "archive": {
+          "encode": 433333,
+          "replay": 499125,
+          "select": 9632875,
+          "solve": 65792,
+          "total": 10132000
+        },
+        "collector": {
+          "encode": 466167,
+          "replay": 534333,
+          "select": 2535958,
+          "solve": 68166,
+          "total": 3070291
+        },
+        "full": {
+          "encode": 3475542,
+          "replay": 3786584,
+          "select": 0,
+          "solve": 311042,
+          "total": 3786584
+        },
+        "head20": {
+          "encode": 904417,
+          "replay": 1001125,
+          "select": 148916,
+          "solve": 96708,
+          "total": 1150041
+        },
+        "mw_20": {
+          "encode": 852625,
+          "replay": 971917,
+          "select": 9680625,
+          "solve": 119292,
+          "total": 10652542
+        },
+        "tail_20": {
+          "encode": 529625,
+          "replay": 612417,
+          "select": 6086167,
+          "solve": 82792,
+          "total": 6698584
+        },
+        "uniform_20": {
+          "encode": 698542,
+          "replay": 794208,
+          "select": 3314333,
+          "solve": 95666,
+          "total": 4108541
+        },
+        "unisage_20": {
+          "encode": 499375,
+          "replay": 576666,
+          "select": 757048541,
+          "solve": 77291,
+          "total": 757625207
+        }
+      }
+    },
+    {
+      "id": "test-0464",
+      "measurements_ns": {
+        "archive": {
+          "encode": 260375,
+          "replay": 300916,
+          "select": 12752125,
+          "solve": 40541,
+          "total": 13053041
+        },
+        "collector": {
+          "encode": 1086833,
+          "replay": 1187958,
+          "select": 2083584,
+          "solve": 101125,
+          "total": 3271542
+        },
+        "full": {
+          "encode": 3548833,
+          "replay": 3803874,
+          "select": 0,
+          "solve": 255041,
+          "total": 3803874
+        },
+        "head20": {
+          "encode": 596875,
+          "replay": 670875,
+          "select": 95209,
+          "solve": 74000,
+          "total": 766084
+        },
+        "mw_20": {
+          "encode": 475250,
+          "replay": 515500,
+          "select": 12794667,
+          "solve": 40250,
+          "total": 13310167
+        },
+        "tail_20": {
+          "encode": 529792,
+          "replay": 605750,
+          "select": 5800333,
+          "solve": 75958,
+          "total": 6406083
+        },
+        "uniform_20": {
+          "encode": 521125,
+          "replay": 567333,
+          "select": 3039833,
+          "solve": 46208,
+          "total": 3607166
+        },
+        "unisage_20": {
+          "encode": 504458,
+          "replay": 545375,
+          "select": 692939916,
+          "solve": 40917,
+          "total": 693485291
+        }
+      }
+    },
+    {
+      "id": "test-0496",
+      "measurements_ns": {
+        "archive": {
+          "encode": 421125,
+          "replay": 604000,
+          "select": 8460584,
+          "solve": 182875,
+          "total": 9064584
+        },
+        "collector": {
+          "encode": 176167,
+          "replay": 366709,
+          "select": 2101834,
+          "solve": 190542,
+          "total": 2468543
+        },
+        "full": {
+          "encode": 2916333,
+          "replay": 3153583,
+          "select": 0,
+          "solve": 237250,
+          "total": 3153583
+        },
+        "head20": {
+          "encode": 753500,
+          "replay": 847833,
+          "select": 125209,
+          "solve": 94333,
+          "total": 973042
+        },
+        "mw_20": {
+          "encode": 969416,
+          "replay": 1127166,
+          "select": 8494126,
+          "solve": 157750,
+          "total": 9621292
+        },
+        "tail_20": {
+          "encode": 720000,
+          "replay": 831583,
+          "select": 5847960,
+          "solve": 111583,
+          "total": 6679543
+        },
+        "uniform_20": {
+          "encode": 642000,
+          "replay": 897458,
+          "select": 3306459,
+          "solve": 255458,
+          "total": 4203917
+        },
+        "unisage_20": {
+          "encode": 404708,
+          "replay": 467208,
+          "select": 458168750,
+          "solve": 62500,
+          "total": 458635958
+        }
+      }
+    },
+    {
+      "id": "test-0528",
+      "measurements_ns": {
+        "archive": {
+          "encode": 355042,
+          "replay": 396667,
+          "select": 7875542,
+          "solve": 41625,
+          "total": 8272209
+        },
+        "collector": {
+          "encode": 856583,
+          "replay": 935208,
+          "select": 2118250,
+          "solve": 78625,
+          "total": 3053458
+        },
+        "full": {
+          "encode": 2976042,
+          "replay": 3179501,
+          "select": 0,
+          "solve": 203459,
+          "total": 3179501
+        },
+        "head20": {
+          "encode": 740041,
+          "replay": 839374,
+          "select": 109916,
+          "solve": 99333,
+          "total": 949290
+        },
+        "mw_20": {
+          "encode": 299916,
+          "replay": 330291,
+          "select": 7907876,
+          "solve": 30375,
+          "total": 8238167
+        },
+        "tail_20": {
+          "encode": 436083,
+          "replay": 480166,
+          "select": 5720833,
+          "solve": 44083,
+          "total": 6200999
+        },
+        "uniform_20": {
+          "encode": 433834,
+          "replay": 500043,
+          "select": 2988208,
+          "solve": 66209,
+          "total": 3488251
+        },
+        "unisage_20": {
+          "encode": 312125,
+          "replay": 363416,
+          "select": 664293708,
+          "solve": 51291,
+          "total": 664657124
+        }
+      }
+    },
+    {
+      "id": "test-0560",
+      "measurements_ns": {
+        "archive": {
+          "encode": 357084,
+          "replay": 423834,
+          "select": 7582374,
+          "solve": 66750,
+          "total": 8006208
+        },
+        "collector": {
+          "encode": 692792,
+          "replay": 799875,
+          "select": 2086041,
+          "solve": 107083,
+          "total": 2885916
+        },
+        "full": {
+          "encode": 3405750,
+          "replay": 3712792,
+          "select": 0,
+          "solve": 307042,
+          "total": 3712792
+        },
+        "head20": {
+          "encode": 900042,
+          "replay": 1032458,
+          "select": 137958,
+          "solve": 132416,
+          "total": 1170416
+        },
+        "mw_20": {
+          "encode": 527000,
+          "replay": 578792,
+          "select": 7619166,
+          "solve": 51792,
+          "total": 8197958
+        },
+        "tail_20": {
+          "encode": 446958,
+          "replay": 526708,
+          "select": 6029833,
+          "solve": 79750,
+          "total": 6556541
+        },
+        "uniform_20": {
+          "encode": 701166,
+          "replay": 769957,
+          "select": 3232749,
+          "solve": 68791,
+          "total": 4002706
+        },
+        "unisage_20": {
+          "encode": 331250,
+          "replay": 396709,
+          "select": 763401499,
+          "solve": 65459,
+          "total": 763798208
+        }
+      }
+    },
+    {
+      "id": "test-0592",
+      "measurements_ns": {
+        "archive": {
+          "encode": 375334,
+          "replay": 438001,
+          "select": 7066375,
+          "solve": 62667,
+          "total": 7504376
+        },
+        "collector": {
+          "encode": 269000,
+          "replay": 328084,
+          "select": 2426541,
+          "solve": 59084,
+          "total": 2754625
+        },
+        "full": {
+          "encode": 3265625,
+          "replay": 3600416,
+          "select": 0,
+          "solve": 334791,
+          "total": 3600416
+        },
+        "head20": {
+          "encode": 1237875,
+          "replay": 1354666,
+          "select": 60333,
+          "solve": 116791,
+          "total": 1414999
+        },
+        "mw_20": {
+          "encode": 836167,
+          "replay": 1055250,
+          "select": 7150125,
+          "solve": 219083,
+          "total": 8205375
+        },
+        "tail_20": {
+          "encode": 1108208,
+          "replay": 1243792,
+          "select": 5178667,
+          "solve": 135584,
+          "total": 6422459
+        },
+        "uniform_20": {
+          "encode": 653375,
+          "replay": 744416,
+          "select": 2660333,
+          "solve": 91041,
+          "total": 3404749
+        },
+        "unisage_20": {
+          "encode": 985291,
+          "replay": 1070166,
+          "select": 466737833,
+          "solve": 84875,
+          "total": 467807999
+        }
+      }
+    },
+    {
+      "id": "test-0624",
+      "measurements_ns": {
+        "archive": {
+          "encode": 175667,
+          "replay": 208750,
+          "select": 8226833,
+          "solve": 33083,
+          "total": 8435583
+        },
+        "collector": {
+          "encode": 732042,
+          "replay": 785917,
+          "select": 2391833,
+          "solve": 53875,
+          "total": 3177750
+        },
+        "full": {
+          "encode": 2977667,
+          "replay": 3221834,
+          "select": 0,
+          "solve": 244167,
+          "total": 3221834
+        },
+        "head20": {
+          "encode": 516583,
+          "replay": 597250,
+          "select": 103375,
+          "solve": 80667,
+          "total": 700625
+        },
+        "mw_20": {
+          "encode": 399958,
+          "replay": 443542,
+          "select": 8281958,
+          "solve": 43584,
+          "total": 8725500
+        },
+        "tail_20": {
+          "encode": 755167,
+          "replay": 848083,
+          "select": 5611416,
+          "solve": 92916,
+          "total": 6459499
+        },
+        "uniform_20": {
+          "encode": 532000,
+          "replay": 604666,
+          "select": 3012000,
+          "solve": 72666,
+          "total": 3616666
+        },
+        "unisage_20": {
+          "encode": 595417,
+          "replay": 673000,
+          "select": 691185167,
+          "solve": 77583,
+          "total": 691858167
+        }
+      }
+    },
+    {
+      "id": "test-0656",
+      "measurements_ns": {
+        "archive": {
+          "encode": 453625,
+          "replay": 550417,
+          "select": 13939332,
+          "solve": 96792,
+          "total": 14489749
+        },
+        "collector": {
+          "encode": 463583,
+          "replay": 860542,
+          "select": 1874750,
+          "solve": 396959,
+          "total": 2735292
+        },
+        "full": {
+          "encode": 3560500,
+          "replay": 3785292,
+          "select": 0,
+          "solve": 224792,
+          "total": 3785292
+        },
+        "head20": {
+          "encode": 416250,
+          "replay": 486917,
+          "select": 216542,
+          "solve": 70667,
+          "total": 703459
+        },
+        "mw_20": {
+          "encode": 748083,
+          "replay": 808541,
+          "select": 14001665,
+          "solve": 60458,
+          "total": 14810206
+        },
+        "tail_20": {
+          "encode": 869375,
+          "replay": 967750,
+          "select": 8147166,
+          "solve": 98375,
+          "total": 9114916
+        },
+        "uniform_20": {
+          "encode": 846834,
+          "replay": 985001,
+          "select": 4878249,
+          "solve": 138167,
+          "total": 5863250
+        },
+        "unisage_20": {
+          "encode": 820958,
+          "replay": 927666,
+          "select": 720732917,
+          "solve": 106708,
+          "total": 721660583
+        }
+      }
+    },
+    {
+      "id": "test-0688",
+      "measurements_ns": {
+        "archive": {
+          "encode": 152917,
+          "replay": 184459,
+          "select": 6165957,
+          "solve": 31542,
+          "total": 6350416
+        },
+        "collector": {
+          "encode": 278625,
+          "replay": 316083,
+          "select": 2713375,
+          "solve": 37458,
+          "total": 3029458
+        },
+        "full": {
+          "encode": 1984083,
+          "replay": 2182208,
+          "select": 0,
+          "solve": 198125,
+          "total": 2182208
+        },
+        "head20": {
+          "encode": 186000,
+          "replay": 218958,
+          "select": 144750,
+          "solve": 32958,
+          "total": 363708
+        },
+        "mw_20": {
+          "encode": 541541,
+          "replay": 588916,
+          "select": 6211207,
+          "solve": 47375,
+          "total": 6800123
+        },
+        "tail_20": {
+          "encode": 502333,
+          "replay": 571833,
+          "select": 5652375,
+          "solve": 69500,
+          "total": 6224208
+        },
+        "uniform_20": {
+          "encode": 541250,
+          "replay": 613958,
+          "select": 2885709,
+          "solve": 72708,
+          "total": 3499667
+        },
+        "unisage_20": {
+          "encode": 467250,
+          "replay": 536125,
+          "select": 622494584,
+          "solve": 68875,
+          "total": 623030709
+        }
+      }
+    },
+    {
+      "id": "test-0720",
+      "measurements_ns": {
+        "archive": {
+          "encode": 336541,
+          "replay": 401625,
+          "select": 7284292,
+          "solve": 65084,
+          "total": 7685917
+        },
+        "collector": {
+          "encode": 531666,
+          "replay": 615874,
+          "select": 2091334,
+          "solve": 84208,
+          "total": 2707208
+        },
+        "full": {
+          "encode": 3470459,
+          "replay": 4083834,
+          "select": 0,
+          "solve": 613375,
+          "total": 4083834
+        },
+        "head20": {
+          "encode": 529542,
+          "replay": 588375,
+          "select": 134500,
+          "solve": 58833,
+          "total": 722875
+        },
+        "mw_20": {
+          "encode": 439209,
+          "replay": 501543,
+          "select": 7328334,
+          "solve": 62334,
+          "total": 7829877
+        },
+        "tail_20": {
+          "encode": 510000,
+          "replay": 588041,
+          "select": 5247166,
+          "solve": 78041,
+          "total": 5835207
+        },
+        "uniform_20": {
+          "encode": 584250,
+          "replay": 648166,
+          "select": 3154208,
+          "solve": 63916,
+          "total": 3802374
+        },
+        "unisage_20": {
+          "encode": 544042,
+          "replay": 621751,
+          "select": 697393459,
+          "solve": 77709,
+          "total": 698015210
+        }
+      }
+    },
+    {
+      "id": "test-0752",
+      "measurements_ns": {
+        "archive": {
+          "encode": 441917,
+          "replay": 566417,
+          "select": 12967709,
+          "solve": 124500,
+          "total": 13534126
+        },
+        "collector": {
+          "encode": 283917,
+          "replay": 332209,
+          "select": 2077166,
+          "solve": 48292,
+          "total": 2409375
+        },
+        "full": {
+          "encode": 2391334,
+          "replay": 2578126,
+          "select": 0,
+          "solve": 186792,
+          "total": 2578126
+        },
+        "head20": {
+          "encode": 455542,
+          "replay": 493667,
+          "select": 149709,
+          "solve": 38125,
+          "total": 643376
+        },
+        "mw_20": {
+          "encode": 541334,
+          "replay": 595209,
+          "select": 13020584,
+          "solve": 53875,
+          "total": 13615793
+        },
+        "tail_20": {
+          "encode": 736708,
+          "replay": 844791,
+          "select": 3886751,
+          "solve": 108083,
+          "total": 4731542
+        },
+        "uniform_20": {
+          "encode": 915625,
+          "replay": 1178667,
+          "select": 2370083,
+          "solve": 263042,
+          "total": 3548750
+        },
+        "unisage_20": {
+          "encode": 788125,
+          "replay": 891292,
+          "select": 684878084,
+          "solve": 103167,
+          "total": 685769376
+        }
+      }
+    }
+  ],
+  "setup_ns": 3342157417,
+  "summary_us": {
+    "archive": {
+      "encode": {
+        "mean": 322.6789,
+        "p50": 327.8955,
+        "p95": 475.917
+      },
+      "replay": {
+        "mean": 387.3612,
+        "p50": 392.875,
+        "p95": 604.0
+      },
+      "select": {
+        "mean": 9847.7951,
+        "p50": 8749.688,
+        "p95": 13939.332
+      },
+      "solve": {
+        "mean": 64.6823,
+        "p50": 43.7085,
+        "p95": 129.792
+      },
+      "total": {
+        "mean": 10235.1563,
+        "p50": 9419.0215,
+        "p95": 14489.749
+      }
+    },
+    "collector": {
+      "encode": {
+        "mean": 624.3264,
+        "p50": 602.333,
+        "p95": 1118.584
+      },
+      "replay": {
+        "mean": 715.7795,
+        "p50": 756.9375,
+        "p95": 1257.459
+      },
+      "select": {
+        "mean": 2267.1995,
+        "p50": 2133.4375,
+        "p95": 2996.708
+      },
+      "solve": {
+        "mean": 91.4532,
+        "p50": 72.6875,
+        "p95": 190.542
+      },
+      "total": {
+        "mean": 2982.9791,
+        "p50": 3018.166,
+        "p95": 4040.793
+      }
+    },
+    "full": {
+      "encode": {
+        "mean": 3231.9879,
+        "p50": 3272.0415,
+        "p95": 3921.209
+      },
+      "replay": {
+        "mean": 3546.7553,
+        "p50": 3660.7085,
+        "p95": 4161.874
+      },
+      "select": {
+        "mean": 0.0,
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "solve": {
+        "mean": 314.7674,
+        "p50": 243.604,
+        "p95": 829.291
+      },
+      "total": {
+        "mean": 3546.7553,
+        "p50": 3660.7085,
+        "p95": 4161.874
+      }
+    },
+    "head20": {
+      "encode": {
+        "mean": 671.1511,
+        "p50": 588.3125,
+        "p95": 1237.875
+      },
+      "replay": {
+        "mean": 778.4687,
+        "p50": 663.167,
+        "p95": 1354.666
+      },
+      "select": {
+        "mean": 117.6475,
+        "p50": 125.0,
+        "p95": 191.625
+      },
+      "solve": {
+        "mean": 107.3176,
+        "p50": 79.396,
+        "p95": 195.584
+      },
+      "total": {
+        "mean": 896.1163,
+        "p50": 818.313,
+        "p95": 1414.999
+      }
+    },
+    "mw_20": {
+      "encode": {
+        "mean": 589.3489,
+        "p50": 550.958,
+        "p95": 852.625
+      },
+      "replay": {
+        "mean": 659.6458,
+        "p50": 624.354,
+        "p95": 1055.25
+      },
+      "select": {
+        "mean": 9897.993,
+        "p50": 8791.5005,
+        "p95": 14001.665
+      },
+      "solve": {
+        "mean": 70.2969,
+        "p50": 60.8125,
+        "p95": 157.75
+      },
+      "total": {
+        "mean": 10557.6388,
+        "p50": 9636.4375,
+        "p95": 14810.206
+      }
+    },
+    "tail_20": {
+      "encode": {
+        "mean": 660.2153,
+        "p50": 649.3545,
+        "p95": 1108.208
+      },
+      "replay": {
+        "mean": 746.4722,
+        "p50": 732.8125,
+        "p95": 1243.792
+      },
+      "select": {
+        "mean": 5620.6389,
+        "p50": 5686.604,
+        "p95": 7326.625
+      },
+      "solve": {
+        "mean": 86.2569,
+        "p50": 81.1875,
+        "p95": 135.584
+      },
+      "total": {
+        "mean": 6367.1111,
+        "p50": 6414.271,
+        "p95": 7901.501
+      }
+    },
+    "uniform_20": {
+      "encode": {
+        "mean": 710.9027,
+        "p50": 675.104,
+        "p95": 1090.166
+      },
+      "replay": {
+        "mean": 815.4738,
+        "p50": 759.52,
+        "p95": 1328.458
+      },
+      "select": {
+        "mean": 3138.9255,
+        "p50": 3140.2915,
+        "p95": 4128.501
+      },
+      "solve": {
+        "mean": 104.5711,
+        "p50": 83.646,
+        "p95": 255.458
+      },
+      "total": {
+        "mean": 3954.3993,
+        "p50": 3821.833,
+        "p95": 5589.875
+      }
+    },
+    "unisage_20": {
+      "encode": {
+        "mean": 604.96,
+        "p50": 550.9795,
+        "p95": 985.291
+      },
+      "replay": {
+        "mean": 681.1996,
+        "p50": 633.9385,
+        "p95": 1070.166
+      },
+      "select": {
+        "mean": 649001.8838,
+        "p50": 686371.021,
+        "p95": 763401.499
+      },
+      "solve": {
+        "mean": 76.2395,
+        "p50": 76.312,
+        "p95": 108.958
+      },
+      "total": {
+        "mean": 649683.0833,
+        "p50": 687183.7295,
+        "p95": 763798.208
+      }
+    }
+  },
+  "windows": 24
+}

@@ -65,7 +65,7 @@ def render(data,out):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--receipts",type=Path,default=Path("results/checks.jsonl.gz"))
-    p.add_argument("--out",type=Path,default=Path("docs/index.html"))
+    p.add_argument("--out",type=Path,default=Path("docs/v1.html"))
     p.add_argument("--cache",type=Path,help="optional private build cache for iterative UI work")
     p.add_argument("--limit",type=int,default=384)
     ns=p.parse_args()

@@ -6,7 +6,7 @@ import subprocess
 import zipfile
 
 ASSETS={"weights/joint.json":"joint.json","weights/networks.json.gz":"networks.json.gz",
-        "docs/index.html":"Manyworlds.html","checker.py":"checker.py",
+        "docs/v1.html":"Manyworlds.html","checker.py":"checker.py",
         "results/policies.csv":"policies.csv","results/checks.jsonl.gz":"checks.jsonl.gz"}
 
 
