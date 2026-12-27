@@ -1,0 +1,47 @@
+{
+  "commitment": "773f5f0bb2b52bbd14c04a8beafed90095174eb43022984c632b5ecd9a80154a",
+  "prior_ids": 60288,
+  "splits": {
+    "dev": {
+      "bytes": 29102478,
+      "logs": 15609,
+      "missing_status": 4809,
+      "missing_worker_logs": 258,
+      "spans": 62605,
+      "traces": 13824,
+      "windows": {
+        "loss": 72,
+        "overlap": 72,
+        "shift": 144
+      }
+    },
+    "test": {
+      "bytes": 79316384,
+      "logs": 41716,
+      "missing_status": 6574,
+      "missing_worker_logs": 366,
+      "spans": 171089,
+      "traces": 36864,
+      "windows": {
+        "loss": 96,
+        "ordinary": 288,
+        "overlap": 96,
+        "shift": 288
+      }
+    },
+    "train": {
+      "bytes": 48529537,
+      "logs": 25875,
+      "missing_status": 8158,
+      "missing_worker_logs": 439,
+      "spans": 104543,
+      "traces": 23040,
+      "windows": {
+        "loss": 120,
+        "overlap": 120,
+        "shift": 240
+      }
+    }
+  },
+  "unique_trace_ids": 134016
+}

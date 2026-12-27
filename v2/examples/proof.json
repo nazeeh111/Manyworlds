@@ -1,0 +1,36 @@
+{
+  "after": "stock",
+  "after_scores": [
+    0,
+    0,
+    491,
+    591,
+    364,
+    628
+  ],
+  "budget": 2,
+  "certified_through": 1,
+  "deleted": [
+    "0c38ad0f4c8fce276760c930e851efca",
+    "fd3b8d55dd584c058e0994f67ce57190"
+  ],
+  "diagnosis": "dispatch",
+  "format": "manyworlds-proof/2",
+  "incident": "faf9ed2e2e94624218d40f613dd6436ee193371d0fc3090cf0e976f806db0a08",
+  "model": "1c29da6a57228cebaaa8bc4287511493a8f838e8b08a125031636cb18ca224af",
+  "scores": [
+    0,
+    0,
+    491,
+    1355,
+    364,
+    628
+  ],
+  "status": "flip",
+  "work": {
+    "floor_steps": 3,
+    "path": "witness",
+    "rejoins": 0,
+    "states": 0
+  }
+}

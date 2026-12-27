@@ -1,0 +1,1331 @@
+[
+  {
+    "logs": {
+      "resourceLogs": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeLogs": [
+            {
+              "logRecords": [
+                {
+                  "body": {
+                    "stringValue": "request complete"
+                  },
+                  "severityNumber": 9,
+                  "severityText": "INFO",
+                  "spanId": "b50cbdfab6ed31ca",
+                  "timeUnixNano": "1798380149419434000",
+                  "traceId": "0c38ad0f4c8fce276760c930e851efca"
+                }
+              ],
+              "scope": {
+                "name": "relay.store"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "traces": {
+      "resourceSpans": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "basket"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149417889000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "b50cbdfab6ed31ca",
+                  "spanId": "d6e9cf4b410c52fe",
+                  "startTimeUnixNano": "1798380149417870000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "0c38ad0f4c8fce276760c930e851efca"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "stock"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149418179000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "b50cbdfab6ed31ca",
+                  "spanId": "ead1eee4d459dec2",
+                  "startTimeUnixNano": "1798380149418102000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "0c38ad0f4c8fce276760c930e851efca"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "quote"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149418276000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "b50cbdfab6ed31ca",
+                  "spanId": "dec58695df9faeb3",
+                  "startTimeUnixNano": "1798380149418260000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "0c38ad0f4c8fce276760c930e851efca"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "charge"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149418367000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "b50cbdfab6ed31ca",
+                  "spanId": "370cb6cc889163a7",
+                  "startTimeUnixNano": "1798380149418359000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "0c38ad0f4c8fce276760c930e851efca"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "dispatch"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149419397000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "b50cbdfab6ed31ca",
+                  "spanId": "2e8239c50165169b",
+                  "startTimeUnixNano": "1798380149418479000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "0c38ad0f4c8fce276760c930e851efca"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149419434000",
+                  "kind": 2,
+                  "name": "confirm",
+                  "spanId": "b50cbdfab6ed31ca",
+                  "startTimeUnixNano": "1798380149417753000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "0c38ad0f4c8fce276760c930e851efca"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "logs": {
+      "resourceLogs": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeLogs": [
+            {
+              "logRecords": [
+                {
+                  "body": {
+                    "stringValue": "request complete"
+                  },
+                  "severityNumber": 9,
+                  "severityText": "INFO",
+                  "spanId": "d8387a8af8cb55d3",
+                  "timeUnixNano": "1798380149429203000",
+                  "traceId": "fd3b8d55dd584c058e0994f67ce57190"
+                }
+              ],
+              "scope": {
+                "name": "relay.store"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "traces": {
+      "resourceSpans": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "basket"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149427863000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "d8387a8af8cb55d3",
+                  "spanId": "6d218a4bafe4bb5c",
+                  "startTimeUnixNano": "1798380149427842000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "fd3b8d55dd584c058e0994f67ce57190"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "stock"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149427936000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "d8387a8af8cb55d3",
+                  "spanId": "92c0c7aa7c79eb37",
+                  "startTimeUnixNano": "1798380149427920000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "fd3b8d55dd584c058e0994f67ce57190"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "quote"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149428126000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "d8387a8af8cb55d3",
+                  "spanId": "40ba9ef4700341cb",
+                  "startTimeUnixNano": "1798380149428121000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "fd3b8d55dd584c058e0994f67ce57190"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "charge"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149428220000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "d8387a8af8cb55d3",
+                  "spanId": "3a12f8924fc2d6d6",
+                  "startTimeUnixNano": "1798380149428210000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "fd3b8d55dd584c058e0994f67ce57190"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "dispatch"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149429110000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "d8387a8af8cb55d3",
+                  "spanId": "c2d7b23eb8ec656e",
+                  "startTimeUnixNano": "1798380149428454000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "fd3b8d55dd584c058e0994f67ce57190"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149429203000",
+                  "kind": 2,
+                  "name": "confirm",
+                  "spanId": "d8387a8af8cb55d3",
+                  "startTimeUnixNano": "1798380149427797000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "fd3b8d55dd584c058e0994f67ce57190"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "logs": {
+      "resourceLogs": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeLogs": [
+            {
+              "logRecords": [
+                {
+                  "body": {
+                    "stringValue": "request complete"
+                  },
+                  "severityNumber": 9,
+                  "severityText": "INFO",
+                  "spanId": "62a24c415023c5af",
+                  "timeUnixNano": "1798380149430844000",
+                  "traceId": "6ec71839e1e8b096aa15fad4d81b6c08"
+                }
+              ],
+              "scope": {
+                "name": "relay.store"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "traces": {
+      "resourceSpans": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "basket"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149429875000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "62a24c415023c5af",
+                  "spanId": "34420a0e39fcda59",
+                  "startTimeUnixNano": "1798380149429856000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "6ec71839e1e8b096aa15fad4d81b6c08"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "stock"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149429992000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "62a24c415023c5af",
+                  "spanId": "01e78ef170c30eb5",
+                  "startTimeUnixNano": "1798380149429973000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "6ec71839e1e8b096aa15fad4d81b6c08"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "quote"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149430058000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "62a24c415023c5af",
+                  "spanId": "417f4b5610331497",
+                  "startTimeUnixNano": "1798380149430053000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "6ec71839e1e8b096aa15fad4d81b6c08"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "charge"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149430183000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "62a24c415023c5af",
+                  "spanId": "b946261893ee669b",
+                  "startTimeUnixNano": "1798380149430134000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "6ec71839e1e8b096aa15fad4d81b6c08"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "dispatch"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149430801000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "62a24c415023c5af",
+                  "spanId": "0c637637497776fd",
+                  "startTimeUnixNano": "1798380149430280000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "6ec71839e1e8b096aa15fad4d81b6c08"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149430844000",
+                  "kind": 2,
+                  "name": "confirm",
+                  "spanId": "62a24c415023c5af",
+                  "startTimeUnixNano": "1798380149429808000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "6ec71839e1e8b096aa15fad4d81b6c08"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "logs": {
+      "resourceLogs": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeLogs": [
+            {
+              "logRecords": [
+                {
+                  "body": {
+                    "stringValue": "request complete"
+                  },
+                  "severityNumber": 9,
+                  "severityText": "INFO",
+                  "spanId": "0b9fd36dea0d6a34",
+                  "timeUnixNano": "1798380149434449000",
+                  "traceId": "660a6d69b8012ce2ff466a4444d5dd4e"
+                }
+              ],
+              "scope": {
+                "name": "relay.store"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "traces": {
+      "resourceSpans": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "basket"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149431113000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "0b9fd36dea0d6a34",
+                  "spanId": "86811a8f64b68afc",
+                  "startTimeUnixNano": "1798380149431094000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "660a6d69b8012ce2ff466a4444d5dd4e"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "stock"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149432924000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "0b9fd36dea0d6a34",
+                  "spanId": "34b936d11eb2dbf0",
+                  "startTimeUnixNano": "1798380149431154000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "660a6d69b8012ce2ff466a4444d5dd4e"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "quote"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149433011000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "0b9fd36dea0d6a34",
+                  "spanId": "cd53f45ffdb41f47",
+                  "startTimeUnixNano": "1798380149433004000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "660a6d69b8012ce2ff466a4444d5dd4e"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "charge"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149433109000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "0b9fd36dea0d6a34",
+                  "spanId": "d8786520140f23a5",
+                  "startTimeUnixNano": "1798380149433088000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "660a6d69b8012ce2ff466a4444d5dd4e"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "dispatch"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149434329000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "0b9fd36dea0d6a34",
+                  "spanId": "f74600939873b1d5",
+                  "startTimeUnixNano": "1798380149433194000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "660a6d69b8012ce2ff466a4444d5dd4e"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149434449000",
+                  "kind": 2,
+                  "name": "confirm",
+                  "spanId": "0b9fd36dea0d6a34",
+                  "startTimeUnixNano": "1798380149431051000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "660a6d69b8012ce2ff466a4444d5dd4e"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "logs": {
+      "resourceLogs": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeLogs": [
+            {
+              "logRecords": [
+                {
+                  "body": {
+                    "stringValue": "request complete"
+                  },
+                  "severityNumber": 9,
+                  "severityText": "INFO",
+                  "spanId": "fe4d00d6fab74121",
+                  "timeUnixNano": "1798380149435867000",
+                  "traceId": "a28a36519510c23d89b60ab4803c058f"
+                }
+              ],
+              "scope": {
+                "name": "relay.store"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "traces": {
+      "resourceSpans": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "catalog"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149435488000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "fe4d00d6fab74121",
+                  "spanId": "2e911c47b16d5765",
+                  "startTimeUnixNano": "1798380149435485000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "a28a36519510c23d89b60ab4803c058f"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "stock"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149435679000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "fe4d00d6fab74121",
+                  "spanId": "510f8061f39e5465",
+                  "startTimeUnixNano": "1798380149435524000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "a28a36519510c23d89b60ab4803c058f"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "basket"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149435791000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "fe4d00d6fab74121",
+                  "spanId": "8fe51c85fe1fde5a",
+                  "startTimeUnixNano": "1798380149435757000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "a28a36519510c23d89b60ab4803c058f"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "quote"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149435836000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "fe4d00d6fab74121",
+                  "spanId": "d99d48910a7036b5",
+                  "startTimeUnixNano": "1798380149435832000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "a28a36519510c23d89b60ab4803c058f"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149435867000",
+                  "kind": 2,
+                  "name": "reserve",
+                  "spanId": "fe4d00d6fab74121",
+                  "startTimeUnixNano": "1798380149435466000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "a28a36519510c23d89b60ab4803c058f"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "logs": {
+      "resourceLogs": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeLogs": [
+            {
+              "logRecords": [
+                {
+                  "body": {
+                    "stringValue": "request complete"
+                  },
+                  "severityNumber": 9,
+                  "severityText": "INFO",
+                  "spanId": "d8a171dc96784c17",
+                  "timeUnixNano": "1798380149441053000",
+                  "traceId": "aae50c4fbf4bca6e14f19184f5fd3996"
+                }
+              ],
+              "scope": {
+                "name": "relay.store"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "traces": {
+      "resourceSpans": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "catalog"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149440876000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "d8a171dc96784c17",
+                  "spanId": "4b5eba607049ee73",
+                  "startTimeUnixNano": "1798380149440873000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "aae50c4fbf4bca6e14f19184f5fd3996"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "quote"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149440927000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "d8a171dc96784c17",
+                  "spanId": "37b6ad78a504ef61",
+                  "startTimeUnixNano": "1798380149440921000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "aae50c4fbf4bca6e14f19184f5fd3996"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "stock"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149441029000",
+                  "kind": 2,
+                  "name": "serve",
+                  "parentSpanId": "d8a171dc96784c17",
+                  "spanId": "2dae9c637fbccde7",
+                  "startTimeUnixNano": "1798380149440964000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "aae50c4fbf4bca6e14f19184f5fd3996"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "gateway"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "relay.store"
+              },
+              "spans": [
+                {
+                  "endTimeUnixNano": "1798380149441053000",
+                  "kind": 2,
+                  "name": "browse",
+                  "spanId": "d8a171dc96784c17",
+                  "startTimeUnixNano": "1798380149440781000",
+                  "status": {
+                    "code": 1
+                  },
+                  "traceId": "aae50c4fbf4bca6e14f19184f5fd3996"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

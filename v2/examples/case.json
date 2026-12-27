@@ -1,0 +1,123 @@
+{
+  "archive_bytes": 14604,
+  "bytes": 106518,
+  "full_sha256": "b2cfc5c986b1776fa79718edc9bf2f57fda8e6a9d533f80b047690d32710134a",
+  "id": "test-0200",
+  "kept": [
+    9,
+    25,
+    27,
+    29,
+    33,
+    44
+  ],
+  "minimum_bytes": true,
+  "pair": [
+    9,
+    25
+  ],
+  "pair_flips": 1,
+  "scores": [
+    {
+      "label": "dispatch",
+      "removed": [],
+      "scores": [
+        0,
+        0,
+        491,
+        1355,
+        364,
+        628
+      ]
+    },
+    {
+      "label": "dispatch",
+      "removed": [
+        9
+      ],
+      "scores": [
+        0,
+        0,
+        491,
+        966,
+        364,
+        628
+      ]
+    },
+    {
+      "label": "dispatch",
+      "removed": [
+        25
+      ],
+      "scores": [
+        0,
+        0,
+        491,
+        980,
+        364,
+        628
+      ]
+    },
+    {
+      "label": "stock",
+      "removed": [
+        9,
+        25
+      ],
+      "scores": [
+        0,
+        0,
+        491,
+        591,
+        364,
+        628
+      ]
+    }
+  ],
+  "services": [
+    "basket",
+    "catalog",
+    "charge",
+    "dispatch",
+    "quote",
+    "stock"
+  ],
+  "single_flips": 0,
+  "solver": [
+    [
+      "base",
+      "sat"
+    ],
+    [
+      "safe",
+      "unsat"
+    ],
+    [
+      "witness",
+      "sat"
+    ],
+    [
+      "unique",
+      "unsat"
+    ],
+    [
+      "restoration",
+      "unsat"
+    ],
+    [
+      "cheaper",
+      "unsat"
+    ]
+  ],
+  "truth": {
+    "injected_indices": [
+      24,
+      26,
+      28
+    ],
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "visits": 54192
+}
