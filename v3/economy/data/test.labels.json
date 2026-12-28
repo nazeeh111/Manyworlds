@@ -1,0 +1,9104 @@
+{
+  "test-0000": {
+    "injected_indices": [
+      8,
+      14,
+      26,
+      33
+    ],
+    "plan": "0a5b0a8a2286c7053acb2bc85a08cbec01866cdd1f3929996af9c48249580f21",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0001": {
+    "injected_indices": [
+      6,
+      8,
+      21,
+      23,
+      24,
+      32
+    ],
+    "plan": "2781e6730a85cb943125c83a9c2ae01d0a6366d3a6ae5368d839d31b8be69fd0",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0002": {
+    "injected_indices": [
+      25,
+      26,
+      27,
+      28,
+      31,
+      33,
+      34,
+      37,
+      38
+    ],
+    "plan": "79ba80497aef272638a09e2b9bb2ea6fdb40379acd78e302e97966e6846fdc3e",
+    "secondary": {
+      "indices": [
+        4,
+        22,
+        25,
+        43
+      ],
+      "service": "basket",
+      "type": "compute"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0003": {
+    "injected_indices": [
+      0,
+      5
+    ],
+    "plan": "1c03e9b4f0018d8015cc9618c6efd5d2b14a040107723a5898de11271b03a8ec",
+    "secondary": {
+      "indices": [
+        45
+      ],
+      "service": "charge",
+      "type": "retry"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0004": {
+    "injected_indices": [
+      12,
+      16,
+      20,
+      21,
+      23,
+      24,
+      28,
+      40,
+      45,
+      47
+    ],
+    "plan": "340d83ce3b2c3e9e4b7e2c6e9a258e037a9e3b182d632732283cc8c6ea5b2516",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0005": {
+    "injected_indices": [
+      29,
+      31,
+      33,
+      34,
+      35,
+      37,
+      39,
+      40,
+      41
+    ],
+    "plan": "70c9bcbe9dc89b47dd89a043813506eafcb09e2e82a986e45745b69fe3fd24b5",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0006": {
+    "injected_indices": [
+      37,
+      38,
+      39,
+      41
+    ],
+    "plan": "788448bc493769353ab1fa3ad8827600c5140f58013da16a51d2246e7cc38e30",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0007": {
+    "injected_indices": [
+      4,
+      6
+    ],
+    "plan": "5e08eb52f69e7da0d92f5fd1d47d5ef0acd8b6e89a1e9e368bc39a5fa7bab763",
+    "secondary": {
+      "indices": [
+        20
+      ],
+      "service": "catalog",
+      "type": "reject"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0008": {
+    "injected_indices": [
+      2,
+      19,
+      36
+    ],
+    "plan": "045cf0c652d8ec62fe0b370b599d949b990fc226bb04f4876121461b3c788254",
+    "secondary": {
+      "indices": [
+        14
+      ],
+      "service": "quote",
+      "type": "compute"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0009": {
+    "injected_indices": [
+      20,
+      23,
+      29,
+      31,
+      32,
+      37,
+      41,
+      47
+    ],
+    "plan": "d5e1407a9c39ad3fa0cb2c7c5239024c51f55d0ab51976616ee822975a9cf0c4",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0010": {
+    "injected_indices": [
+      26,
+      29,
+      31
+    ],
+    "plan": "0032357f8172cba05c535721ff98997822b370a0dac2e86b4948cef2be7f6f86",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0011": {
+    "injected_indices": [
+      1,
+      22,
+      24,
+      36
+    ],
+    "plan": "17eba0d1a8aeb5da5031d23b6e7c6737d8d0c902304eebda218a0a390727a99c",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0012": {
+    "injected_indices": [
+      38,
+      39,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "plan": "d0d6359d9a3fc8aa0bfff8908c9806da0b8d3ca14fc21d00986f47ccde81e985",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0013": {
+    "injected_indices": [
+      20,
+      22,
+      23,
+      25
+    ],
+    "plan": "b494ad86777d36f4d7c91bd3b4d81e85b912b5ef4b1c68585ea0a3ccecaacbaa",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0014": {
+    "injected_indices": [
+      1,
+      31,
+      45
+    ],
+    "plan": "87f2612eccd5051623d70f62e23903827ec34b6fae0e3ce9d43be8b78ade28e8",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0015": {
+    "injected_indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      34
+    ],
+    "plan": "0b69bc934388222ad7831ac4336e795fe3b456849afb87490bd4d5006231bb95",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0016": {
+    "injected_indices": [
+      5,
+      9,
+      30,
+      36
+    ],
+    "plan": "7e6a28705947a4c2ea99ae5d5367ba25ee65d7147ac29b2f6a6db333500a6452",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0017": {
+    "injected_indices": [
+      0,
+      7,
+      13,
+      37,
+      38,
+      39
+    ],
+    "plan": "126d10ddc5c66cb39b0bd0256329d3dd0151b357b33ac3e97306214f98b55e5a",
+    "secondary": {
+      "indices": [
+        13,
+        36
+      ],
+      "service": "basket",
+      "type": "retry"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0018": {
+    "injected_indices": [
+      14,
+      15,
+      30,
+      44
+    ],
+    "plan": "e204b1794be1938d7a49ee0039fcf3b8d63df013829671c8eb12ba9e02ef63c9",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0019": {
+    "injected_indices": [
+      21,
+      27,
+      28,
+      29,
+      34,
+      43,
+      45
+    ],
+    "plan": "3fcbc0bcdc8a3e7a8e50f67b098b14921fc2fdc9b0b1be35551ab4ef9a3fb79f",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0020": {
+    "injected_indices": [
+      10,
+      11,
+      13,
+      16,
+      17,
+      18,
+      20
+    ],
+    "plan": "4d0eefe991b5907db29df18569cb6885f746c2af63a68bc5e6c4d7b580b9a170",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0021": {
+    "injected_indices": [
+      30,
+      34,
+      37,
+      40,
+      42,
+      43
+    ],
+    "plan": "b15930263bf479cbed3b7adf474f95ddbb266d47a3f26c09c074b229cc981180",
+    "secondary": {
+      "indices": [
+        10,
+        42
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0022": {
+    "injected_indices": [
+      1,
+      17,
+      18,
+      35,
+      36,
+      46
+    ],
+    "plan": "1538385b5fa6634b1ef97e79ebf9f3f14e927a0bad7ade26906be36b2800e907",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0023": {
+    "injected_indices": [
+      12,
+      17,
+      18,
+      22,
+      27,
+      28,
+      39,
+      40,
+      45
+    ],
+    "plan": "68bc19cff4f36eef3618421124341cde4dbf6a78e7d40dfe031672649b2ec308",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0024": {
+    "injected_indices": [
+      11,
+      18,
+      19,
+      24,
+      28,
+      30,
+      35
+    ],
+    "plan": "f64df8a17caea630ce33dda9f66910de16a010731ec088124c0918e599d1e091",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0025": {
+    "injected_indices": [
+      13,
+      14,
+      15,
+      18,
+      19,
+      21,
+      23,
+      25,
+      26,
+      30,
+      33,
+      34
+    ],
+    "plan": "5a83127216a4524478cf9d400ceebb9f84b3a140eaf6e1b3c926d74c7bb627ff",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0026": {
+    "injected_indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "plan": "232f8c2c4cdb97bdb9d2cb6770922c7514375abfb24eb82083f581389a600b25",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0027": {
+    "injected_indices": [
+      4,
+      9,
+      19,
+      25,
+      26,
+      29,
+      32
+    ],
+    "plan": "57b1e4f2fde8895e7d139e6967a65e2131ac72cf5607f64015b7e6f430a288f0",
+    "secondary": {
+      "indices": [
+        0,
+        17,
+        35
+      ],
+      "service": "stock",
+      "type": "reject"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0028": {
+    "injected_indices": [
+      4,
+      11,
+      23,
+      24
+    ],
+    "plan": "46322a69b7062a93187db541218e49a34d3969afc8f91f09686cd2fb8058f55f",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0029": {
+    "injected_indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "plan": "2a1d3ff9e6b7a1dd677890591383e72078bd61409046112aa3ae817001b18027",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0030": {
+    "injected_indices": [
+      28,
+      33,
+      40,
+      45
+    ],
+    "plan": "410332df6f7cf6c5322e7cb8c841eacd78ebdbc24680ea3d3354350dfc632760",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0031": {
+    "injected_indices": [
+      14,
+      16,
+      19,
+      30
+    ],
+    "plan": "e81d70ce3efe488dcff92614158f327936c4318d500c372627a0fa8dfb8ef679",
+    "secondary": {
+      "indices": [
+        45
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0032": {
+    "injected_indices": [
+      17,
+      18,
+      19,
+      22,
+      24
+    ],
+    "plan": "5f56db40970350d0a216b6ceefdc5ef2c0b5e403dd1f1e63026e088f68e9bc09",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0033": {
+    "injected_indices": [
+      19,
+      21
+    ],
+    "plan": "cd1cb36a0e8d7b0aeb251b738b7a5c0142570160f592c9f836be3488e223ec97",
+    "secondary": {
+      "indices": [
+        19
+      ],
+      "service": "basket",
+      "type": "reject"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0034": {
+    "injected_indices": [
+      8,
+      17,
+      21,
+      24,
+      29,
+      33,
+      37,
+      38,
+      42,
+      43
+    ],
+    "plan": "e7dcb28fedcc505374b6fa9d514422f6bee82be2fab83c8a9a856c2af33c7624",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0035": {
+    "injected_indices": [
+      9,
+      10,
+      11,
+      12,
+      15,
+      18,
+      23,
+      26,
+      27,
+      28,
+      30,
+      31
+    ],
+    "plan": "db01b05957cf950b7ae7998219a62f33ffcb38be4f99b53a8ac2b0bc990185c8",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0036": {
+    "injected_indices": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "plan": "8115d6938ce8f2ffdfbfad5117339e23cb90293381dfaf29d2ce51b7bfab11d5",
+    "secondary": {
+      "indices": [
+        33
+      ],
+      "service": "catalog",
+      "type": "compute"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0037": {
+    "injected_indices": [
+      4,
+      44
+    ],
+    "plan": "426fd73216a23b5735fb2108b3e8eec2050a13ebdb3d49e840b344704f4a74b4",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0038": {
+    "injected_indices": [
+      6,
+      9,
+      20,
+      46
+    ],
+    "plan": "b42abedcdc47555dc5e71357be9eec095ce1e12d4f641149fd2a4f6c546d3f51",
+    "secondary": {
+      "indices": [
+        3
+      ],
+      "service": "catalog",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0039": {
+    "injected_indices": [
+      13,
+      16,
+      25,
+      38,
+      42,
+      46
+    ],
+    "plan": "ce8085c20a9f4ee6c7ccfc0109e0789688bc25734f6f78b1f3ac9d39f74f01a8",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0040": {
+    "injected_indices": [
+      32,
+      34,
+      36,
+      38,
+      39,
+      40,
+      42,
+      43,
+      46
+    ],
+    "plan": "939ebfe20c8dd685935376153dca5a3b652c4b257121bab52ecd657768bb0dbc",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0041": {
+    "injected_indices": [
+      21,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      32
+    ],
+    "plan": "b5c54141b443921a242ae0d10d04e667ec92f99d81525f3a59fc20e73a01a3f0",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0042": {
+    "injected_indices": [
+      1,
+      21,
+      23,
+      43
+    ],
+    "plan": "f8d06aa12e2c014956c0090425108210ca063d2a43e2cd3e2147e186c5e6f576",
+    "secondary": {
+      "indices": [
+        29
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0043": {
+    "injected_indices": [
+      23,
+      29,
+      38,
+      39
+    ],
+    "plan": "1209e1053b40aa0da460efc67a0cd315d3fc2d652f1dec9fad8bc0e85111e99c",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0044": {
+    "injected_indices": [
+      5,
+      39
+    ],
+    "plan": "d9ac6528d4f29c04ff53c5edf5f3dc32ae2d66d6f881da52b29c73325ad709a8",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0045": {
+    "injected_indices": [
+      16,
+      23,
+      28,
+      34,
+      41,
+      46
+    ],
+    "plan": "a1fc10398aaeac31c6d0629798872986ed1eceacd3e0ca5c781e0fc20af7bbdc",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0046": {
+    "injected_indices": [
+      24,
+      28,
+      29,
+      30,
+      31,
+      33,
+      34
+    ],
+    "plan": "47fa4f12998867cdbeeb0b23ecbac15aa58b7122bf7d7e195dc368d8b4f6b24e",
+    "secondary": {
+      "indices": [
+        3,
+        13,
+        26
+      ],
+      "service": "stock",
+      "type": "wait"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0047": {
+    "injected_indices": [
+      32,
+      33,
+      36,
+      38,
+      41
+    ],
+    "plan": "7e9d4ace0f3d2c854636e2a2411cd91fdefc2a509cfe5a2eaff625a5bc6c27f1",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0048": {
+    "injected_indices": [
+      7,
+      9,
+      11,
+      23,
+      25,
+      31,
+      38,
+      44,
+      46
+    ],
+    "plan": "32582119419639896759e8c42c939b2b8a2b117d4633f3e091a1ffa5e5df98ad",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0049": {
+    "injected_indices": [
+      0,
+      35
+    ],
+    "plan": "488cd55cc9f53d4ce2b0f125588ce5c92f6111ae3ddf9be9560962667879abca",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0050": {
+    "injected_indices": [
+      13,
+      45
+    ],
+    "plan": "a848987e389ea840d254b41a5cb16fd376aff0fa0355ba2153be90010c88d1c9",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0051": {
+    "injected_indices": [
+      9,
+      13
+    ],
+    "plan": "e1a712fc86edadedefead57b5bc686977edef0ad4455d1ee2e87d215da82d336",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0052": {
+    "injected_indices": [
+      0,
+      6,
+      9,
+      21,
+      30,
+      37,
+      40
+    ],
+    "plan": "e6c46fcd8e3a7fa4fb84a7d46c540e87bec02bbdb9846a9b8fb6d105687b3b62",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0053": {
+    "injected_indices": [
+      34,
+      35,
+      36
+    ],
+    "plan": "7d301768a26ac4fd614df3688f4e98c34260e1244e36587ad8a76fe559de1cd3",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0054": {
+    "injected_indices": [
+      3,
+      4,
+      5,
+      7,
+      9,
+      11,
+      26,
+      29,
+      44,
+      46
+    ],
+    "plan": "ee1aa66acfe97a576a5529f2ae2b4bcd60de02f9f8e60a398eac26fdea841067",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0055": {
+    "injected_indices": [
+      0,
+      16,
+      21,
+      24,
+      26,
+      37,
+      39,
+      41,
+      46
+    ],
+    "plan": "d45b1ee1d891a4951441129b240d62ce22d648467fcc31bd9ff9b1eac13c4d3c",
+    "secondary": {
+      "indices": [
+        2,
+        11,
+        25,
+        33
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0056": {
+    "injected_indices": [
+      9,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "plan": "5dc05ab592fca4f3face912e60b0475e7669e704d833d7c47cf08b4d44072589",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0057": {
+    "injected_indices": [
+      3,
+      5,
+      6
+    ],
+    "plan": "1faad50acc150e30aa74c5521e9076972c11c4676594a61f328f114bedafa8de",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0058": {
+    "injected_indices": [
+      1,
+      4,
+      5,
+      7,
+      8
+    ],
+    "plan": "c5fcab55d8d3df8d5adc167b32d707c750cf19a1b59284cc58bae0af187733c9",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0059": {
+    "injected_indices": [
+      1,
+      10,
+      43
+    ],
+    "plan": "253e447974fed003f4cacf5ba4beca397fe8dde3a7ead2800e6b15529305beba",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0060": {
+    "injected_indices": [
+      35,
+      37,
+      38,
+      39,
+      40,
+      42,
+      43,
+      44,
+      45
+    ],
+    "plan": "be2be8fba2bc023329ec39109f0a2bbed5306a26101c2e96f660be3d71b1ef58",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0061": {
+    "injected_indices": [
+      5,
+      9,
+      26,
+      31,
+      37,
+      39,
+      44,
+      46
+    ],
+    "plan": "116c4d8596c490f799a6f649febb84cc852b6578bebc99cf3f595b2fc79005cd",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0062": {
+    "injected_indices": [
+      30,
+      33
+    ],
+    "plan": "52c6ec84ee9b49ca76be1f9dce3463c695b39f1d77eea9a041a121de14fc515e",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0063": {
+    "injected_indices": [
+      3,
+      8,
+      12,
+      29,
+      41,
+      45
+    ],
+    "plan": "7a89306f6cbcb5d176eb8f76c5d89e85be14be02720a497cbd706e64cf1a4f3f",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0064": {
+    "injected_indices": [
+      15,
+      23,
+      25,
+      37,
+      38,
+      43
+    ],
+    "plan": "b947b6a45fd32f2256de78a73a2741ffdca6dba2ef7d03e0c76f9cfff24ec042",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0065": {
+    "injected_indices": [
+      5,
+      11,
+      13,
+      18,
+      20,
+      22,
+      23,
+      41,
+      42,
+      45
+    ],
+    "plan": "ab4a1efcf6680da8c1ec230503f671a0928a649f299421ea5db4a515e556cd4c",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0066": {
+    "injected_indices": [
+      8,
+      19,
+      38
+    ],
+    "plan": "37b8bb75c3ed7e7d5f63d31806c90856e1671257a4bb3fcc1721d3ef0edd11b0",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0067": {
+    "injected_indices": [
+      13,
+      15,
+      16,
+      27,
+      28,
+      29,
+      39
+    ],
+    "plan": "9ec6bb3cbe6dc1b15391984a53f122de0de3444d7c6c12480a621c08fc402232",
+    "secondary": {
+      "indices": [
+        0,
+        11,
+        45
+      ],
+      "service": "basket",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0068": {
+    "injected_indices": [
+      37,
+      38,
+      39
+    ],
+    "plan": "8958dd77ebcf158d948b9c56642abc9c36ec0c2921caeaa148ba79ec464e261f",
+    "secondary": {
+      "indices": [
+        32
+      ],
+      "service": "dispatch",
+      "type": "retry"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0069": {
+    "injected_indices": [
+      4,
+      21,
+      24,
+      41
+    ],
+    "plan": "bd060a340f1611404278f392c83128d66930fc22db376d1e0e4f0f5fba7fa3e4",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0070": {
+    "injected_indices": [
+      1,
+      6,
+      7,
+      8,
+      20,
+      24,
+      28,
+      43,
+      44
+    ],
+    "plan": "9283885fb6c90c7c57427513ac90d5becae1b8f6ca59abd10ea5cc8f8a61f2d5",
+    "secondary": {
+      "indices": [
+        9,
+        13,
+        27,
+        41
+      ],
+      "service": "quote",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0071": {
+    "injected_indices": [
+      5,
+      38
+    ],
+    "plan": "74db9bbbcec7e1ec212060e71f6d9c49ea175594e52fbc754a5a741ba5c07494",
+    "secondary": {
+      "indices": [
+        41
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0072": {
+    "injected_indices": [
+      1,
+      24,
+      28,
+      31,
+      32,
+      37,
+      46
+    ],
+    "plan": "71662fb187e890013a3e82aa4e9e112a9f25fe99430e120234ed9769d6ddd3c1",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0073": {
+    "injected_indices": [
+      8,
+      10,
+      14,
+      18,
+      23,
+      26,
+      27,
+      30,
+      34,
+      45
+    ],
+    "plan": "e349850f4dd88c2d7c902ee260eff1199e63460d740cabc6619b32220f15d0cf",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0074": {
+    "injected_indices": [
+      11,
+      23,
+      25,
+      26,
+      28,
+      35,
+      38,
+      40,
+      45
+    ],
+    "plan": "1e7a20c746e2e256598a27575ead0c2c713869f0a5cf1a3ff30f53d2c0fec3aa",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0075": {
+    "injected_indices": [
+      26,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "plan": "2ee76fba08de9eb0ae940c2b0ce0eeffc8e8925fdc99aa934cef385c6a4dea21",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0076": {
+    "injected_indices": [
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      15
+    ],
+    "plan": "ba736ef6eb0b46b1fb77615d3ebac4fb6578b4e7d1525c58c894df82eccd6dd4",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0077": {
+    "injected_indices": [
+      13,
+      14,
+      18,
+      19,
+      20,
+      22,
+      24
+    ],
+    "plan": "bee5edf25c458d25f8362d9b1b658cf833867a5c6b34c561a9a222dd54972922",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0078": {
+    "injected_indices": [
+      2,
+      10,
+      19,
+      27,
+      35,
+      37,
+      41,
+      43,
+      46
+    ],
+    "plan": "bc5a6554f818e0fd245ed6a631b0a4ee3acccab10db8f5d7c14207e9412b8b76",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0079": {
+    "injected_indices": [
+      11,
+      14,
+      15,
+      16,
+      17,
+      33,
+      38
+    ],
+    "plan": "9d8b1b8bcccd3af577331dad333f014075ceb39010710d8e4590a5d98765c9c8",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0080": {
+    "injected_indices": [
+      0,
+      23,
+      25,
+      38,
+      46
+    ],
+    "plan": "e2dff812bacda2c3b3e2b73516d9b4fd04b9e5977d36f2d70c077c334cebf6ea",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0081": {
+    "injected_indices": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "plan": "c0c008d85749d102e5a5e2733a80a3c709a3780a9e387c01bfc0c40d89ac6776",
+    "secondary": {
+      "indices": [
+        9,
+        28
+      ],
+      "service": "basket",
+      "type": "retry"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0082": {
+    "injected_indices": [
+      19,
+      20,
+      21
+    ],
+    "plan": "9a0e57b6333386292a218fc943fedae1451a238001d05d98ad9386a9d00a06ae",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0083": {
+    "injected_indices": [
+      4,
+      6,
+      26,
+      32,
+      37,
+      42
+    ],
+    "plan": "d5b0aede1300411e6b602c5710837b13b09437cf7b3634c2f239537d311ee1d1",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0084": {
+    "injected_indices": [
+      1,
+      5,
+      9,
+      10,
+      11,
+      31,
+      32,
+      40,
+      47
+    ],
+    "plan": "5afbae7758c9b94794925f65e2f4004add0fadbe1c204c411b6cb5f48f59c5b5",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0085": {
+    "injected_indices": [
+      27,
+      28,
+      30,
+      31,
+      32
+    ],
+    "plan": "9db3895b872f67448edb452c8460d8ead21fe121c0afed843f44995f64852cb5",
+    "secondary": {
+      "indices": [
+        0,
+        46
+      ],
+      "service": "basket",
+      "type": "reject"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0086": {
+    "injected_indices": [
+      35,
+      39,
+      40,
+      47
+    ],
+    "plan": "ffbe63494c3a41d21bf454de357af5eb6ed4ed430cb1b428957d3074bd8f0feb",
+    "secondary": {
+      "indices": [
+        26
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0087": {
+    "injected_indices": [
+      20,
+      36,
+      40
+    ],
+    "plan": "195754231ed02c9f888fb660573b4b2df472d97d642d60545ce3efd604665bef",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0088": {
+    "injected_indices": [
+      33,
+      45
+    ],
+    "plan": "72072453f2190b12f1927085a24a07328b8f4b9d5375d9f1d8ddf2b2a1f50f26",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0089": {
+    "injected_indices": [
+      16,
+      23,
+      25,
+      40,
+      42,
+      46
+    ],
+    "plan": "b4ac518074b16adbacf8dde54b95f8f8537a356609ce4dcb9def054fb172051f",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0090": {
+    "injected_indices": [
+      23,
+      25,
+      26,
+      30,
+      33,
+      34,
+      35,
+      37,
+      39,
+      40,
+      41,
+      42
+    ],
+    "plan": "599546ec63f0188169c19e78dd7c3cde2978208d094e1d821536b2441768df96",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0091": {
+    "injected_indices": [
+      23,
+      24,
+      27,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35
+    ],
+    "plan": "1db947340898511a3e40359dd7f0ea6c12956ee2b4a941394861a25095362779",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0092": {
+    "injected_indices": [
+      19,
+      32,
+      43,
+      47
+    ],
+    "plan": "f448c2c5fa5e655e73f3e0d475fe8d240e5b863095084e76accc9628762c009a",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0093": {
+    "injected_indices": [
+      7,
+      26,
+      27,
+      32,
+      39,
+      43
+    ],
+    "plan": "0b43523c4161247ce0d66a561fe1eecae9be96936d945307aee3bc204596cf01",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0094": {
+    "injected_indices": [
+      2,
+      5,
+      19,
+      29,
+      43
+    ],
+    "plan": "55f83bf64c1c02efe869be685ae225e6e3938ab24629d78e77909045fb661607",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0095": {
+    "injected_indices": [
+      5,
+      21,
+      26,
+      28,
+      32,
+      35,
+      37
+    ],
+    "plan": "668f92009f18abe8812477b39fc48e39893f0958984ceb5a81731b190ccc4c7b",
+    "secondary": {
+      "indices": [
+        16,
+        18,
+        40
+      ],
+      "service": "quote",
+      "type": "compute"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0096": {
+    "injected_indices": [
+      0,
+      19,
+      23
+    ],
+    "plan": "eea60542089ab83c77fe2fb88bdbb3ac1779a4b248f1343c4ceaacf4788896a9",
+    "secondary": {
+      "indices": [
+        14
+      ],
+      "service": "quote",
+      "type": "reject"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0097": {
+    "injected_indices": [
+      12,
+      13,
+      14,
+      19,
+      21,
+      28,
+      30
+    ],
+    "plan": "f1e65df715c289a969a0b598605579aae32d75887f60a232719fa10d58c8baf5",
+    "secondary": {
+      "indices": [
+        10,
+        19,
+        30
+      ],
+      "service": "charge",
+      "type": "compute"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0098": {
+    "injected_indices": [
+      23,
+      25,
+      26,
+      28,
+      32,
+      34
+    ],
+    "plan": "b90f1eaed4addb0ba8da78dfeec3b5b2c53642aae5e70668326906ff0d034ea2",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0099": {
+    "injected_indices": [
+      10,
+      23,
+      24,
+      36,
+      38,
+      43,
+      45
+    ],
+    "plan": "6a91a245a2a60cddebda15fd0f2926fd1cbd1c1f967744c37e9c3866bd5ed923",
+    "secondary": {
+      "indices": [
+        18,
+        27,
+        29
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0100": {
+    "injected_indices": [
+      28,
+      30,
+      31,
+      32,
+      33
+    ],
+    "plan": "9e0689be75b4fbefdd112e7b948fa693e72860861932dd4fe05a0bf77cdb79cb",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0101": {
+    "injected_indices": [
+      27,
+      28,
+      31
+    ],
+    "plan": "255fc72064b29a02755f0d9d996d315370d21ca2240376a584245a222524504c",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0102": {
+    "injected_indices": [
+      4,
+      7,
+      10,
+      23,
+      36
+    ],
+    "plan": "1252e7e59aa03ef0222c8d5453957c849819bf1b2cc4bca9dca2dc1a8c8fb918",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0103": {
+    "injected_indices": [
+      17,
+      28,
+      43
+    ],
+    "plan": "4a799e8df10cfc613ee1daafd8c0e5cf41adf502f54235e39f08a86f5a71c773",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0104": {
+    "injected_indices": [
+      5,
+      20,
+      33,
+      36
+    ],
+    "plan": "b0266a22d03c784b553c92aa733512640f5ba2e64f9e3b9f74b9081bc7e59a74",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0105": {
+    "injected_indices": [
+      3,
+      6,
+      7,
+      13,
+      17,
+      19,
+      25,
+      28,
+      46
+    ],
+    "plan": "8eb2ac2892b10e2f9e5088b643f63c63eb6e14ead8e69e95e518f6216c973dda",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0106": {
+    "injected_indices": [
+      7,
+      8,
+      9,
+      12,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "plan": "ca1d4c390c721fa28cfcf9547f8114f82c652fd3440084037158345255cd3854",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0107": {
+    "injected_indices": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "plan": "0db102fbcbac208163b4019542348809cc502952d1e686acf3f8232c42705997",
+    "secondary": {
+      "indices": [
+        17
+      ],
+      "service": "basket",
+      "type": "reject"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0108": {
+    "injected_indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "plan": "03a29cc42887a785e1b3f929e878498888b5ddc3ff6ea461454de36b5cba7be4",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0109": {
+    "injected_indices": [
+      9,
+      25,
+      35
+    ],
+    "plan": "2cb663740b996345e001641b6108bc224afa50e69b984cd8db9023b59700e2eb",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0110": {
+    "injected_indices": [
+      1,
+      9,
+      11,
+      13,
+      14,
+      16,
+      33,
+      39,
+      43
+    ],
+    "plan": "487c34cb1b86501b4a3adf5697d7a2583dc4132d24614722b53855c2bfd52959",
+    "secondary": {
+      "indices": [
+        16,
+        23,
+        25,
+        44
+      ],
+      "service": "catalog",
+      "type": "reject"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0111": {
+    "injected_indices": [
+      7,
+      8,
+      9,
+      12
+    ],
+    "plan": "6fe7fdb4a02f2e1188305341e0724bedf81099c18411d8b02f18e5d00b31a51c",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0112": {
+    "injected_indices": [
+      0,
+      11,
+      22,
+      25,
+      37
+    ],
+    "plan": "b2c1c77bf7e7349b5f68e49eb588a68b3dc8a79d16271418a14ba11592ec68be",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0113": {
+    "injected_indices": [
+      4,
+      26,
+      27,
+      32,
+      41
+    ],
+    "plan": "70038f4b75ba9e6cdf3f6d96e49dd82b081a9eda19b956c16a996df4f87e781d",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0114": {
+    "injected_indices": [
+      16,
+      28,
+      45
+    ],
+    "plan": "4300adbaf820e4a182de0865b790445229087307938288172ec9c754458c0f6a",
+    "secondary": {
+      "indices": [
+        7
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0115": {
+    "injected_indices": [
+      15,
+      18
+    ],
+    "plan": "930bb7989898ab88eb1e8017f4def9c5105ec0707e9502e2835977c879d6a266",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0116": {
+    "injected_indices": [
+      13,
+      17,
+      21
+    ],
+    "plan": "25d85c5a02aa0ba1074bfc4a568f303520eae599a84f41745dd3de41827ebb7c",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0117": {
+    "injected_indices": [
+      33,
+      38,
+      39,
+      42
+    ],
+    "plan": "c97e9ed51d36aafa8a59c6dffb360f8575df4f014e4c1def3d74a6ab6286f4c8",
+    "secondary": {
+      "indices": [
+        11
+      ],
+      "service": "charge",
+      "type": "compute"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0118": {
+    "injected_indices": [
+      3,
+      16,
+      20,
+      32,
+      33,
+      43,
+      47
+    ],
+    "plan": "b963945a079a7e685650286b9f107212c0f4c9f41da8995463d6dcf624afe99d",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0119": {
+    "injected_indices": [
+      0,
+      3,
+      15,
+      29,
+      32,
+      41
+    ],
+    "plan": "a735d7c32d7dbd69a0b3842aba43ca22392ede5e259e18e1e3e7fdd24e344982",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0120": {
+    "injected_indices": [
+      23,
+      24,
+      26,
+      27,
+      28
+    ],
+    "plan": "4d5c9ae9d8277a5c8e9d4147364def1afae23c3d102370de3ca6eaf04df13f93",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0121": {
+    "injected_indices": [
+      8,
+      11,
+      26,
+      29,
+      40,
+      41,
+      44
+    ],
+    "plan": "a0e724fe8b6e2e80e253b748b2e757f563f2b82762b70f603331845d7410bc15",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0122": {
+    "injected_indices": [
+      16,
+      43
+    ],
+    "plan": "7a66fb95e3cc1da2c4e685437327f55c231de131ce124f0cef1cfd209793cf60",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0123": {
+    "injected_indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "plan": "bb6b286abc9724d2b87e035b19810e0670ba8e5b0de91bbf7c72ddb0e3b9aeea",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0124": {
+    "injected_indices": [
+      5,
+      10,
+      20,
+      23,
+      24,
+      30,
+      38,
+      41,
+      46
+    ],
+    "plan": "dd0eb29608da14e6ac654dfbe37f2e016204dddf423bf3a4fc4346f9d4be8bd7",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0125": {
+    "injected_indices": [
+      5,
+      6,
+      8,
+      10,
+      11,
+      14,
+      17
+    ],
+    "plan": "87c7e4f61a061d3957f698cfd431d84087652770ce63c04370fc5cac25e1e87e",
+    "secondary": {
+      "indices": [
+        0,
+        5,
+        44
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0126": {
+    "injected_indices": [
+      11,
+      15,
+      16,
+      20,
+      22,
+      35,
+      36,
+      38,
+      40
+    ],
+    "plan": "d0c305ef6509832274cad30d1535bed8f58bb879989ab329644bdb8f23eb39e0",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0127": {
+    "injected_indices": [
+      43,
+      44
+    ],
+    "plan": "d1b27e89f43ef47b324230702b226a7dfd073b6af3984479d9dfa79d2c1c9f07",
+    "secondary": {
+      "indices": [
+        1
+      ],
+      "service": "dispatch",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0128": {
+    "injected_indices": [
+      13,
+      21,
+      23,
+      37,
+      39,
+      42
+    ],
+    "plan": "c3affda58a81908b99be73d731d397bec63d1d02377318425b54ac5bf6d463e1",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0129": {
+    "injected_indices": [
+      22,
+      28,
+      32,
+      33,
+      34,
+      36,
+      38
+    ],
+    "plan": "ee45d8066a216b9829d6fd87271bb210afc35ae7d8e4db476b463c702ce0bc82",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0130": {
+    "injected_indices": [
+      7,
+      11,
+      15
+    ],
+    "plan": "2174a626af8f0440839328a78514aafb18407639d62595e985883252961c7c67",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0131": {
+    "injected_indices": [
+      13,
+      15
+    ],
+    "plan": "68d3ac8ef7133a05c224cb31f2dc33425c3cbcd4d2f8933b4857dd18fa01760d",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0132": {
+    "injected_indices": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "plan": "77c96091dfe1aa1da9be1b7ff07f9a266a2920e96fb1e209d4d2edeaca713f62",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0133": {
+    "injected_indices": [
+      1,
+      2,
+      16,
+      23,
+      33,
+      34,
+      37
+    ],
+    "plan": "e6a9f3d79ecd09e19ef452e110ecd04c54f8253ad71a466380770e1511d410ba",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0134": {
+    "injected_indices": [
+      1,
+      6,
+      23,
+      35,
+      46
+    ],
+    "plan": "837d5cde1ddf0b3427104f7986cd6c72742b570587aecb45a645095fe28e222f",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0135": {
+    "injected_indices": [
+      8,
+      10,
+      16,
+      20,
+      23,
+      25
+    ],
+    "plan": "87ce597443a2445a5a4b2f2d1b9154004201da20134a1fdf7ed230300336104d",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0136": {
+    "injected_indices": [
+      13,
+      14,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "plan": "0e43923ebaada4ef9a6e554b756b17eaa3c749f285a805537fdd59b529e5cf1b",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0137": {
+    "injected_indices": [
+      16,
+      18,
+      21,
+      22,
+      24
+    ],
+    "plan": "10f5634688babfcb65c4601adea67db7380bfc7ddbc788d5233221746935f7d6",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0138": {
+    "injected_indices": [
+      12,
+      14,
+      15,
+      41,
+      42,
+      46
+    ],
+    "plan": "18661b23fb554aaea4729c3cf41acb4218e8757f65d99d87d61244374ee6eb35",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0139": {
+    "injected_indices": [
+      19,
+      28
+    ],
+    "plan": "ecef6af84aa2c74666580058f81194503a20d3f4fb9e93f11760e351ec60f4b4",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0140": {
+    "injected_indices": [
+      24,
+      25,
+      32
+    ],
+    "plan": "595ab738cc45f0487e41479b7ac03db2238dfa1d09f12525e1b3fa642b88d42e",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0141": {
+    "injected_indices": [
+      45,
+      46
+    ],
+    "plan": "6244dfe768b8d5d29f7aeea14ab3e1662812996b343689ab4803a574cd307de2",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0142": {
+    "injected_indices": [
+      0,
+      38
+    ],
+    "plan": "165d23daf04c1ea6b1fbd5f15bd954fc9a3a0618e3c577008fd4ba45d3e92fb0",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0143": {
+    "injected_indices": [
+      2,
+      4,
+      12,
+      24,
+      27,
+      30,
+      33,
+      39,
+      46
+    ],
+    "plan": "f44f17145ec59d08a8a136a3793dd2d19da316fa6a00f3272f7c9da66f03f65f",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0144": {
+    "injected_indices": [
+      16,
+      30,
+      44
+    ],
+    "plan": "a2bf823a97feeb7a6c27e21fa16b6f7761e94e766e319b86981a0aba435c2a8d",
+    "secondary": {
+      "indices": [
+        24
+      ],
+      "service": "stock",
+      "type": "retry"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0145": {
+    "injected_indices": [
+      13,
+      24,
+      30,
+      42,
+      46
+    ],
+    "plan": "033b09829c14136169ba366da2e777d604c23adb9426b33e7b4b7c42a2ef195e",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0146": {
+    "injected_indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "plan": "48c6737f05cb98f2f98c115639941fd1609bf2632e8a7879ed093126776ce6ea",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0147": {
+    "injected_indices": [
+      15,
+      40
+    ],
+    "plan": "558e719d4d8272919dfcfda363c21e726f8a1dd9094633496a51a1b77246af81",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0148": {
+    "injected_indices": [
+      19,
+      22
+    ],
+    "plan": "8bf5577fd436342c84b341a7cd43f61729eb0d163adfaa50e4e1e4d8f4fb7f5d",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0149": {
+    "injected_indices": [
+      2,
+      3,
+      15,
+      21,
+      22,
+      23
+    ],
+    "plan": "9948f7c84b16ae7ee4529e32e3f6af357facbd1ec5ce8c3d207dbcfdb2d6f7e4",
+    "secondary": {
+      "indices": [
+        3,
+        27
+      ],
+      "service": "basket",
+      "type": "retry"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0150": {
+    "injected_indices": [
+      9,
+      10,
+      20,
+      21,
+      23,
+      24
+    ],
+    "plan": "c89d3d42a94ff12bbd6188d777e6a84692fe6f33b96da6e53c41da38f14b57b1",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0151": {
+    "injected_indices": [
+      23,
+      27,
+      38,
+      42,
+      46
+    ],
+    "plan": "8c207a70240233a5c8bcc382ef241dadb2ecdd43e839d6cd22dc268580ed2d64",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0152": {
+    "injected_indices": [
+      41,
+      42,
+      43,
+      44
+    ],
+    "plan": "2bc3fd4dc087f12a5f80e462afb41be58940fa033e0c726e03b14985025eebb5",
+    "secondary": {
+      "indices": [
+        22
+      ],
+      "service": "charge",
+      "type": "reject"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0153": {
+    "injected_indices": [
+      17,
+      33,
+      42,
+      43,
+      46
+    ],
+    "plan": "a1acbf042febfd1a5c91b64331f057bad240970249c03fd9665696b4463bb44d",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0154": {
+    "injected_indices": [
+      0,
+      1,
+      12,
+      19,
+      31,
+      34,
+      39
+    ],
+    "plan": "1faa1898881a0b7128527138362a4753daec64df3742384f14bc2fbd3db4d576",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0155": {
+    "injected_indices": [
+      10,
+      15,
+      18,
+      34,
+      39,
+      47
+    ],
+    "plan": "e4e45c20e898a0d3f1c3102e852900be8bf553e858ff5bb68bc072a21d1e0525",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0156": {
+    "injected_indices": [
+      10,
+      13,
+      18,
+      23,
+      31,
+      35,
+      40,
+      43,
+      45
+    ],
+    "plan": "ba45e94dd32db487f01b1c66274ec503b07a50faf28b8be0212fcdafd14152cb",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0157": {
+    "injected_indices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "plan": "1c683d9353af9d8f33e29b2463d9f577d6d0447adf145d64b15c72164369db81",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0158": {
+    "injected_indices": [
+      10,
+      11,
+      14,
+      15,
+      16
+    ],
+    "plan": "6e233e9c114c72128b85842039848b975157687725b295262f3d57fcd9d95945",
+    "secondary": {
+      "indices": [
+        35,
+        37
+      ],
+      "service": "quote",
+      "type": "compute"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0159": {
+    "injected_indices": [
+      2,
+      21,
+      26,
+      35
+    ],
+    "plan": "e072a9c440228110d18f7ba9abc13940bfacb15772a1776c79869121ba4faa22",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0160": {
+    "injected_indices": [
+      1,
+      2,
+      7,
+      10,
+      21,
+      23,
+      38,
+      43,
+      47
+    ],
+    "plan": "96e79e362ccac1c1a87258dadf8d0880dd77573afd723b1eae00edf47e9a2d34",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0161": {
+    "injected_indices": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "plan": "fe7e3fada720f053632a7184086a7a5c6f791d7ebf7eef8f83bad14ee4a3560e",
+    "secondary": {
+      "indices": [
+        4
+      ],
+      "service": "catalog",
+      "type": "compute"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0162": {
+    "injected_indices": [
+      28,
+      32,
+      33,
+      35,
+      37
+    ],
+    "plan": "f31885b52b0856bba98add43394255f8d869f2f985ed3796d915b2cd13727a81",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0163": {
+    "injected_indices": [
+      13,
+      17,
+      27,
+      35
+    ],
+    "plan": "3d003804b486ecad6b45cec4ee7c3a8284f504acd9452ccdbca7d4b9a96c8d4b",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0164": {
+    "injected_indices": [
+      14,
+      33,
+      39,
+      40
+    ],
+    "plan": "15b75932f1461969b82ad65c3f7e09f2429b596f20367bfac6bb86cb41601c18",
+    "secondary": {
+      "indices": [
+        29
+      ],
+      "service": "catalog",
+      "type": "wait"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0165": {
+    "injected_indices": [
+      13,
+      22,
+      26,
+      37
+    ],
+    "plan": "55eee47a03b9d4a6db5818fcf6a672f35ac4cbc75d4d96b0c8990a648d3fef73",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0166": {
+    "injected_indices": [
+      21,
+      22,
+      23,
+      25,
+      26,
+      28,
+      29,
+      30
+    ],
+    "plan": "6a770ff1266679842ee864f7ff446201541390fe44ba6ce4c8f1b3694a88a694",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0167": {
+    "injected_indices": [
+      3,
+      11,
+      37,
+      40,
+      44,
+      46,
+      47
+    ],
+    "plan": "2a98017ed6113cfaa2d09c4baa566d5b94589787a39f44b1bd4a8ae5c69f179f",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0168": {
+    "injected_indices": [
+      12,
+      15,
+      46
+    ],
+    "plan": "db35f86bb78b769ac6af6b3b513d6d1b3729bec76ffd835a3a32fb2ecfa72cc1",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0169": {
+    "injected_indices": [
+      9,
+      13,
+      21,
+      28,
+      29
+    ],
+    "plan": "ccf307d48ec98268058d5152d53d051f46ff073f78e27a208727f544354b9ad3",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0170": {
+    "injected_indices": [
+      32,
+      33,
+      38
+    ],
+    "plan": "ca2958d1300aa96fa10a4ce16b26a9df862e49d91f795f5c4cbd22d9ef7cdc75",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0171": {
+    "injected_indices": [
+      16,
+      19,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "plan": "c0362558c61d3aefad7f7773c71cf9925625479b7966db52ab80a6501408edf9",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0172": {
+    "injected_indices": [
+      19,
+      22,
+      23,
+      25,
+      27,
+      28
+    ],
+    "plan": "7b0ddddd735774573dafb5a6eeab10a774df8a17ed98fe2b7ca35ca233c46c45",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0173": {
+    "injected_indices": [
+      2,
+      3,
+      12,
+      23,
+      27
+    ],
+    "plan": "e209057c18ae3992a789b56eed2091034a40f8cfef4f64a262e98d884d9a013b",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0174": {
+    "injected_indices": [
+      25,
+      27,
+      28,
+      29
+    ],
+    "plan": "2bd385a0038d5340808d9ef1f27ec6fd1075b2ffdb2e437e74bfae47ebf3082b",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0175": {
+    "injected_indices": [
+      33,
+      34,
+      35
+    ],
+    "plan": "d2def86bde19c7c4b27392466708f643d6eb5a5ab37817bfc70c95ae91e1c8cd",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0176": {
+    "injected_indices": [
+      8,
+      16,
+      17,
+      43
+    ],
+    "plan": "b93077e3c4fd7b7a10d16f45aef80a05d20cb454b9347ff05f213057e80d2cea",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0177": {
+    "injected_indices": [
+      14,
+      21,
+      26,
+      29,
+      31,
+      34,
+      38
+    ],
+    "plan": "125d53186dd1501c2bfd16573c1e2b7dfadf61fc68d6be3ead5568f25f9ad529",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0178": {
+    "injected_indices": [
+      31,
+      32,
+      34,
+      36,
+      37,
+      38
+    ],
+    "plan": "940c4f3c769988957e065c89a468abbe93ac43e94fc91f6492a75d24a1555d57",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0179": {
+    "injected_indices": [
+      10,
+      12,
+      28,
+      30,
+      32
+    ],
+    "plan": "2664d9c4f801866ee91eb374647d43a93063252679c77906d715c6e184c868db",
+    "secondary": {
+      "indices": [
+        22,
+        37
+      ],
+      "service": "quote",
+      "type": "compute"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0180": {
+    "injected_indices": [
+      2,
+      11,
+      13,
+      15,
+      16,
+      23,
+      31,
+      38,
+      42,
+      44
+    ],
+    "plan": "4df14bdcea2a88e448d8cf758f384087e5a32047feaf935a27db81a3c837d50e",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0181": {
+    "injected_indices": [
+      6,
+      11,
+      20,
+      22,
+      39
+    ],
+    "plan": "fabb61b871f3ca9a9bd66db21abe3e8ff67fc9a52e22f2b00d4478ad2aacfd75",
+    "secondary": {
+      "indices": [
+        29,
+        39
+      ],
+      "service": "stock",
+      "type": "wait"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0182": {
+    "injected_indices": [
+      0,
+      18,
+      40
+    ],
+    "plan": "48dfecf5ca6ec721c3c31699780d15d2d059cdc973c326e756667a1178f1fd6b",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0183": {
+    "injected_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24
+    ],
+    "plan": "92ba6eecdb2dc70de2db0691138aba5bfa30802d27bb66ddb1596c05818dba75",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0184": {
+    "injected_indices": [
+      12,
+      18,
+      22,
+      24,
+      27,
+      28,
+      31,
+      32,
+      38,
+      44
+    ],
+    "plan": "af665943ce6bfe65031e2f0cbdab0d83d3733fd3388d1314cd1fc4fc16eca79a",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0185": {
+    "injected_indices": [
+      5,
+      7
+    ],
+    "plan": "6f9b882dbc68def65fd8f659024aae34c917c3d8d02572090a36a135dd2d8ee4",
+    "secondary": {
+      "indices": [
+        27
+      ],
+      "service": "dispatch",
+      "type": "retry"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0186": {
+    "injected_indices": [
+      2,
+      19,
+      35
+    ],
+    "plan": "1efefa1df078978b17de4b76f6568b0b7cd77a96481416f37e35085c5e46dc5a",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0187": {
+    "injected_indices": [
+      13,
+      14,
+      16,
+      18
+    ],
+    "plan": "360ef378a2fe65876a3aa21bcc58cd671c371d06dc2b9b467820f721196966ab",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0188": {
+    "injected_indices": [
+      0,
+      1,
+      3
+    ],
+    "plan": "c86ef321c5b8290c16dba9927dedd667018a6271a416283494283c653497502d",
+    "secondary": {
+      "indices": [
+        15
+      ],
+      "service": "charge",
+      "type": "reject"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0189": {
+    "injected_indices": [
+      0,
+      18,
+      30,
+      43
+    ],
+    "plan": "8a6f601ece6e452a49f1212aaa465338238d3f23f4900eba8153612eafdc0877",
+    "secondary": {
+      "indices": [
+        22
+      ],
+      "service": "dispatch",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0190": {
+    "injected_indices": [
+      32,
+      34,
+      36,
+      37,
+      41,
+      42,
+      44
+    ],
+    "plan": "188c232e0d2d927f2d01e1610aad3f9b5342b4a39f562a500e26f5da515def03",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0191": {
+    "injected_indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "plan": "32293babea8dfd30cb40a39fc8feea424ba4e35e152429a313f90aeef8563a56",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0192": {
+    "injected_indices": [
+      10,
+      12,
+      23,
+      30,
+      33,
+      37
+    ],
+    "plan": "03139b67ffce732d916a153305fdc35613d08bf1dfc6ce41512b46e7cf399c93",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0193": {
+    "injected_indices": [
+      0,
+      25,
+      34
+    ],
+    "plan": "90f1e1957789bfa8a3b8e2a5891ff7d42c2567e74ceb3efa2438a5033e648009",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0194": {
+    "injected_indices": [
+      31,
+      35
+    ],
+    "plan": "512bdbf443f6db32e3c6e3595ed884e382559b7083faf29771dd18eb5072efb4",
+    "secondary": {
+      "indices": [
+        7
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0195": {
+    "injected_indices": [
+      13,
+      14,
+      15,
+      18,
+      19,
+      21
+    ],
+    "plan": "88f032eb1db04f6acfc0a5f860556f0053d1976812592e493476ca91628845b9",
+    "secondary": {
+      "indices": [
+        38,
+        42
+      ],
+      "service": "dispatch",
+      "type": "wait"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0196": {
+    "injected_indices": [
+      0,
+      10
+    ],
+    "plan": "0d2b9ca918d53b21fd75cb12e03bfa414fa1dcdf5758ea07c77271f94ba30777",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0197": {
+    "injected_indices": [
+      18,
+      19,
+      21,
+      23,
+      25,
+      33,
+      36
+    ],
+    "plan": "ac0a28eb45be7a316ed59de9d7c87bb8a5ad9dc39baaf89d39bac42f478409d0",
+    "secondary": {
+      "indices": [
+        11,
+        17,
+        19
+      ],
+      "service": "catalog",
+      "type": "reject"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0198": {
+    "injected_indices": [
+      14,
+      16,
+      24,
+      25,
+      30,
+      35,
+      39,
+      42,
+      47
+    ],
+    "plan": "d2967b57d1925ab8a9505a67c8d07a7a67cc2a1107a035276fcd70f2291f0d35",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0199": {
+    "injected_indices": [
+      3,
+      9,
+      27,
+      40
+    ],
+    "plan": "0022e9535d469ec53e8904f8c985366cbfcc545d28a90508340e3213b644dce5",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0200": {
+    "injected_indices": [
+      33,
+      35,
+      37,
+      38,
+      39,
+      40
+    ],
+    "plan": "668970cccc5bdbe45334132850f4086b171b4e65c4a09549a7a8e2a27843ffb8",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0201": {
+    "injected_indices": [
+      1,
+      2,
+      4
+    ],
+    "plan": "49b6ac56a79659bef9f15361ee2586988cf458c4b50cfce563e7040b4ed2eccd",
+    "secondary": {
+      "indices": [
+        45
+      ],
+      "service": "dispatch",
+      "type": "retry"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0202": {
+    "injected_indices": [
+      1,
+      21,
+      25,
+      29,
+      34,
+      36,
+      43,
+      44,
+      46
+    ],
+    "plan": "9d1b243aae6c3a47ec6e01f9df0f8e3078c90e72afe03ccaeae0699c7757a4c1",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0203": {
+    "injected_indices": [
+      4,
+      23,
+      24,
+      38
+    ],
+    "plan": "feb1ab221f20615fd46332106f84817615cdb4d4c3a3dfccfd25f3d70dba5830",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0204": {
+    "injected_indices": [
+      19,
+      20,
+      34,
+      40,
+      42
+    ],
+    "plan": "56c0a6687db9c4a277319607c44a29422a6f5dc00c6e8697bf8f0670c108814d",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0205": {
+    "injected_indices": [
+      6,
+      9,
+      18,
+      22,
+      34,
+      47
+    ],
+    "plan": "85add6bfcdbf65b08a2f542a36a0e0df3e35bde5d8b27355f84fff56bd5811c5",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0206": {
+    "injected_indices": [
+      4,
+      9,
+      10,
+      11,
+      15,
+      21,
+      46
+    ],
+    "plan": "4549fb86fee863dc6c3f23900c39463628f03b6e998b7b9e2ce1f325f92f0e18",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0207": {
+    "injected_indices": [
+      28,
+      30,
+      31,
+      36,
+      37,
+      38,
+      43
+    ],
+    "plan": "5bc840c85ca084b051d0c137ee034c640b64d906b8d90b7f7abc9b8e46fcad5b",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0208": {
+    "injected_indices": [
+      28,
+      47
+    ],
+    "plan": "322ae881cd40dc8d241fde5055b904dae0a2153670500051e9501da1b1d89649",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0209": {
+    "injected_indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      35
+    ],
+    "plan": "ea2e1f54c1443568587439499ba4c87da9c88b78210ed0baf3e38d6e4ef15f4f",
+    "secondary": {
+      "indices": [
+        12,
+        37
+      ],
+      "service": "dispatch",
+      "type": "wait"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0210": {
+    "injected_indices": [
+      0,
+      17,
+      32,
+      37,
+      46
+    ],
+    "plan": "b822210fa99c556436609556758141ef9961d0fb3c5bfbb21ad7cd847a87f612",
+    "secondary": {
+      "indices": [
+        28,
+        35
+      ],
+      "service": "stock",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0211": {
+    "injected_indices": [
+      16,
+      18
+    ],
+    "plan": "635d2e3b03c3c509d55618498ec137ecfc522d12d4c292a2cc8962fed051bbde",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0212": {
+    "injected_indices": [
+      11,
+      23,
+      32,
+      35,
+      36,
+      39,
+      40,
+      44,
+      46
+    ],
+    "plan": "6f98bd57504ba31a6e069a6d3f9ff2733175271e9029eee7ee60109a35af321b",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0213": {
+    "injected_indices": [
+      2,
+      13,
+      47
+    ],
+    "plan": "21f932515af15bc15efafa55723d3d8641dfd532070b7b735822261974018e7c",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0214": {
+    "injected_indices": [
+      8,
+      9,
+      16,
+      19,
+      21,
+      23
+    ],
+    "plan": "ecca31233cdb21b72772c7ab34d8c59c9982abed9a3f56471166a50b5ad956ef",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0215": {
+    "injected_indices": [
+      5,
+      13,
+      14,
+      23,
+      33,
+      40,
+      41
+    ],
+    "plan": "a896686923c877b7b5b1408f2e4d47ab3e0d67b1b4bab22f41d0fe3b43e23894",
+    "secondary": {
+      "indices": [
+        5,
+        42,
+        47
+      ],
+      "service": "stock",
+      "type": "reject"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0216": {
+    "injected_indices": [
+      28,
+      35,
+      40
+    ],
+    "plan": "9e88785e48e3d1da7c4466e1f7e1eff56db04b1578d5e43dd60c08cbe6c07fa3",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0217": {
+    "injected_indices": [
+      4,
+      12,
+      26,
+      31,
+      45
+    ],
+    "plan": "4d21bbea2af7dc035c54a31d882c2941267ec51221ef3139488bdc705222e3f8",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0218": {
+    "injected_indices": [
+      29,
+      32,
+      34,
+      38,
+      40,
+      41,
+      43
+    ],
+    "plan": "627d2f07459b16b47c87f40e3f3658d191291304a14a231cc0b316036b6c7b35",
+    "secondary": {
+      "indices": [
+        11,
+        28,
+        43
+      ],
+      "service": "catalog",
+      "type": "reject"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0219": {
+    "injected_indices": [
+      12,
+      13,
+      14,
+      16,
+      18
+    ],
+    "plan": "104ef13c0cc28b4c79917dc418bdf71ea29b97551f7719b3712d523ac75f2f93",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0220": {
+    "injected_indices": [
+      5,
+      11,
+      47
+    ],
+    "plan": "fe329c3d4820952a7116243db6ea1e7e68262de2787bee1fe32123decd89f8de",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0221": {
+    "injected_indices": [
+      16,
+      20,
+      24,
+      27,
+      29,
+      38,
+      46
+    ],
+    "plan": "564cc9ad8168a23bd077d659fcf4f35ac91882a1ed67319163c9c71f2e145e3d",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0222": {
+    "injected_indices": [
+      9,
+      12,
+      18,
+      24,
+      26,
+      27,
+      36,
+      39,
+      41,
+      44
+    ],
+    "plan": "a4720e409f8070ced9d25daba243ee440061623ee62772777b2dd97fe0d77129",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0223": {
+    "injected_indices": [
+      3,
+      4,
+      22,
+      25,
+      29,
+      40,
+      42,
+      47
+    ],
+    "plan": "8905895928e59f9435a4de9b8ff3387462dd522ad8b530a3fb79b8a7f1107576",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0224": {
+    "injected_indices": [
+      0,
+      3,
+      11,
+      21,
+      30,
+      35
+    ],
+    "plan": "a18d297edf12cf25932434a7cd4e4db87e78576cfea4d4ae3fcf728d4c4c7f6c",
+    "secondary": {
+      "indices": [
+        3,
+        19
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0225": {
+    "injected_indices": [
+      1,
+      7,
+      24,
+      26,
+      27,
+      28,
+      31,
+      35,
+      36,
+      43
+    ],
+    "plan": "23ff2c70d0a9c46fc49c332ef45b195520417f91fafb5d406ff6af951ded5960",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0226": {
+    "injected_indices": [
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      24
+    ],
+    "plan": "f43e84a75f8da9bb938b83f7c038c40efabe1da02f2166c8e5d067054362b2f7",
+    "secondary": {
+      "indices": [
+        1,
+        13,
+        23
+      ],
+      "service": "stock",
+      "type": "wait"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0227": {
+    "injected_indices": [
+      14,
+      18
+    ],
+    "plan": "196ed054066f54d3cf5362658f79df0d19ace26e5510a31e9138962dd7eb0079",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0228": {
+    "injected_indices": [
+      13,
+      20,
+      41
+    ],
+    "plan": "1c327546025bc36e0eef1de863903f6330de4ee931058bca10e253d610353aa9",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0229": {
+    "injected_indices": [
+      23,
+      24,
+      31,
+      33,
+      35,
+      37
+    ],
+    "plan": "40ab4b1997b8f0cded3700c0a9c59831966360bce97add4a4b5299810eb9dd3a",
+    "secondary": {
+      "indices": [
+        28,
+        46
+      ],
+      "service": "basket",
+      "type": "wait"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0230": {
+    "injected_indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      43
+    ],
+    "plan": "a6d8274a8faf796b04870d00dd1195fd7003337da4e46009ba8fc6def59106a7",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0231": {
+    "injected_indices": [
+      5,
+      25,
+      35,
+      39,
+      42,
+      45
+    ],
+    "plan": "daafd965f85b92cdd5c908eb0cb44b8694053c719af4f4e61ce61920f72fe002",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0232": {
+    "injected_indices": [
+      2,
+      7,
+      8,
+      12,
+      15,
+      21,
+      26,
+      45,
+      46
+    ],
+    "plan": "1dca45ce3227b8fed3089c2726300dd321bdab2cd8947f6a7cdd050c0d103db5",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0233": {
+    "injected_indices": [
+      0,
+      11,
+      19,
+      32
+    ],
+    "plan": "963b764841888d3796caf414e46e6d7f19d44735e9f72638f2e482e0dc8d5262",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0234": {
+    "injected_indices": [
+      0,
+      11,
+      21,
+      23,
+      29,
+      36
+    ],
+    "plan": "68e9da4c72f0fb0029a95933fe76cc29b75fb5436895c73fb12c76411fca5d62",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0235": {
+    "injected_indices": [
+      2,
+      3
+    ],
+    "plan": "541860fd2332e8a1886c78b0897559b44ad3ecf635aef8d49d2b98b48e76eeda",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0236": {
+    "injected_indices": [
+      0,
+      2,
+      4,
+      10,
+      23,
+      26,
+      29,
+      30,
+      35,
+      38,
+      39,
+      46
+    ],
+    "plan": "1ee4b8b283077e0673ba3331047dd64bce6cdb92185a82aa473650e9e34cf955",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0237": {
+    "injected_indices": [
+      15,
+      17,
+      32,
+      45
+    ],
+    "plan": "8243062e26cce2dc18f6890c2bc9bc74e6ded1c042489ea1c87beec3f82d991e",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0238": {
+    "injected_indices": [
+      2,
+      5,
+      7
+    ],
+    "plan": "323948af87d60189186ad9fe895ca9c7753e7281af27425f4d4fbd31b48ce7cd",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0239": {
+    "injected_indices": [
+      26,
+      38,
+      39,
+      41
+    ],
+    "plan": "872daaf49a7c2fd8eac7e5816ee970096754da66950e3c96371e82d73e2d9ee3",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0240": {
+    "injected_indices": [
+      2,
+      16,
+      21,
+      27,
+      32,
+      39
+    ],
+    "plan": "925c344e31b7f99ffed1821bb9a441959e614847a06585aebffcb367da8fbbc8",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0241": {
+    "injected_indices": [
+      22,
+      25,
+      31
+    ],
+    "plan": "689c3284ac6879fbd3c780b9e9d79dcf35803c8774bbddff1132f5f2d311f449",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0242": {
+    "injected_indices": [
+      17,
+      32,
+      38,
+      40,
+      41,
+      43
+    ],
+    "plan": "b5dab76e8cf12eaeb45b2940560b440db960191445090b633ded00754c48f32d",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0243": {
+    "injected_indices": [
+      5,
+      22
+    ],
+    "plan": "a9e2e39ef586173a4ec5d414b50f9f74645c8676ffff41b8d93d03a07a8753f9",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0244": {
+    "injected_indices": [
+      6,
+      32,
+      38,
+      47
+    ],
+    "plan": "afee0623a728c4aaa95796d32f01d89dd85dee59e6597160fa4ec89bfbefc3b3",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0245": {
+    "injected_indices": [
+      17,
+      18,
+      31,
+      32,
+      41
+    ],
+    "plan": "dbf204a31ce5a91db4bdc9035e6479004deb4cf15ed813afb5cfde8fef08df54",
+    "secondary": {
+      "indices": [
+        32,
+        38
+      ],
+      "service": "basket",
+      "type": "retry"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0246": {
+    "injected_indices": [
+      21,
+      28,
+      29,
+      42,
+      44
+    ],
+    "plan": "73ea373c8c1b0024e62130a9c72751a7006e60c2ed80217f96190dc2c2b4fd03",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0247": {
+    "injected_indices": [
+      15,
+      25,
+      30,
+      36,
+      37,
+      42
+    ],
+    "plan": "f832df075f22e296fc976497f7e3b1c2485fd550cc61fb903daf00fa8e29cc29",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0248": {
+    "injected_indices": [
+      9,
+      16,
+      33,
+      35
+    ],
+    "plan": "c27bbc30e7c5418eba0a70d46058ee782e4a1d4213c2c99a3e1ba3bd81e9c99a",
+    "secondary": {
+      "indices": [
+        18
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0249": {
+    "injected_indices": [
+      34,
+      36,
+      37,
+      38,
+      39
+    ],
+    "plan": "b744b36f9ad005479b1322bb8c7960487330c0406e0047ec6190c6888316d92d",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0250": {
+    "injected_indices": [
+      10,
+      29
+    ],
+    "plan": "bfb0aee9520760092667cbaa745994b255b5257d697b6aa4fb1447a957cccbac",
+    "secondary": {
+      "indices": [
+        3
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0251": {
+    "injected_indices": [
+      5,
+      10,
+      18,
+      26,
+      31,
+      34,
+      38,
+      40,
+      43
+    ],
+    "plan": "05727898aca0acc6fe1092493cfe3011331dedbc0652ade866f0017c406b0bb2",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0252": {
+    "injected_indices": [
+      0,
+      4,
+      7,
+      17,
+      30,
+      42,
+      43,
+      45,
+      47
+    ],
+    "plan": "f7e8c8b9a301bc411dc77833c4d0c2ff486d93930ff41e4008865f34f2feacdb",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0253": {
+    "injected_indices": [
+      7,
+      9,
+      23,
+      25,
+      32,
+      35
+    ],
+    "plan": "85d949e0e70c5bddd7b8f73e831fd2cd6373a0e24b1b40c1047014682d4ee735",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0254": {
+    "injected_indices": [
+      5,
+      6,
+      16,
+      24,
+      25,
+      45
+    ],
+    "plan": "cdee8b8593a3bb5b3ad4a75417b574ccfd7b5fb870d26c4f2e2fda41eb5aefba",
+    "secondary": {
+      "indices": [
+        3,
+        36
+      ],
+      "service": "dispatch",
+      "type": "compute"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0255": {
+    "injected_indices": [
+      7,
+      12,
+      20,
+      22,
+      32,
+      33
+    ],
+    "plan": "18360c7c96a6bd3a1400d06988f94ccd182ae738c0d8ae23799423c0e4a8f61b",
+    "secondary": {
+      "indices": [
+        19,
+        33
+      ],
+      "service": "basket",
+      "type": "retry"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0256": {
+    "injected_indices": [
+      1,
+      3,
+      11,
+      12,
+      18,
+      26
+    ],
+    "plan": "025714f7be4b985011f8ab4c62c1178429e502518ede1b75cbef9be921ec81e5",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0257": {
+    "injected_indices": [
+      3,
+      12,
+      22,
+      24,
+      25,
+      26,
+      28,
+      29,
+      46
+    ],
+    "plan": "0d171dff1cd82e64ccdc6edc1de54beb9dac4cebb7e678fe5bf4aeb5bda6eac4",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0258": {
+    "injected_indices": [
+      17,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      33,
+      35
+    ],
+    "plan": "ec0bcc6bb72df786ac8db08969363d35276befe2dacaa72c55c02d25bbbca4ee",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0259": {
+    "injected_indices": [
+      4,
+      5,
+      6
+    ],
+    "plan": "93f4d583734320b7c1100c19b74038d75906998fbc774144564dc741c9728c96",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0260": {
+    "injected_indices": [
+      0,
+      33,
+      34,
+      39,
+      40
+    ],
+    "plan": "074acc831d13e6c0caf863d1c94ab08161ca9e4d90e4aed4abcc63789bedd609",
+    "secondary": {
+      "indices": [
+        10,
+        27
+      ],
+      "service": "dispatch",
+      "type": "wait"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0261": {
+    "injected_indices": [
+      4,
+      6,
+      8,
+      28,
+      33,
+      45
+    ],
+    "plan": "9068578736a28fea2091b6627c3908838b201871b98099cf8c3b018ba465031d",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0262": {
+    "injected_indices": [
+      13,
+      14,
+      15,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24
+    ],
+    "plan": "3a4a08d54da001131069ad7ff29f7a362133ddc7c042852863d041b926cfc242",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0263": {
+    "injected_indices": [
+      0,
+      5,
+      8,
+      12,
+      13,
+      23,
+      41,
+      44,
+      47
+    ],
+    "plan": "5b95d53f7009ac4c99bc2a2278c7bb6068b22aac6b68142b6ef0fa5949e8c010",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0264": {
+    "injected_indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      26,
+      27,
+      29
+    ],
+    "plan": "7b18d6cb9f6d936451dca52c714d71769d27da33e303834c63d5af8847864c72",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0265": {
+    "injected_indices": [
+      14,
+      27,
+      29,
+      42
+    ],
+    "plan": "0a78bbd2a85fa34a05930a50a58e9c9c0c9ec354f78718d69570e3e2040046be",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0266": {
+    "injected_indices": [
+      27,
+      43,
+      44,
+      47
+    ],
+    "plan": "d7c00be4b40e8a63bcc17ab3d61b1b8c156657e596befa0b461248d5e06a6bb7",
+    "secondary": {
+      "indices": [
+        47
+      ],
+      "service": "quote",
+      "type": "compute"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0267": {
+    "injected_indices": [
+      0,
+      3,
+      11,
+      21,
+      31,
+      44,
+      47
+    ],
+    "plan": "c8be5c454efaede39727f390383055ae2ce9f7eea37867eedf35a4b1003036c1",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0268": {
+    "injected_indices": [
+      31,
+      34,
+      37,
+      38,
+      39,
+      40,
+      42
+    ],
+    "plan": "1aa20214cc1374886cfe8508923ba1f2b1eb308ff4cac9f09087c104ed15d2c7",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0269": {
+    "injected_indices": [
+      33,
+      34,
+      36
+    ],
+    "plan": "4c68178ef511e8f8cf2bd43d592ef98bf8203020a2d5487dd35ed54aeb76a119",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0270": {
+    "injected_indices": [
+      1,
+      7,
+      10,
+      19,
+      29,
+      38,
+      40
+    ],
+    "plan": "ec2615da7cae1377d599fbf9b2a472cd6a978ea8007f4f2072448b5dcd2af6ab",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0271": {
+    "injected_indices": [
+      0,
+      31,
+      36
+    ],
+    "plan": "f115cb7be9778f4cfa07f6175dd77d92b75ff2b3c4da0a233accbf66f95edb4a",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0272": {
+    "injected_indices": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "plan": "d042a17e15de4bbcc4224c1affb7c9af086fd648cefc3b1231fb707d7447d3c8",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0273": {
+    "injected_indices": [
+      12,
+      15,
+      19,
+      21,
+      22
+    ],
+    "plan": "7993e5cd125ef40990e89ee996a0576d4c74d9a7b667f6d0d8b6fc7abfc05aab",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0274": {
+    "injected_indices": [
+      5,
+      9,
+      29,
+      46
+    ],
+    "plan": "cff52271ed107b4d5a7fa894af0dfcac1bd9c410545e781c4a48573c08cfef42",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0275": {
+    "injected_indices": [
+      33,
+      34,
+      35
+    ],
+    "plan": "e4976d3d73e3edeb063e3a2fc52010cb8d558d686846dc16c79c534ba0684270",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0276": {
+    "injected_indices": [
+      0,
+      11,
+      31,
+      40
+    ],
+    "plan": "567deef7d1daffe8605538dba4721a995d194ac8b202459a7f3c2dadac50a282",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0277": {
+    "injected_indices": [
+      1,
+      8,
+      27,
+      31
+    ],
+    "plan": "72d2d1656b3b0a7a824e5cbfe768f8f43c96b218de107b54fb18f02ff18f53d7",
+    "secondary": {
+      "indices": [
+        42
+      ],
+      "service": "catalog",
+      "type": "compute"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0278": {
+    "injected_indices": [
+      8,
+      12,
+      13,
+      16,
+      17,
+      31,
+      34,
+      40,
+      42,
+      44
+    ],
+    "plan": "e31944c87b96ebeee8ca43a545370c3582e67ee7de3658e7523dd303b969a54a",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0279": {
+    "injected_indices": [
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "plan": "f18cd65ab38197332d9e931df519f4bddb661c9bc1132832b1cf7c5663141d8e",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0280": {
+    "injected_indices": [
+      15,
+      16
+    ],
+    "plan": "2d95d388afe7fbaeac979abeee887d4231dc5c17701836a33bd077a5cccf9b0b",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0281": {
+    "injected_indices": [
+      35,
+      36,
+      37,
+      41,
+      42
+    ],
+    "plan": "08c9a775ed25137bfa2ac858d2b85437b8012c0aac0b42e781dab66dd7730d84",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0282": {
+    "injected_indices": [
+      21,
+      22,
+      30,
+      33,
+      35,
+      39
+    ],
+    "plan": "9599d32a305bcde6752d874296e618ab942bde4742dc347203389da5dcd29a4b",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0283": {
+    "injected_indices": [
+      0,
+      13,
+      17,
+      19,
+      41,
+      47
+    ],
+    "plan": "a41692bb63b5c5316f2c912da793d8cd6545ad4cbcda8f9bc7638bfef7714837",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0284": {
+    "injected_indices": [
+      1,
+      3,
+      34,
+      41,
+      47
+    ],
+    "plan": "848762024405944bead6d56cab43212a03660d72c319e5644a31a0fcda38bb98",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0285": {
+    "injected_indices": [
+      1,
+      10,
+      16,
+      34,
+      36
+    ],
+    "plan": "35e3d419295b0610194f0280f915523c70c3c6d70a4ba9a193a28bcf91f07083",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0286": {
+    "injected_indices": [
+      0,
+      3,
+      15,
+      18,
+      38
+    ],
+    "plan": "f8da06ed1065131d52bfa883d5f69d6962745d71d811850b4e6bbf15d39e53ad",
+    "secondary": {
+      "indices": [
+        1,
+        28
+      ],
+      "service": "charge",
+      "type": "compute"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0287": {
+    "injected_indices": [
+      18,
+      20,
+      22,
+      24,
+      25,
+      27,
+      29
+    ],
+    "plan": "5b101fec319355da1e58ba2aadea93d9b85f698179d3ee7df930cb7dee0d0a02",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0288": {
+    "injected_indices": [
+      12,
+      13,
+      14
+    ],
+    "plan": "cc377bdf33d1cf8b9907851dae1c83a52f1ce766a06fa6e484f76afd30616183",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0289": {
+    "injected_indices": [
+      0,
+      2,
+      14,
+      24,
+      25,
+      26,
+      42
+    ],
+    "plan": "14bf010b22da656424a4bf8c5fe987bb900a2fe4c360bf7aa7ab922058942e51",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0290": {
+    "injected_indices": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      11
+    ],
+    "plan": "9af39039e8e0686078a6eec1d1fb2de9a045e6a82c15c32ec1dbe006e540d789",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0291": {
+    "injected_indices": [
+      5,
+      47
+    ],
+    "plan": "b722d9707b7b22aaeff4c4018604b7d840cddd1280dfa40feca3e195cd868ea4",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0292": {
+    "injected_indices": [
+      4,
+      5,
+      7,
+      8,
+      9,
+      13,
+      14,
+      15,
+      17
+    ],
+    "plan": "bb4dd369315dd44836b2f11bcd79921c62ece80496ba3d307fa02dd331c88c29",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0293": {
+    "injected_indices": [
+      0,
+      11,
+      15,
+      21,
+      33,
+      39,
+      45
+    ],
+    "plan": "7a3cc45c471f86bba05b3e3b680e2745a12da3ffd59eb6642f22a13090315b21",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0294": {
+    "injected_indices": [
+      14,
+      15
+    ],
+    "plan": "c34df2ff212c80ef7303b7aedec33cc5ac5065d597e012b4ba1e919eace9962f",
+    "secondary": {
+      "indices": [
+        0
+      ],
+      "service": "stock",
+      "type": "retry"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0295": {
+    "injected_indices": [
+      21,
+      23,
+      24,
+      25,
+      27,
+      28,
+      30,
+      31,
+      33,
+      35,
+      37,
+      38
+    ],
+    "plan": "c31a80164fc362a037810011cce0c69a10658cb01431618187cc4bf7f9e06689",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0296": {
+    "injected_indices": [
+      8,
+      27,
+      32
+    ],
+    "plan": "ac3af92b45f791d36d5decd6b6cac1322f41d323a06b20dc20e7ce97a4db3fa7",
+    "secondary": {
+      "indices": [
+        31
+      ],
+      "service": "catalog",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0297": {
+    "injected_indices": [
+      7,
+      13,
+      19,
+      25,
+      28
+    ],
+    "plan": "ebe1a35f881e33597b44cc792ccfc37fdd0e800ee4e8bed981f1324d8aeb5076",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0298": {
+    "injected_indices": [
+      23,
+      26,
+      28,
+      29,
+      31,
+      32,
+      34,
+      36,
+      37
+    ],
+    "plan": "dd8faad00f8f1eb20377bac59314972f122a68d3f6f40aba0686273aeea33a54",
+    "secondary": {
+      "indices": [
+        1,
+        7,
+        30,
+        46
+      ],
+      "service": "charge",
+      "type": "compute"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0299": {
+    "injected_indices": [
+      1,
+      4,
+      7,
+      34
+    ],
+    "plan": "d3a9f11438e32dbeb97ca92066a405e6f9fdafdf300f873297ef603ea85b0e8b",
+    "secondary": {
+      "indices": [
+        0
+      ],
+      "service": "stock",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0300": {
+    "injected_indices": [
+      37,
+      43
+    ],
+    "plan": "e8b0762a2b28c9e66192158bbfa2f6b2e1ecbac01d6ff812ca49e8502fc6f53a",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0301": {
+    "injected_indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      25
+    ],
+    "plan": "313fe8adfa8143085dece1fd3086fb2c21cef2c9cace06ba76e17499c5a11e58",
+    "secondary": {
+      "indices": [
+        9,
+        14,
+        18,
+        35
+      ],
+      "service": "quote",
+      "type": "compute"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0302": {
+    "injected_indices": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "plan": "f61877467967966cc799d80e4a96bd3eacc20bacefeda67474f0e36c1902e76b",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0303": {
+    "injected_indices": [
+      2,
+      9,
+      10,
+      22,
+      41,
+      43
+    ],
+    "plan": "d8011834dae9b1df968086eb16905e81d2cb19f2b68ac8a7578dbbd62d3cf422",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0304": {
+    "injected_indices": [
+      34,
+      35
+    ],
+    "plan": "2a615c8482b1e0f1e8dde306914a24816fbf55cb727866b0495b9e77b2af7cc5",
+    "secondary": {
+      "indices": [
+        6
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0305": {
+    "injected_indices": [
+      1,
+      6,
+      21,
+      24,
+      25,
+      26,
+      28,
+      30,
+      35,
+      42
+    ],
+    "plan": "b7d66604197f3be42a2f66c525d7056fc5d8a697ce9b528f5df3df303cf063c4",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0306": {
+    "injected_indices": [
+      1,
+      14,
+      16,
+      28
+    ],
+    "plan": "23abbe5e66bc2aefb72fad16f13c34ee91e39a212f3c6b7b4163bc7fedcde0dd",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0307": {
+    "injected_indices": [
+      11,
+      12,
+      14,
+      16,
+      17
+    ],
+    "plan": "c3245ecdbcff5f6d2d71ec091cb1c4e58cbdddcf881dbb1c5a8e9d48958353eb",
+    "secondary": {
+      "indices": [
+        3,
+        23
+      ],
+      "service": "basket",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0308": {
+    "injected_indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "plan": "b23419001c77d99f4445c73e846c7f8ae49a30a06c22e8618b636a8962697734",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0309": {
+    "injected_indices": [
+      8,
+      9
+    ],
+    "plan": "49cde2e2e87e224a43ce115e45b165ac709a3989850bfda36a0f15c4c8bf8ecf",
+    "secondary": {
+      "indices": [
+        42
+      ],
+      "service": "basket",
+      "type": "retry"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0310": {
+    "injected_indices": [
+      6,
+      10,
+      18,
+      19,
+      20,
+      38,
+      42
+    ],
+    "plan": "fa9feae3ac6958ae5da1025f9637dec3bbd1753443bf15b763da8e2c2b022763",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0311": {
+    "injected_indices": [
+      16,
+      17,
+      21,
+      25,
+      29
+    ],
+    "plan": "31bfc3e9e87f99edf3c7f52457bdc770ef64ac15ba5da848e8a0c09b4a236202",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0312": {
+    "injected_indices": [
+      7,
+      11,
+      15,
+      18,
+      20,
+      32,
+      36
+    ],
+    "plan": "618d8364f226481dd7b0a845acc1967c789abae82e40cd98346bf8fa3cbb07d4",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0313": {
+    "injected_indices": [
+      7,
+      11,
+      24
+    ],
+    "plan": "c2d8a1bfffcee984f013c1b3cebaf54fb2c58fd1061f238beb4e4a5343036ad9",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0314": {
+    "injected_indices": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
+    "plan": "4ee21a43696ba1b2881fb82db4c2b599c82e0492dc08a680808f84a6b23fd4f0",
+    "secondary": {
+      "indices": [
+        3,
+        21,
+        31,
+        42
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0315": {
+    "injected_indices": [
+      9,
+      13,
+      32,
+      35,
+      38,
+      43
+    ],
+    "plan": "4ddc8abf8fb3d247e162702d7b9dd945fa84c0d18c1bbe82ca4511a56b0618f8",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0316": {
+    "injected_indices": [
+      16,
+      46
+    ],
+    "plan": "61c8b3ece5280ad9ac81e1ea06c9dd5860a6797c027a6fe6424fa44870ddd56e",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0317": {
+    "injected_indices": [
+      30,
+      31,
+      34,
+      36
+    ],
+    "plan": "47c18fe8a31d936d56f1914cdd4c2030d2a9b8f24e5e54398aab8f86c14d10d5",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0318": {
+    "injected_indices": [
+      6,
+      17,
+      33,
+      35,
+      40
+    ],
+    "plan": "5d9e60d0a740ed32e42fee39bf1ca75744d002f56e58824360efb7ee71ce5b2b",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0319": {
+    "injected_indices": [
+      24,
+      38,
+      41,
+      45
+    ],
+    "plan": "f9b42e152c0889baf34cf80c5bc1d059640c4e82f1c1e9457ef3926f81c86787",
+    "secondary": {
+      "indices": [
+        46
+      ],
+      "service": "basket",
+      "type": "compute"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0320": {
+    "injected_indices": [
+      1,
+      20,
+      21,
+      23,
+      24,
+      25,
+      32,
+      41
+    ],
+    "plan": "d842c06821a1acd67790af10c8efb47620d53d0e790d65f635be4e94a1009cc5",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0321": {
+    "injected_indices": [
+      27,
+      28,
+      30,
+      31
+    ],
+    "plan": "11921c723e4b6eface94806e688b86f78505e727399e95d72352a24ccdb83c11",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0322": {
+    "injected_indices": [
+      24,
+      36
+    ],
+    "plan": "0fabf5632e6d34bacceae8269843383a751231c1689400eb7babac3f52817100",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0323": {
+    "injected_indices": [
+      3,
+      19,
+      41,
+      44
+    ],
+    "plan": "f0b3c52679257d65e371ff802a1c80111792fc89e927f3673e7cd7103a7693b8",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0324": {
+    "injected_indices": [
+      1,
+      2,
+      14,
+      17,
+      20,
+      23,
+      27,
+      34,
+      38,
+      39
+    ],
+    "plan": "7a81c4ffe93dc6f8eb6a4a34033223834aff9ae0b76d02c302ec6655e8bbede3",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0325": {
+    "injected_indices": [
+      5,
+      13,
+      30
+    ],
+    "plan": "b646323d7b0d145c64af168754edf92f951d9a2adb321e217175eabe6fec08ca",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0326": {
+    "injected_indices": [
+      31,
+      33,
+      36,
+      37,
+      40,
+      42
+    ],
+    "plan": "5fa421ebff992fc72740f1a2f40b97b7d0d4eef44f8901f86bfb03d1d7ecfd00",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0327": {
+    "injected_indices": [
+      3,
+      8,
+      9,
+      11,
+      14,
+      16,
+      18,
+      21,
+      35
+    ],
+    "plan": "5bf7b8a1ecc3521c5007dc3801807e41e43fbc1dd5e3bb00c22af279e06a92d4",
+    "secondary": {
+      "indices": [
+        8,
+        10,
+        15,
+        38
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0328": {
+    "injected_indices": [
+      5,
+      12,
+      36,
+      38,
+      41,
+      43,
+      46
+    ],
+    "plan": "a5764e2432523c3510bfcdc4d355eb6597c9c2b6e6d3ce0b5985386ce85abcf0",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0329": {
+    "injected_indices": [
+      5,
+      6,
+      9,
+      10,
+      12,
+      25,
+      34,
+      36,
+      37
+    ],
+    "plan": "75c861abd2127a3935e13e781f7ecf5a4bb5062ab37ffe34a8004d63091aa4e8",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0330": {
+    "injected_indices": [
+      1,
+      10,
+      17,
+      31,
+      41
+    ],
+    "plan": "ed4fa272d742cfbe50e7326658a404e28c146d6738b1008d2bbc90625a01eaa0",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0331": {
+    "injected_indices": [
+      5,
+      11,
+      13,
+      41
+    ],
+    "plan": "2ee7718dd2c6da8b8d8103d081755c47055b4d59fee5da7ca439c797b30e7230",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0332": {
+    "injected_indices": [
+      8,
+      10,
+      20,
+      28,
+      34,
+      40,
+      41,
+      44,
+      47
+    ],
+    "plan": "52319981771c76f6ae08e22dca6a59c207c34c07fe8f0d0db5e4fa82d796a02a",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0333": {
+    "injected_indices": [
+      0,
+      25,
+      28,
+      40
+    ],
+    "plan": "95ba57d864fac210e23ab7ba2785c042faf57439618ca025479c979e791f2845",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0334": {
+    "injected_indices": [
+      33,
+      34,
+      38,
+      39
+    ],
+    "plan": "40d33a5955f04d88f2f78ea264a86442c35fbc9e497acf4446b7b776cf91f499",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0335": {
+    "injected_indices": [
+      24,
+      26,
+      28,
+      30,
+      31,
+      33,
+      34
+    ],
+    "plan": "0167ea4bd6074216c154130fe50ab0b835705be923ea92bfca571868968247b2",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0336": {
+    "injected_indices": [
+      13,
+      24,
+      28,
+      34,
+      38
+    ],
+    "plan": "dbbbd9a5160e8bfdea98fb665e85d09654ecb6797ebf786a35d003ecf831e5c5",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0337": {
+    "injected_indices": [
+      0,
+      1,
+      20,
+      23,
+      24,
+      25,
+      33,
+      38,
+      39,
+      41,
+      46,
+      47
+    ],
+    "plan": "728668cdeca414b8459fa2081ff4991170eb33bb398751fa085d8646ee5327d8",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0338": {
+    "injected_indices": [
+      0,
+      12,
+      30,
+      39,
+      45
+    ],
+    "plan": "9874594af7d198dae9601d6026ae112876bc29c703214360038da68c3832a3f1",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0339": {
+    "injected_indices": [
+      12,
+      37
+    ],
+    "plan": "7b8ecba05b1790f53008c7702a1de2a53f5e72fe000d4c027ad5bf238c136122",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0340": {
+    "injected_indices": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      20,
+      24,
+      25
+    ],
+    "plan": "f6b2eab9c8a5f6429771b234a9c956623700b4bde407b13af7754a4a040997d5",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0341": {
+    "injected_indices": [
+      1,
+      5,
+      7,
+      12,
+      15,
+      42,
+      45
+    ],
+    "plan": "bb92999fb767a0f1523095589c11c6f626454bdc3d274042fe6a63398fa7ed74",
+    "secondary": {
+      "indices": [
+        4,
+        13,
+        46
+      ],
+      "service": "catalog",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0342": {
+    "injected_indices": [
+      21,
+      24,
+      32,
+      34,
+      45
+    ],
+    "plan": "81edce164dd89aa7cce36545004efc01d5c7fbfb6808c763eef988d9abb134d4",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0343": {
+    "injected_indices": [
+      4,
+      20
+    ],
+    "plan": "3423fd3c79831175b6443b7c6b45d925b5ef97148bd82277e2737e20e4a0bb09",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0344": {
+    "injected_indices": [
+      0,
+      1,
+      10,
+      23,
+      24,
+      26,
+      33,
+      35,
+      45,
+      46
+    ],
+    "plan": "5961cb4736fbfae76a15fb8cdd7d8abde6a3c759dd3b93cf13160b409a76309c",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0345": {
+    "injected_indices": [
+      27,
+      28,
+      40,
+      46,
+      47
+    ],
+    "plan": "54c9b7c88b5031ff3a0f4ae1de73b1129baaa361deb0a2e2154ca89fcb41db65",
+    "secondary": {
+      "indices": [
+        10,
+        14
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0346": {
+    "injected_indices": [
+      7,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15
+    ],
+    "plan": "678f8add585cc784df39b411e00d5aaac5aa032bb9c1976c07ddfc75f194a109",
+    "secondary": {
+      "indices": [
+        17,
+        25,
+        30
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0347": {
+    "injected_indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "plan": "bf4be9223d9f56bf7aea1c88a2f017c6b710a38c7e7965612314759175b80a3a",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0348": {
+    "injected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9,
+      10
+    ],
+    "plan": "0062f5a5f47de9d6ecb2dfc12dad9a821694e12b87b09c8b6709a72630f24219",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0349": {
+    "injected_indices": [
+      12,
+      18,
+      19,
+      21,
+      26,
+      34
+    ],
+    "plan": "911f13f65a62588b43c928861559787bf53de40a65bc6fee426ec2787718f554",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0350": {
+    "injected_indices": [
+      45,
+      46
+    ],
+    "plan": "a910265ba3544fbb2ec3379eb8d5c7d75aed7c28650916eeb465d2b758eeb6b8",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0351": {
+    "injected_indices": [
+      9,
+      14,
+      17,
+      18
+    ],
+    "plan": "a69a0e3664081a248717fe4cbf1e42c14134cb5a26596f16a366b8f7d0dcb9a7",
+    "secondary": {
+      "indices": [
+        0
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0352": {
+    "injected_indices": [
+      34,
+      35
+    ],
+    "plan": "eaca1fdf57afce3d6f14b7a976b113340f3fbb472ff0a4d5e83c38cde0d71fe2",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0353": {
+    "injected_indices": [
+      7,
+      14,
+      15,
+      19,
+      30,
+      33,
+      35
+    ],
+    "plan": "995e60b00b3bbb9ed0077b4346cbb6c8c5e1a24c4cc044f1a87ef6e8fde8c01f",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0354": {
+    "injected_indices": [
+      8,
+      14
+    ],
+    "plan": "bb4c943640e0d7d4c1e87020e84ef66c2c7b7043e511a261db4379ffb11d0835",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0355": {
+    "injected_indices": [
+      3,
+      5,
+      7,
+      9,
+      10,
+      11,
+      13
+    ],
+    "plan": "41cbd9f3fe1eb27db0fce5b8a60e89bc641beef40e398e19943005f1fc22e7f8",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0356": {
+    "injected_indices": [
+      2,
+      27,
+      28,
+      30,
+      34,
+      43,
+      46
+    ],
+    "plan": "8f3df590ea1750ac27b48e37b3a9b8fd9de900a71991bf50cf5d1eee3b4b0e38",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0357": {
+    "injected_indices": [
+      20,
+      28,
+      33,
+      38,
+      40
+    ],
+    "plan": "6b9d8e8a997cc140a42429ba8934f06ec359748d55e0eeb6e354996b908deb6d",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0358": {
+    "injected_indices": [
+      5,
+      10,
+      12,
+      16,
+      34,
+      36,
+      41
+    ],
+    "plan": "5f776a18144c1ffe65e087925d67de72f2d2011797396f1b2ca1c1c87c735d27",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0359": {
+    "injected_indices": [
+      1,
+      3,
+      18,
+      20,
+      38,
+      42,
+      45
+    ],
+    "plan": "db37a15f30c49b2f8b50a77cae8417a52e054e55b2d21900190461c41b3bd954",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0360": {
+    "injected_indices": [
+      1,
+      15,
+      34,
+      36
+    ],
+    "plan": "6dc8a9e25d5bb3812de92b5808951aec00afd13320e71be4b57277754d439cfd",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0361": {
+    "injected_indices": [
+      6,
+      19,
+      28,
+      44
+    ],
+    "plan": "2526d491981ae25b580d6bd36a723a6c1ce42bad38d44adce2dcec6ef29f0dd3",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0362": {
+    "injected_indices": [
+      3,
+      19,
+      21
+    ],
+    "plan": "6e6395baf8c85fa13c15ceea319a08ad6b6f0eb27de314a58c4a891ff032d837",
+    "secondary": {
+      "indices": [
+        17
+      ],
+      "service": "dispatch",
+      "type": "retry"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0363": {
+    "injected_indices": [
+      7,
+      17,
+      26,
+      33
+    ],
+    "plan": "8e8dcf1b6b27c08db57fa28047bc8a1b161ab787fb1d687efa48debe8713f32b",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0364": {
+    "injected_indices": [
+      25,
+      46,
+      47
+    ],
+    "plan": "d32ab20bd40589a9cc899bc7237ed806cadb6a7a8411cd2cc6a73df4162d17ec",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0365": {
+    "injected_indices": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      15,
+      16
+    ],
+    "plan": "0794b1417040347d867a42ba2c9c1766556e940216c7e6323139ab05d2a9cf54",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0366": {
+    "injected_indices": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      14,
+      22,
+      23,
+      34
+    ],
+    "plan": "7263ebe4da77e151de2db2982373623a1cc96f3ef25c768189c789c7fc0697f0",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0367": {
+    "injected_indices": [
+      8,
+      14,
+      22,
+      42
+    ],
+    "plan": "35d6adb1b8e3ed4cdf9e1e675feccd71f93d42b263f8be324dbbf0a4aee7fca8",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0368": {
+    "injected_indices": [
+      7,
+      25,
+      43
+    ],
+    "plan": "390e7d529af4be14bfe03dfb04dd5126e991e0aa515d2cc0014773ab11b0b7ec",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0369": {
+    "injected_indices": [
+      21,
+      24,
+      25,
+      26,
+      29,
+      31
+    ],
+    "plan": "4697c088a3ab7111daad179a46f962663616c791a21500924c07eb676d4fe35d",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0370": {
+    "injected_indices": [
+      5,
+      23
+    ],
+    "plan": "0770668de9bb45b2ca45e9f3c3b8e193f59ca17a3d975c369326fcd95e675991",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0371": {
+    "injected_indices": [
+      30,
+      32
+    ],
+    "plan": "b0270288f4a823b6c4ad514cc04b95168c81a17433369989f754c92d636632f9",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0372": {
+    "injected_indices": [
+      22,
+      23,
+      24,
+      25
+    ],
+    "plan": "95675429c3a0b56a38297d28ec9863a0d3a8d18a3aee84fa01e35e96c9007da4",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0373": {
+    "injected_indices": [
+      3,
+      15,
+      29,
+      31,
+      36,
+      39,
+      45
+    ],
+    "plan": "516184b256f9f96195b521872e971ca78d2929c8c77310d76c2298ec5e9283c5",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0374": {
+    "injected_indices": [
+      21,
+      26,
+      30,
+      31
+    ],
+    "plan": "be669c158fb2103971adf1a55db84da8578ee6a3db0ce937cb1f699bf89059f8",
+    "secondary": {
+      "indices": [
+        10
+      ],
+      "service": "quote",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0375": {
+    "injected_indices": [
+      25,
+      26,
+      27
+    ],
+    "plan": "92ba9295e0c4ef1ece63704a49e3ab3ed3edc0250e5d01073bcc87cd17f3cbf3",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0376": {
+    "injected_indices": [
+      1,
+      9,
+      19,
+      24,
+      46
+    ],
+    "plan": "4a00db33203b8800362ef7199b7cf5385995f04bb3f7a29026e2fb729576647c",
+    "secondary": {
+      "indices": [
+        4,
+        30
+      ],
+      "service": "dispatch",
+      "type": "compute"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0377": {
+    "injected_indices": [
+      20,
+      21,
+      23
+    ],
+    "plan": "6016c8047e8a9232e1961e9ffd19cc50014ac15b5dbb86dcd96102b6a67b2533",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0378": {
+    "injected_indices": [
+      4,
+      14,
+      40
+    ],
+    "plan": "ee99f8b192ab7e9fcac86b4b841d4fdb80f668c4b386dd5fb778193582ccb3bc",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0379": {
+    "injected_indices": [
+      28,
+      29,
+      32,
+      33
+    ],
+    "plan": "c6985b87be022fa3c105b92697a0492ed410d1e39ec6e66bb21f8b8ff2105700",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0380": {
+    "injected_indices": [
+      24,
+      35,
+      42
+    ],
+    "plan": "ede57412a05f54424e7c0154ce5212612a3d458bececa882585f4a45c3554e8b",
+    "secondary": {
+      "indices": [
+        34
+      ],
+      "service": "dispatch",
+      "type": "compute"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0381": {
+    "injected_indices": [
+      3,
+      4,
+      11,
+      16,
+      21,
+      30,
+      31,
+      45
+    ],
+    "plan": "f5f6876c72ec392272ebce8f34ab1b6ee7f69f81ab047058e1feb9a8a36ffc6c",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0382": {
+    "injected_indices": [
+      0,
+      3,
+      4,
+      7,
+      26,
+      31,
+      34,
+      35,
+      38
+    ],
+    "plan": "07fce2303fac873eecc6068b316c1cdf8903a294f9f187844575dcbb721ce2fa",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0383": {
+    "injected_indices": [
+      15,
+      17,
+      25,
+      31,
+      32,
+      33,
+      34,
+      36,
+      38,
+      39
+    ],
+    "plan": "69422be46e906617ec6dc784ba35c254aa2e561878e92cbaddffc920bc467fb5",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0384": {
+    "injected_indices": [
+      3,
+      20,
+      28,
+      30
+    ],
+    "plan": "dec2da3fd0583ca41ab00e3d625e2b9b2c92b751ad75320a001b8dbe853471f9",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0385": {
+    "injected_indices": [
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      22,
+      23
+    ],
+    "plan": "7b4ded7c41fd54c1d6759a20745b3abd95c3421a79d3130466617fd80d0daf2c",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0386": {
+    "injected_indices": [
+      4,
+      5,
+      7
+    ],
+    "plan": "d279a98bd798afbc9c78f7287c5eff9ad47f56d92368566833e4e55588f36cb1",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0387": {
+    "injected_indices": [
+      26,
+      27,
+      29,
+      30,
+      32,
+      33,
+      34
+    ],
+    "plan": "b04cb9e58facaae80f722890e746e4fccb63fc41a1c0ee9b6a216e63590548c2",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0388": {
+    "injected_indices": [
+      13,
+      26,
+      40
+    ],
+    "plan": "3bda95315ea797c9ab05be6d90f8e58ec78d81074302459c0185b2c6ae8ab015",
+    "secondary": {
+      "indices": [
+        41
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0389": {
+    "injected_indices": [
+      3,
+      40,
+      47
+    ],
+    "plan": "3a38af3b98f0a8fa34d1a6deac48766c44cd06956dea05618b6d6cd9f7a42342",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0390": {
+    "injected_indices": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "plan": "729c25989f24188852296bbcd6cb45b83bebe6c92f9da441b074d3da3bd4cdb7",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0391": {
+    "injected_indices": [
+      3,
+      7,
+      13,
+      30,
+      31,
+      35
+    ],
+    "plan": "4c24f67e7b9c04611d1bed2108003c277200b0cc70fa3460827b95688832b61a",
+    "secondary": {
+      "indices": [
+        0,
+        17
+      ],
+      "service": "basket",
+      "type": "compute"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0392": {
+    "injected_indices": [
+      11,
+      21,
+      34,
+      43
+    ],
+    "plan": "d383f4608fa1dda6edbd8b70e32eec2328b7c80c1ecae63157cb99d297e622f7",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0393": {
+    "injected_indices": [
+      24,
+      38,
+      39,
+      40
+    ],
+    "plan": "21262fc8f45ff03c02a92767c737cf71a8749652bc5ae881412a3158d4779005",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0394": {
+    "injected_indices": [
+      0,
+      1,
+      4,
+      8,
+      18,
+      21,
+      30,
+      36,
+      47
+    ],
+    "plan": "0d6f98b7d90bc06e42b72019f9502a2c977d9fdca61271a1c073a34961d47e98",
+    "secondary": {
+      "indices": [
+        7,
+        11,
+        12,
+        16
+      ],
+      "service": "catalog",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0395": {
+    "injected_indices": [
+      8,
+      33,
+      37
+    ],
+    "plan": "ecbed04c107cdd3d81409665a28792e237ca6062bbe9f121573548a39a7f5d9d",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0396": {
+    "injected_indices": [
+      1,
+      8,
+      21,
+      34,
+      37,
+      40
+    ],
+    "plan": "f346bb16ca2dcda51125297c44b875df0328860e6417eb9ce323bc07d2bf2c4d",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0397": {
+    "injected_indices": [
+      28,
+      30,
+      31
+    ],
+    "plan": "e65faf99a7a441a8b64841f0f63d233562db3df8a5cd69af6abb388e5169fed9",
+    "secondary": {
+      "indices": [
+        45
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0398": {
+    "injected_indices": [
+      3,
+      9,
+      12,
+      17,
+      22,
+      30,
+      33,
+      34,
+      37,
+      42
+    ],
+    "plan": "3551cc3504a1d92f5ea9fc9f6a8241c6bfa6fd2438c7d630193b21c8214e89d8",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0399": {
+    "injected_indices": [
+      4,
+      13,
+      26
+    ],
+    "plan": "e13836c3a3b60685ca0eb4b090ddf35fa64357c0893be24fa8f7ccd704bd34dc",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0400": {
+    "injected_indices": [
+      8,
+      13,
+      15
+    ],
+    "plan": "339d49c4014758e8a2bd8fa38668d070eabe66d75829d6cdad923af0aa94e8ad",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0401": {
+    "injected_indices": [
+      15,
+      27,
+      36,
+      39,
+      47
+    ],
+    "plan": "0696830d797348898b1e7e0563b40814f5aa4b0300e8f3d2db397544fe082d11",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0402": {
+    "injected_indices": [
+      16,
+      26,
+      30
+    ],
+    "plan": "99f36fba3ae01e473d30e8f705c81c2d4865224cf50ef9bc663b45c7bbb6c8da",
+    "secondary": {
+      "indices": [
+        30
+      ],
+      "service": "quote",
+      "type": "compute"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0403": {
+    "injected_indices": [
+      11,
+      13,
+      14,
+      19,
+      34,
+      36,
+      40
+    ],
+    "plan": "dfdf7827c53469e3bcad4b03c1365106847d982b22cb7744c13b03490618b060",
+    "secondary": {
+      "indices": [
+        10,
+        35,
+        44
+      ],
+      "service": "quote",
+      "type": "reject"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0404": {
+    "injected_indices": [
+      17,
+      19
+    ],
+    "plan": "908611647ce2966007dd6d873c58e1bccf330dd2aecdb1a88b4c2078b4df9d52",
+    "secondary": {
+      "indices": [
+        27
+      ],
+      "service": "charge",
+      "type": "compute"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0405": {
+    "injected_indices": [
+      5,
+      10,
+      11,
+      21,
+      29
+    ],
+    "plan": "89aa852502fb794924322409babfbce41aa05a30be38bc72e5740d0e93bcf56d",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0406": {
+    "injected_indices": [
+      12,
+      37,
+      38,
+      42,
+      43
+    ],
+    "plan": "c6928216676f46575e7fbaf4c29927a2045850dfd578fbeca5fb9462d02ea6f1",
+    "secondary": {
+      "indices": [
+        14,
+        41
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0407": {
+    "injected_indices": [
+      2,
+      29
+    ],
+    "plan": "d5cc6f40886f2e2fca59a6ac34d263f9b9014a702c275b319cf13c2dcb6adc4e",
+    "secondary": {
+      "indices": [
+        47
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0408": {
+    "injected_indices": [
+      23,
+      31,
+      38,
+      43,
+      46
+    ],
+    "plan": "1542d759a4a28db435f79604cad6157c148505162964559251e3ae358f36283e",
+    "secondary": {
+      "indices": [
+        29,
+        46
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0409": {
+    "injected_indices": [
+      3,
+      5,
+      6,
+      8,
+      18,
+      29,
+      33,
+      38,
+      47
+    ],
+    "plan": "6a2a062f2b1b8596cf9fd0e572b7318c0d68f1107b471451a275ed22102104c6",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0410": {
+    "injected_indices": [
+      4,
+      5,
+      7,
+      8,
+      12,
+      13,
+      16,
+      17,
+      20
+    ],
+    "plan": "0aa080fbe163f2009388d2f0354b551428d09e9ec02f47d083f076fa5ca172c6",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0411": {
+    "injected_indices": [
+      18,
+      32,
+      45
+    ],
+    "plan": "80257669129482a646114bb2b076eff14acfa651cc347e6c62dadcadca278c25",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0412": {
+    "injected_indices": [
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "plan": "9fa18fd92ee12df6a4b0993b931b79f778e00a6b14beb77ac240a47cfa0e6665",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0413": {
+    "injected_indices": [
+      7,
+      14,
+      18,
+      27,
+      34,
+      36,
+      43
+    ],
+    "plan": "91ba088aea51e0d33c997596f39927cafdd543b952fa4ad5c79383a59415fc84",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0414": {
+    "injected_indices": [
+      23,
+      36,
+      37
+    ],
+    "plan": "f9ba85dfe68bb5266b52759f9c962e21d48830111a9fec4e91ccec952aab454e",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0415": {
+    "injected_indices": [
+      9,
+      11,
+      12,
+      13,
+      16,
+      17,
+      21,
+      24,
+      26,
+      30,
+      31,
+      32
+    ],
+    "plan": "a109aa6d3a01d996ac1a363f7ceef5275405cf2bc885a5beca6748db18359780",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0416": {
+    "injected_indices": [
+      20,
+      24,
+      31,
+      46
+    ],
+    "plan": "5f2c0a6f2b18d8cb98ce1ffffc703d7492b81096c64067585eba10bae6036f8a",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0417": {
+    "injected_indices": [
+      16,
+      17,
+      18,
+      19,
+      21
+    ],
+    "plan": "d98f11d90db1bae5183434e596050cb1e7ec59f71d94a0ab22d33533ec076891",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0418": {
+    "injected_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "plan": "557c4fbaf3f86f8503120ffa1c7bb40349915ea7ac229d1cf046deed6839e762",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0419": {
+    "injected_indices": [
+      15,
+      26,
+      38
+    ],
+    "plan": "a2d9979374228dd15a2f2312296db36c70af4696b29f39f45e0f850559dbd6fd",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0420": {
+    "injected_indices": [
+      13,
+      17,
+      24,
+      25,
+      26,
+      27,
+      31,
+      35,
+      36
+    ],
+    "plan": "e231a68f8aae2b32d59d0ade4e4653165489d58ed68ae74bb138cc5a1e0d1b71",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0421": {
+    "injected_indices": [
+      16,
+      19,
+      20,
+      22,
+      25,
+      26,
+      27,
+      28,
+      31
+    ],
+    "plan": "0b34463e4b2da213c21355d78057bccf3cf48e80ed13926e8f08cc0ebca847e7",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0422": {
+    "injected_indices": [
+      1,
+      4,
+      5,
+      7,
+      12,
+      17,
+      22,
+      35,
+      37,
+      38,
+      44,
+      47
+    ],
+    "plan": "bf20b91c853d64353d3841731ecdecf51f90280d6c2e6f2d36d633765ff454b4",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0423": {
+    "injected_indices": [
+      9,
+      12,
+      13,
+      14,
+      17,
+      18
+    ],
+    "plan": "bc7ac659ac8c0b51c7aa95598575263374d79e44777395ec063038adc1677c77",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0424": {
+    "injected_indices": [
+      1,
+      2,
+      5,
+      6,
+      8,
+      27,
+      30,
+      31,
+      45,
+      47
+    ],
+    "plan": "b6c4608a5a6b60e6377855ecbad042a0c88d5aa3824e6f6a96eabdbafe2ba4e2",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0425": {
+    "injected_indices": [
+      2,
+      9,
+      13,
+      23,
+      30,
+      31,
+      35,
+      40,
+      42,
+      47
+    ],
+    "plan": "f166f438e5157c3fac73b0a9daa6b9c99a210154deda228d6d8521a5523ff8f9",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0426": {
+    "injected_indices": [
+      16,
+      26,
+      27,
+      38
+    ],
+    "plan": "8405455f157fbf9727a24b7cf648f0c407cf3a97998ff10f62a19837c9bcd485",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0427": {
+    "injected_indices": [
+      37,
+      38
+    ],
+    "plan": "f3568601733cadc1a9dc27bfe6d3c8737dc3da987b194838232651d98d971e20",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0428": {
+    "injected_indices": [
+      0,
+      1,
+      21,
+      33,
+      37,
+      39
+    ],
+    "plan": "4a2d25ab74619d9ecb491fe833775ba36900e12027c7ef101eca3c83132728b2",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0429": {
+    "injected_indices": [
+      2,
+      15,
+      17,
+      30
+    ],
+    "plan": "26b68d507a4adbd2da922791b024ca0be71a002006cfb45a1d110b8fba51e2d6",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0430": {
+    "injected_indices": [
+      3,
+      13,
+      14,
+      18,
+      23,
+      39,
+      41
+    ],
+    "plan": "7a5a0f75138672c3f5ae93c3b7f6192d37053197988f73636c17504c9b7eee7f",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0431": {
+    "injected_indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "plan": "e709704456a052ba8af70264fe428a41f9857c39709af40ff984c625e82923b1",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0432": {
+    "injected_indices": [
+      30,
+      31,
+      32,
+      33,
+      37,
+      39
+    ],
+    "plan": "1233d7bf803f1c0d52bda56467ee01a5447552fbf419815be1b35ef62c589e3c",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0433": {
+    "injected_indices": [
+      8,
+      17,
+      18
+    ],
+    "plan": "a2cde4847346cd7c0f2c50c4d8a6ebe67bdde5abc37b99cbd010e51ab3ce48a0",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0434": {
+    "injected_indices": [
+      1,
+      6,
+      7,
+      9,
+      11,
+      12,
+      20,
+      41,
+      44
+    ],
+    "plan": "57b4b4bd91240fa9af5467355e42a056a3cfcbd1d280b8a4cf5061065b20c596",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0435": {
+    "injected_indices": [
+      3,
+      21,
+      29
+    ],
+    "plan": "742572661288cfe941aaae668d22c3261b1427b9242c721430967bfda6df401d",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0436": {
+    "injected_indices": [
+      16,
+      24,
+      29,
+      36,
+      42
+    ],
+    "plan": "46227c25a15411baeb5d6dd6638575c5f46645d2e08f22dff3f75b52f6068e12",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0437": {
+    "injected_indices": [
+      1,
+      4,
+      5,
+      7,
+      10,
+      12,
+      15
+    ],
+    "plan": "59fb1069dc51e73ce528559a127c7e5bd4780f4119bc5e1dacce58e65d384fda",
+    "secondary": {
+      "indices": [
+        2,
+        21,
+        27
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0438": {
+    "injected_indices": [
+      3,
+      11,
+      15,
+      31,
+      37
+    ],
+    "plan": "8886a948e65fde7ba6a222589f63538ef8c173baee64f3f7e59034c2e381830a",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0439": {
+    "injected_indices": [
+      2,
+      24,
+      45
+    ],
+    "plan": "fc695c390e2a91f6dee4d033d88cee6025b79a44176d42986de99c33227df943",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0440": {
+    "injected_indices": [
+      8,
+      13,
+      14,
+      16,
+      25,
+      34
+    ],
+    "plan": "ca748d57f74cbc2bd7d0242c4042f27d0b7e0796a13b97d443c212d17db537cc",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0441": {
+    "injected_indices": [
+      18,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "plan": "8e5f4a3608ddd24656e3541cc6b5835e8de012f2768deb33d3b9fc057f743219",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0442": {
+    "injected_indices": [
+      13,
+      14,
+      15,
+      17,
+      18,
+      19
+    ],
+    "plan": "487c18bd3ea3cbe8e3826e68b32076e40e9aefe65521066218a717202914805a",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0443": {
+    "injected_indices": [
+      1,
+      3,
+      6,
+      9,
+      13,
+      14,
+      23,
+      24,
+      26,
+      32,
+      42,
+      44
+    ],
+    "plan": "4f0fc7880fe626ed8e00873637812aafbd6411a59477b0cb35b24f6fae94cb19",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0444": {
+    "injected_indices": [
+      15,
+      39,
+      44
+    ],
+    "plan": "af1d1db83a9cf7dffc3fcd00ee2780193d33e78f578aed0b6a00bfbfc1ed9370",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0445": {
+    "injected_indices": [
+      22,
+      23,
+      26,
+      29,
+      36,
+      42,
+      44
+    ],
+    "plan": "1436d5d8235d0e6ed1909c6250f14fb4ad0924e6b9ee537a07e8eb98a90144e9",
+    "secondary": {
+      "indices": [
+        21,
+        25,
+        44
+      ],
+      "service": "stock",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0446": {
+    "injected_indices": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "plan": "9a66ad19f1d63a0484322096b3a5701921aca8d343d2131742c66c7549e24b23",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0447": {
+    "injected_indices": [
+      5,
+      7,
+      12,
+      16,
+      22,
+      24
+    ],
+    "plan": "09e57446e7a3ba8286f35bf7e945aa6156f2a0223d65a8ea37718ecad9a68dcb",
+    "secondary": {
+      "indices": [
+        15,
+        17
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0448": {
+    "injected_indices": [
+      26,
+      27,
+      28,
+      31,
+      32,
+      33,
+      36,
+      37,
+      38
+    ],
+    "plan": "a38d06f098c6545114ae6f03a62c1f3d633a1485b6b9bd03486c68b160646355",
+    "secondary": {
+      "indices": [
+        7,
+        20,
+        29,
+        33
+      ],
+      "service": "dispatch",
+      "type": "retry"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0449": {
+    "injected_indices": [
+      30,
+      34,
+      36,
+      37,
+      40,
+      45
+    ],
+    "plan": "d47b79ce4919669f2c5d93125e65ee678b97ea11178032aac9f4704f24b57186",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0450": {
+    "injected_indices": [
+      1,
+      6,
+      12,
+      23,
+      25,
+      30,
+      46
+    ],
+    "plan": "ddb4613b6a4851632e95578a4614dad85da382533e6b97c918cdc1a039005a23",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0451": {
+    "injected_indices": [
+      23,
+      34
+    ],
+    "plan": "e29ed27ff4c3d45f4c129467ecbc3bef15b1fc662f816c9bc8888c0c0fd085e9",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0452": {
+    "injected_indices": [
+      5,
+      12,
+      26
+    ],
+    "plan": "f8ae19c3983b60bf3e651f489bdf2c6b04f0953d74ab966f7328a207abcff516",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0453": {
+    "injected_indices": [
+      23,
+      24,
+      25,
+      26
+    ],
+    "plan": "6a66ee66577e1bb0b845a6a72cec16fc4d3c9cc84f9dd60ad5a6cc417248849d",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0454": {
+    "injected_indices": [
+      7,
+      9,
+      14,
+      23,
+      27,
+      29
+    ],
+    "plan": "d00d9c5a27fd4630a87f09867f445de46e7c38cddc7ca0363d8732ba0308f79d",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0455": {
+    "injected_indices": [
+      12,
+      19,
+      37,
+      38,
+      44,
+      47
+    ],
+    "plan": "b3f4ab65d7ec465f0fa3cf02dd32fef6556f37e84e31eea0065c9450ad84ce80",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0456": {
+    "injected_indices": [
+      8,
+      10,
+      18,
+      24,
+      28,
+      37,
+      38,
+      47
+    ],
+    "plan": "283e8b6548d80963bf5d74fd072adcdf3c1c1dd518f6a9ae18a4086d17c77a32",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0457": {
+    "injected_indices": [
+      41,
+      42,
+      43,
+      45,
+      46,
+      47
+    ],
+    "plan": "390781bbb479c3e6babdd320d95209f0ce69456f6d0e47f5a19b860bb55b9fb1",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0458": {
+    "injected_indices": [
+      11,
+      25,
+      39
+    ],
+    "plan": "45695be6ab6650fe0618f800f6969fee818bade9876212c621d4effbfeb1c4a7",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0459": {
+    "injected_indices": [
+      1,
+      6,
+      13,
+      15,
+      20,
+      25,
+      27,
+      28,
+      30,
+      32,
+      42,
+      45
+    ],
+    "plan": "c317dfe2261a37fff580d1e53f2b8f2ebc9bb43ff0ef544f7738a4206a77edf2",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0460": {
+    "injected_indices": [
+      2,
+      20,
+      22,
+      25,
+      31,
+      35,
+      37
+    ],
+    "plan": "c72ed26211dfca949334037b75186cc8995b9c109dd11aa772f783877cd12939",
+    "secondary": {
+      "indices": [
+        8,
+        24,
+        39
+      ],
+      "service": "charge",
+      "type": "retry"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0461": {
+    "injected_indices": [
+      3,
+      5,
+      7,
+      9,
+      15,
+      25,
+      38,
+      42,
+      44
+    ],
+    "plan": "be46f3b7a3c11ed2fead2fab0dc91086542ee0106513e1da6e7c963b03cada81",
+    "secondary": {
+      "indices": [
+        13,
+        17,
+        33,
+        47
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0462": {
+    "injected_indices": [
+      20,
+      24,
+      26,
+      29,
+      30
+    ],
+    "plan": "39d896cc08c6c2ae36d0bd3b5542424d38713f47f1d2dbbd9f58c8ed4938ecc7",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0463": {
+    "injected_indices": [
+      19,
+      20,
+      22,
+      26,
+      29,
+      31,
+      33,
+      35,
+      37
+    ],
+    "plan": "33ada7cf5fd76f0a8f78e5a98184967e380763d933d06f908bd88f22d97f286d",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0464": {
+    "injected_indices": [
+      5,
+      13,
+      23,
+      27,
+      38,
+      40,
+      41
+    ],
+    "plan": "84cb54e1c359f0670ceb665c3741f4f8daf54a89e079b7881f2b92966083414f",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0465": {
+    "injected_indices": [
+      25,
+      26,
+      27,
+      28,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "plan": "de413c4d5f107a364c400802c31f4a05b3955861d5a37676c8c9b7ba1b3a4c01",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0466": {
+    "injected_indices": [
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "plan": "ce619cffdf414aa9cfac38728dbacbfda9a591eccfcf14c85cc44e77d541787b",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0467": {
+    "injected_indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "plan": "31b954f989a756bda87e599ad76a540b6678879b6f61ae82d99e870d3777cc97",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0468": {
+    "injected_indices": [
+      6,
+      8,
+      9
+    ],
+    "plan": "887cbefb48d179d0f668dc2533a5799027490c29868d3c2f6b6ed30c551e8191",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0469": {
+    "injected_indices": [
+      31,
+      32
+    ],
+    "plan": "553c77f7026acd7102c6fb408fa039d39d1e41bd85017581cfea7094641546d1",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0470": {
+    "injected_indices": [
+      7,
+      17,
+      19,
+      29,
+      33,
+      36,
+      46
+    ],
+    "plan": "e04baa6456133f146bb260739f3e6b67075257bcec5f2a3f21e5b1de46748354",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0471": {
+    "injected_indices": [
+      28,
+      31
+    ],
+    "plan": "6b37cc90aa986ec08311e2a9c3c465230b8d05afe0df34dccf223b9b5175d68a",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0472": {
+    "injected_indices": [
+      5,
+      6,
+      11,
+      12,
+      16,
+      17,
+      22,
+      24,
+      26
+    ],
+    "plan": "1fd78973966d8d1c7a813ba543b6d8e3e5a47b62096745f33c5a83dd998b296a",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0473": {
+    "injected_indices": [
+      43,
+      44,
+      47
+    ],
+    "plan": "68b7a261382c948f50c7d32857177a0cfac6a6d1fe71378d49d0606939bf8e5c",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0474": {
+    "injected_indices": [
+      1,
+      12,
+      14,
+      21,
+      22,
+      24,
+      31,
+      42,
+      46
+    ],
+    "plan": "ceb0b05be84e4573d351190a34e2750ecd595edfecaf6bd0bbe70f79f1be9cb4",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0475": {
+    "injected_indices": [
+      2,
+      4,
+      5,
+      7,
+      41
+    ],
+    "plan": "0565642a554afbb49d3aeffe341989053bc7e22a6c4ad739f5f9f579e172c2a9",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0476": {
+    "injected_indices": [
+      7,
+      15,
+      24,
+      28,
+      32,
+      45,
+      46
+    ],
+    "plan": "56e9c02c9a17dda1a754b0f1b9ff0c54d4f3acbb382f5fbbb5ddc678fa60e93b",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0477": {
+    "injected_indices": [
+      30,
+      34,
+      36,
+      37,
+      38
+    ],
+    "plan": "221a2d0a9a2155922f39e7505e17bb239327ddf9b50fb965d513fe708ff8931a",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0478": {
+    "injected_indices": [
+      31,
+      32,
+      33,
+      34,
+      36
+    ],
+    "plan": "7b6aeb8d2405320a09bc8f7b0ff689ec2f38404797ee4cc300378f27066f616a",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0479": {
+    "injected_indices": [
+      2,
+      22,
+      27
+    ],
+    "plan": "7214fa834d027fb435097df9243a083aa1749865b75ef79d853ca61df8a897d4",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0480": {
+    "injected_indices": [
+      9,
+      11,
+      16,
+      28
+    ],
+    "plan": "f3e5095137e39bf7d8a10616bdbdd5bed43820b0b2fd984df6699617025ba711",
+    "secondary": {
+      "indices": [
+        23
+      ],
+      "service": "charge",
+      "type": "reject"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0481": {
+    "injected_indices": [
+      0,
+      22,
+      36,
+      38
+    ],
+    "plan": "62b6ffd92697fa7a0f1d36d30664a8e2ece4790fecfcbed6dd94265d98d61075",
+    "secondary": {
+      "indices": [
+        36
+      ],
+      "service": "charge",
+      "type": "retry"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0482": {
+    "injected_indices": [
+      6,
+      8
+    ],
+    "plan": "ceb89c59ea01f47f1fb93ea26dd1584d25b4bbc1f6f4c69b75963d8e36c708cb",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0483": {
+    "injected_indices": [
+      33,
+      34,
+      36,
+      37,
+      38
+    ],
+    "plan": "1b851571ddb74b27926a9990258ba8d12e0153c5965b2c5b8e123ce637cd0c7a",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0484": {
+    "injected_indices": [
+      5,
+      13,
+      33,
+      39
+    ],
+    "plan": "87f851a769bf020fa756083240ae664693aae12741e23e933a3dfd9611b1a12c",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0485": {
+    "injected_indices": [
+      5,
+      12,
+      13,
+      14,
+      15,
+      18,
+      22,
+      34,
+      38
+    ],
+    "plan": "707ddd6d454f14995b16349e8a8ba90eab7ee0dab5cb08163894d09a3f8736da",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0486": {
+    "injected_indices": [
+      4,
+      17,
+      18,
+      27,
+      39
+    ],
+    "plan": "4f737c6249f9193e1b976fa0044fef411b26b0211aa96ecaa85fe881371b92f2",
+    "secondary": {
+      "indices": [
+        23,
+        26
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0487": {
+    "injected_indices": [
+      3,
+      5,
+      9,
+      28,
+      43
+    ],
+    "plan": "2ea4faa1f54a9fe96138a78f52a215beb200590e1d56d2ebd23bc7ddb9a44029",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0488": {
+    "injected_indices": [
+      10,
+      13,
+      15,
+      18
+    ],
+    "plan": "e529c023178161ac0bbe19cd27e0950c31d4346543813ec86b0a972e2a1dbcad",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0489": {
+    "injected_indices": [
+      4,
+      5,
+      6,
+      21,
+      22,
+      39,
+      40,
+      41
+    ],
+    "plan": "77be5210c63b7a7efcbc65a1011f8e32332903dbf0575fca18e920b5ee58e432",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0490": {
+    "injected_indices": [
+      7,
+      17,
+      23,
+      24,
+      29,
+      35,
+      38,
+      42,
+      46
+    ],
+    "plan": "9c9783b3bd070dc3368e72880efb5b364d0a9d5c7a5c0cd433e8b10e85b7950c",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0491": {
+    "injected_indices": [
+      17,
+      18,
+      20,
+      22,
+      23,
+      26,
+      27,
+      28
+    ],
+    "plan": "178d41fe53252c7500cc44b963fc02a4d618c35bbb769b2f279b53249f44f7ea",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0492": {
+    "injected_indices": [
+      5,
+      13,
+      15,
+      22,
+      32,
+      43
+    ],
+    "plan": "3b52ca4fd2946fe5c84538532ed8dbf0e50107afb2df4820000ec24c14de8159",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0493": {
+    "injected_indices": [
+      39,
+      41,
+      42,
+      44
+    ],
+    "plan": "74c9113fb940679959fbae589fc62810a27f731cca15caf0a852b336fb52fc90",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0494": {
+    "injected_indices": [
+      25,
+      27,
+      28
+    ],
+    "plan": "2e09dc2da821ebad13dca8d565c7840f5d0c39e070d32549f51d6ebca4aa93fb",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0495": {
+    "injected_indices": [
+      6,
+      11,
+      13,
+      16,
+      24,
+      27,
+      35,
+      47
+    ],
+    "plan": "6a48310be19aece810320f623c6f6bbd11728a76283d53b0c334ef244e6eca6f",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0496": {
+    "injected_indices": [
+      7,
+      34
+    ],
+    "plan": "f778f7f62d37119f2598873888004bf9a003a957133b86a5d0f9ab0e67224bc4",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0497": {
+    "injected_indices": [
+      12,
+      14,
+      17,
+      19,
+      21,
+      25,
+      27,
+      28,
+      29,
+      31
+    ],
+    "plan": "15e53f4aae033a45c3a061e52d41943d64db97500428201dcdd2be96334cd68e",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0498": {
+    "injected_indices": [
+      0,
+      4,
+      6,
+      8,
+      15,
+      17,
+      23,
+      29,
+      33,
+      36,
+      38,
+      39
+    ],
+    "plan": "15561919e1f6b60a9cc6454e40089beaab16b6f5b4cddc6fbe605d1288524fb6",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0499": {
+    "injected_indices": [
+      0,
+      35
+    ],
+    "plan": "e13a30b07b0f9cceeb70413f885ffc89fd02ee3fd4608d9719ef03d405848978",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0500": {
+    "injected_indices": [
+      0,
+      1
+    ],
+    "plan": "e67e36e91c3e9d857835f2c54c221fa6ce0e47d0f7ba14175a36526e9cb83c76",
+    "secondary": {
+      "indices": [
+        20
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0501": {
+    "injected_indices": [
+      6,
+      28,
+      31
+    ],
+    "plan": "50f44d6e9b80983471022083ecd881dfb9944af2f3463ff9cd3227f2dbcc0d91",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0502": {
+    "injected_indices": [
+      5,
+      10,
+      16,
+      21,
+      26,
+      36,
+      45
+    ],
+    "plan": "75ec4ab710250bd71927b20952e728cad7d00bd4225a36e6863c50e94970ed28",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0503": {
+    "injected_indices": [
+      26,
+      32,
+      34,
+      38,
+      39,
+      41
+    ],
+    "plan": "964a8188f15a7de73331c2700b7e0fff97ee58c1d953d325847020fa0ad4b096",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0504": {
+    "injected_indices": [
+      0,
+      8,
+      33,
+      36,
+      38,
+      41,
+      46,
+      47
+    ],
+    "plan": "0798d3bf569509aa120270b9affb84de2034d4e33164ce402f5ccaf528885252",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0505": {
+    "injected_indices": [
+      30,
+      31,
+      34,
+      35
+    ],
+    "plan": "09bb634af461203218bf921a72c4eca5af533ea0a91244edc471256fd35be287",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0506": {
+    "injected_indices": [
+      0,
+      8,
+      11,
+      29
+    ],
+    "plan": "80b17d56c1616ba512c03e9be719864a40d2805b6ce570dc2cf24e5edb857810",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0507": {
+    "injected_indices": [
+      1,
+      5,
+      6,
+      16,
+      17,
+      18,
+      30,
+      37,
+      40
+    ],
+    "plan": "05bdfe178432f58a141802c074776b1aa5fac35ce3707bf57e300c5996a8c254",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0508": {
+    "injected_indices": [
+      19,
+      21,
+      24,
+      28
+    ],
+    "plan": "e43dcac93bbbde5aa77873e9de25e3c531c994fe6ff442319471e4b616dcc93a",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0509": {
+    "injected_indices": [
+      23,
+      24,
+      26,
+      27,
+      28,
+      29
+    ],
+    "plan": "76c9fed3d37d508d1ea967a10b6986d5cbe88329675039ba3c773e6d8f6f36df",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0510": {
+    "injected_indices": [
+      0,
+      3,
+      5,
+      10,
+      11,
+      15,
+      22,
+      30,
+      35,
+      39,
+      44,
+      46
+    ],
+    "plan": "90f4a0cd8d87cd2ad55db1e78b723d0c6bd650fd0690a6a06947b699c4cc42fc",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0511": {
+    "injected_indices": [
+      11,
+      23,
+      38
+    ],
+    "plan": "406809fe043dd5dfa63bedaa7b06e4540efc5fe0618a8c641ea6614d77091f5b",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0512": {
+    "injected_indices": [
+      19,
+      20,
+      33,
+      39,
+      43,
+      44
+    ],
+    "plan": "de4ef29fe981bd90bd305d99d1d42a5893b1eee07ce3b60428e120dd3a8362e6",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0513": {
+    "injected_indices": [
+      11,
+      13,
+      22,
+      37,
+      38,
+      41,
+      45
+    ],
+    "plan": "ddba78f5dcab4d1bf56b79f8defb4ceb4546eb22874c2d36b8570ac65c3b54cf",
+    "secondary": {
+      "indices": [
+        5,
+        8,
+        15
+      ],
+      "service": "catalog",
+      "type": "retry"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0514": {
+    "injected_indices": [
+      2,
+      21,
+      24,
+      37,
+      41
+    ],
+    "plan": "e4a52c4bc6166763ee71a1bc913a298958db75e1c374215132c70bedf2897a45",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0515": {
+    "injected_indices": [
+      10,
+      21,
+      37
+    ],
+    "plan": "c7d99087650abaead58f14227582ed48e6d5956ee2356025ca0b6e9ba21c1a29",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0516": {
+    "injected_indices": [
+      18,
+      22,
+      34,
+      35,
+      36
+    ],
+    "plan": "309cf6650eaf931758e5358dafbb2cc8acf2ee4415a099bf4cc4a01fa0ea0edd",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0517": {
+    "injected_indices": [
+      10,
+      12,
+      13,
+      14
+    ],
+    "plan": "1582b5018a3910648fe5a5cf5842adc850846b8080103f75c6929127de5cce79",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0518": {
+    "injected_indices": [
+      1,
+      6,
+      19,
+      22,
+      30,
+      36
+    ],
+    "plan": "83367509c6fc20dbaca5b6b5a90614f0db37f78a0aed0c1ed9cd849dc36078b8",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0519": {
+    "injected_indices": [
+      2,
+      24,
+      25,
+      27,
+      30,
+      31,
+      32,
+      42,
+      45
+    ],
+    "plan": "8c3b4a2db92710e6a0615ca154cfd72c85e22f06261df5aef8e9f3ead17f89c7",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0520": {
+    "injected_indices": [
+      2,
+      4,
+      14,
+      15,
+      18,
+      19,
+      20,
+      26,
+      27,
+      28
+    ],
+    "plan": "8c6be0c1733977a6b0859f88b8ccb16e2061195f55917b873f4ed902b13bc419",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0521": {
+    "injected_indices": [
+      1,
+      5,
+      10,
+      12,
+      21,
+      28,
+      35,
+      39,
+      43
+    ],
+    "plan": "bbf8f39c804e025fb48ce8249dc6cb15cfb1b2f96df8888ecbd6b0f58dc776ff",
+    "secondary": {
+      "indices": [
+        23,
+        26,
+        37,
+        43
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0522": {
+    "injected_indices": [
+      2,
+      5,
+      11,
+      15,
+      17,
+      27,
+      29,
+      32,
+      47
+    ],
+    "plan": "65940a48bde188a1c0468e9cffdf31d5b9cfd15cacf53dec84ed385514680f6a",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0523": {
+    "injected_indices": [
+      7,
+      14,
+      17,
+      18,
+      26,
+      28,
+      30,
+      44,
+      47
+    ],
+    "plan": "03b03cd2d62f0072e063211b24c93dac655ecbcf1ec403a904ef8111443089bb",
+    "secondary": {
+      "indices": [
+        4,
+        8,
+        22,
+        41
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0524": {
+    "injected_indices": [
+      6,
+      8,
+      10,
+      11,
+      12
+    ],
+    "plan": "453daaab3139806e028333b55a0f0ded10016945cb78aeaefc6bddcd6f812f12",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0525": {
+    "injected_indices": [
+      23,
+      27,
+      28,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "plan": "e3e7aadd646f94de7d527b90925fc065134db401322e2278121f1929166025e6",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0526": {
+    "injected_indices": [
+      0,
+      13,
+      14,
+      33,
+      39,
+      45,
+      47
+    ],
+    "plan": "a0edba1b91a361ed99a4ffb091d4ca577f5f393e4988710a0edb990db493cbf5",
+    "secondary": {
+      "indices": [
+        21,
+        25,
+        30
+      ],
+      "service": "stock",
+      "type": "retry"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0527": {
+    "injected_indices": [
+      17,
+      26,
+      28,
+      35,
+      36,
+      37
+    ],
+    "plan": "97d2d3c23e2f393ccbf22c398415652f803795f2245a0e3647807829d4c42982",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0528": {
+    "injected_indices": [
+      14,
+      22,
+      24,
+      26
+    ],
+    "plan": "167c00821f490e57486106893cc33590e041399ae4d5c946727b59305ea14454",
+    "secondary": {
+      "indices": [
+        30
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0529": {
+    "injected_indices": [
+      6,
+      23,
+      29
+    ],
+    "plan": "6c60a009fda8d2813bd0e1bae5d77cad223314da67daf8060c05a5a6230c7505",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0530": {
+    "injected_indices": [
+      1,
+      2,
+      6,
+      8,
+      18,
+      26,
+      28,
+      31,
+      36
+    ],
+    "plan": "3a06cd209f7b4eda41634797ed535d136f1a5115b59c39e6bf60362b9356b76c",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0531": {
+    "injected_indices": [
+      23,
+      30,
+      38
+    ],
+    "plan": "cf22873d7f21ce8fb69ddfe21c73a6f4873cc8b0b35ad36262904b3f91a16b8c",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0532": {
+    "injected_indices": [
+      5,
+      20,
+      21,
+      26
+    ],
+    "plan": "55c1effe59eecb43c0bc323b8c202c45b42c14ead68570c03a39e987178d1241",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0533": {
+    "injected_indices": [
+      10,
+      14,
+      17,
+      21,
+      23,
+      29
+    ],
+    "plan": "da201ce4239183c8cbf0f3e875dd63caad77d9f40bb50cb98e098e6deedb0eec",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0534": {
+    "injected_indices": [
+      1,
+      3,
+      4,
+      16,
+      37,
+      42,
+      43
+    ],
+    "plan": "886bc9a22163c5fce71e668094f9bac202c623052e89ab37f999b712891c44da",
+    "secondary": {
+      "indices": [
+        10,
+        30,
+        33
+      ],
+      "service": "basket",
+      "type": "wait"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0535": {
+    "injected_indices": [
+      6,
+      34,
+      42
+    ],
+    "plan": "3d0bdcb1d6221a7dd26642d71e856744a8779019c85e643bc8fcc1505cdb3a7e",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0536": {
+    "injected_indices": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7
+    ],
+    "plan": "2c1ac7c8e9b33a8756fadf29d521f5ba2c12f28a01412c8bd8630d496707b665",
+    "service": "dispatch",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0537": {
+    "injected_indices": [
+      6,
+      8,
+      9,
+      12,
+      17,
+      24,
+      27,
+      36,
+      43
+    ],
+    "plan": "ed1c21f581db238a8a404ebb4c979b5abfe33b35b3ef37a49824c2b8e4f55f1a",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0538": {
+    "injected_indices": [
+      11,
+      33,
+      35
+    ],
+    "plan": "67df62f77811f43300c23a1f04422394c0a5fc1f2a5f8845f465b35bf99b0719",
+    "secondary": {
+      "indices": [
+        38
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0539": {
+    "injected_indices": [
+      3,
+      4,
+      10,
+      20,
+      26,
+      31,
+      34
+    ],
+    "plan": "0fb6ab1d5cf6376b00f11499d49e10c49e73a0c9a2923597a494d920a79ae974",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "wait"
+  },
+  "test-0540": {
+    "injected_indices": [
+      7,
+      9,
+      24,
+      26,
+      40,
+      46
+    ],
+    "plan": "cfb46650b8052e45776e69d12c63ab2702d0cdf96772d8402f5e32329ac69312",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0541": {
+    "injected_indices": [
+      19,
+      23,
+      28,
+      29,
+      40,
+      42
+    ],
+    "plan": "a868ca3c26a5ab7ad11d6f5bc3416ea2a01f94f98a6aae4e48c7f385e599ac0e",
+    "secondary": {
+      "indices": [
+        1,
+        45
+      ],
+      "service": "basket",
+      "type": "reject"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0542": {
+    "injected_indices": [
+      36,
+      38
+    ],
+    "plan": "0e4d3eae3d87e1348be486a1bfd7d129643ea58eb8c589aee46bd782aa8576ac",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0543": {
+    "injected_indices": [
+      2,
+      44,
+      47
+    ],
+    "plan": "70efdbaeb7928b41dd382e7955a07b6e632e84ab9e8a654b19d80c64dee6693f",
+    "secondary": {
+      "indices": [
+        24
+      ],
+      "service": "basket",
+      "type": "retry"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0544": {
+    "injected_indices": [
+      6,
+      13,
+      25,
+      27
+    ],
+    "plan": "07a275383c9f1ef6fd58541f14404c4e485dcfa19541ddb3f7fdb76f1c295fbe",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0545": {
+    "injected_indices": [
+      36,
+      39,
+      40,
+      43,
+      44
+    ],
+    "plan": "26882f4474ce4144a19d9d8f9fec4fb768cb75a002511d02f645c7cac06556c7",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0546": {
+    "injected_indices": [
+      15,
+      19,
+      20
+    ],
+    "plan": "da36ae3248192b0e51d9c034e117eefc1278309b4a928c5c85a30448c23b6115",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0547": {
+    "injected_indices": [
+      12,
+      18,
+      21,
+      31,
+      45,
+      47
+    ],
+    "plan": "7f917dfb2a68d21bf03e1e853edd37016fb20c4a50396b239c98284b30874c3b",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0548": {
+    "injected_indices": [
+      3,
+      27,
+      38
+    ],
+    "plan": "502ba2f1a6409e898a713fcdcb62dd960cef1cde40511b142efa1ea79d4dbc44",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0549": {
+    "injected_indices": [
+      1,
+      2,
+      3,
+      16,
+      21,
+      27,
+      33,
+      35,
+      39,
+      47
+    ],
+    "plan": "ddbe21cca26b9b545e2fcc1ecfc6aac0ead1081af9479025ab391f90916b6db5",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0550": {
+    "injected_indices": [
+      0,
+      3,
+      18,
+      24,
+      32,
+      34,
+      42
+    ],
+    "plan": "660494822f70ea6e5b79cc083cd3663326514886970d0d1b9f54eec6488bdecc",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0551": {
+    "injected_indices": [
+      11,
+      38
+    ],
+    "plan": "99a7842245ad640fae627fc55ea93a38082d88cd1b83d3e7992f25d16dbd9902",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0552": {
+    "injected_indices": [
+      22,
+      24,
+      25,
+      26,
+      28
+    ],
+    "plan": "3881c2fe57f6f0ef3f5d02942c9e1ff2d139c2ac0d7cc9d3ead5c77733704e8b",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0553": {
+    "injected_indices": [
+      36,
+      37
+    ],
+    "plan": "6c6bcecc5a84e0270a0fbaadcbff57cf7a5db52eeaf5b0d49865933f4329b6d6",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0554": {
+    "injected_indices": [
+      1,
+      15,
+      28,
+      30,
+      32,
+      41
+    ],
+    "plan": "eb25229c5fafae6288a86057e6cdafce50377e57a4b46bdbb4b05f8d3019aebe",
+    "service": "quote",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0555": {
+    "injected_indices": [
+      19,
+      28
+    ],
+    "plan": "9cc5d72a55cdd3b8bb4b094106576b608d4f58e4295a133fb1b03d07bfb4f9ef",
+    "secondary": {
+      "indices": [
+        34
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0556": {
+    "injected_indices": [
+      7,
+      8,
+      12,
+      17,
+      18,
+      30,
+      36,
+      43
+    ],
+    "plan": "71e88719ff35e55e093e1851540b1faac3a03347c6afeadbc4d3eb1cf114960c",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0557": {
+    "injected_indices": [
+      0,
+      1
+    ],
+    "plan": "05dced6295cb5c307971bf31276a78c1e0c86df8ac28abea3466f3a12b072738",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0558": {
+    "injected_indices": [
+      3,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "plan": "a08d2b99e1ffc038fe9c56a42fdb962153a93a267fcfcf56eb5c11fe86c04a89",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0559": {
+    "injected_indices": [
+      0,
+      5,
+      11,
+      22,
+      23,
+      24,
+      26,
+      33,
+      43
+    ],
+    "plan": "1d444bf36ede96046833646ac806faae618858e561c5d0f7e0234f80dd7f9320",
+    "secondary": {
+      "indices": [
+        1,
+        24,
+        34,
+        35
+      ],
+      "service": "dispatch",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0560": {
+    "injected_indices": [
+      26,
+      33,
+      44
+    ],
+    "plan": "dfd1bc57a7e85e5198d14c14a059311883b4634ff4c5b042e1c6bd712e5c2eb7",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "test-0561": {
+    "injected_indices": [
+      18,
+      20
+    ],
+    "plan": "d2deaa6d9ac0eff0bd78d961e4648233f77be1f45832420cef3b4a87d34a4cc9",
+    "service": "charge",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0562": {
+    "injected_indices": [
+      19,
+      21,
+      25,
+      27,
+      28,
+      33,
+      39,
+      41,
+      43
+    ],
+    "plan": "f44050609050c4b0dd32e876b8cbd557eda5f6e78d3ced4b4466050b18b8fd68",
+    "secondary": {
+      "indices": [
+        11,
+        18,
+        24,
+        34
+      ],
+      "service": "quote",
+      "type": "compute"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0563": {
+    "injected_indices": [
+      4,
+      10,
+      29,
+      41
+    ],
+    "plan": "02e1d3ebe0907e0b0f90d5e245eb92f39b661860b15031a199a375a41e69fd64",
+    "secondary": {
+      "indices": [
+        44
+      ],
+      "service": "basket",
+      "type": "wait"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "test-0564": {
+    "injected_indices": [
+      3,
+      25,
+      29,
+      30,
+      38,
+      41
+    ],
+    "plan": "b4af64806420ec8a642a6a3794d2e57086eefaaa9f3cd664b62a2fb58d3e390a",
+    "service": "catalog",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0565": {
+    "injected_indices": [
+      6,
+      7,
+      9,
+      11,
+      38
+    ],
+    "plan": "ba038b1cf1d0c34f279d5e4a34cf4deae9d6184b544ab1764bb699ea3ef4036a",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0566": {
+    "injected_indices": [
+      23,
+      26,
+      27,
+      39,
+      46
+    ],
+    "plan": "ca41b4f6e5ff71a69d4bac3306ef34867f755679f7f2e6fef10ceb147f17a070",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0567": {
+    "injected_indices": [
+      23,
+      31,
+      37,
+      39
+    ],
+    "plan": "918ee6eb61af0b22f1c44ca87e10b3c2ba0282b336867bf9dab75052d3d7f245",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "scan"
+  },
+  "test-0568": {
+    "injected_indices": [
+      7,
+      12,
+      29
+    ],
+    "plan": "ea43500f62321d9679d88e3d1168c57cf5e4e5ae1c5e34341b7132941c599f9e",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0569": {
+    "injected_indices": [
+      2,
+      14,
+      37,
+      45,
+      46
+    ],
+    "plan": "90d08ceaba06ac8d3e6dd4362f731e91ec846a5009538e920f2822cf7702e571",
+    "secondary": {
+      "indices": [
+        20,
+        39
+      ],
+      "service": "charge",
+      "type": "compute"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0570": {
+    "injected_indices": [
+      14,
+      15,
+      17,
+      18
+    ],
+    "plan": "dc463765daa66ed79a4cd97b7a964fb6d512d6998c5d8b531164585378e4da1f",
+    "secondary": {
+      "indices": [
+        36
+      ],
+      "service": "basket",
+      "type": "wait"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0571": {
+    "injected_indices": [
+      1,
+      3,
+      16,
+      36,
+      43
+    ],
+    "plan": "2760b1c1b0d51997e1ca71425ea1950d5e1a6a5b4781624d0d427c63aad7eeff",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "test-0572": {
+    "injected_indices": [
+      0,
+      5,
+      12,
+      14,
+      35,
+      45
+    ],
+    "plan": "7ee0b4e8fd2a381f8f283554dd39352c4b6fbf75287898a07720ae5bcba2dca6",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0573": {
+    "injected_indices": [
+      6,
+      11,
+      22,
+      26,
+      31,
+      32,
+      46
+    ],
+    "plan": "53e962bb2e65ea3e415e35d5785be7ed1479e098264e73ec1086c23b845a85d0",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0574": {
+    "injected_indices": [
+      1,
+      2,
+      4,
+      9,
+      11,
+      15,
+      36,
+      40,
+      41,
+      46
+    ],
+    "plan": "f34fab8e5cb883d8f7d1dc89be88a79ddd6b7f508777339ee94e8a0c81442417",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0575": {
+    "injected_indices": [
+      4,
+      5,
+      43
+    ],
+    "plan": "55719eb3ac45b71552803c0dec5a759a766d6fa1e72371e4624d5ccd19af11f2",
+    "secondary": {
+      "indices": [
+        20
+      ],
+      "service": "catalog",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "scan"
+  },
+  "test-0576": {
+    "injected_indices": [
+      1,
+      13,
+      15,
+      39,
+      43
+    ],
+    "plan": "4550ba4cd27d2081f2fe91ac898ed2704a38affe7c98fb514791a16bc1bacfae",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0577": {
+    "injected_indices": [
+      26,
+      27,
+      32,
+      42,
+      46
+    ],
+    "plan": "d07444d6ab6ce478174c6371f64cdc4510999c4cd5f47cf4058888be9e2687e6",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0578": {
+    "injected_indices": [
+      36,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      45,
+      47
+    ],
+    "plan": "6c55b30cd0e39d47fc8b5425b005bdb153ca2a9b31062b7b18ec12eb27d0fa47",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0579": {
+    "injected_indices": [
+      10,
+      11,
+      13,
+      19,
+      20,
+      25,
+      40
+    ],
+    "plan": "8813a853fd17a920871b5534bdf70621a7b00a4c2dee8f7d81277759f47175c4",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0580": {
+    "injected_indices": [
+      7,
+      14,
+      42
+    ],
+    "plan": "47aa51209512e33ae295d37dc1c2527f3a654a225907d191415cadef2fd3a384",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0581": {
+    "injected_indices": [
+      10,
+      43
+    ],
+    "plan": "1f1e6222e9a56ebc08eb7ab22b417263753f0a7746b6fc2a20bf63c894b47387",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "reject"
+  },
+  "test-0582": {
+    "injected_indices": [
+      19,
+      25,
+      29,
+      30
+    ],
+    "plan": "226ee17e6ae81e6cab857d279ff7ccca8adac31ace3f72d102bc12d4cf7c5d38",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0583": {
+    "injected_indices": [
+      0,
+      2,
+      10,
+      11,
+      15,
+      28,
+      30,
+      36,
+      40
+    ],
+    "plan": "898794febbc6aea273b5f480f8453175143b6a4aa09fdfa48b0806deecdc34c4",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "test-0584": {
+    "injected_indices": [
+      3,
+      4,
+      22,
+      25,
+      26,
+      31,
+      35
+    ],
+    "plan": "f4b9a3c9da9a1579b8f63ea19d754d61699bb38fd717f88ebd64ff60b36daf45",
+    "secondary": {
+      "indices": [
+        30,
+        36,
+        41
+      ],
+      "service": "catalog",
+      "type": "compute"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0585": {
+    "injected_indices": [
+      32,
+      33,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      43,
+      44
+    ],
+    "plan": "78e2a0337148d24f5b41854666a38c5c1fbb048446bbfe9d782d523dd8b53c4f",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "test-0586": {
+    "injected_indices": [
+      28,
+      29,
+      31,
+      32
+    ],
+    "plan": "70ab172435100e0dde8cfd6bbf281097d6e09c06f6be06b08580c2d3d7a86384",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "test-0587": {
+    "injected_indices": [
+      26,
+      30,
+      34,
+      35,
+      36,
+      37
+    ],
+    "plan": "aa3af5385e2d5e43e7c9398a9dfb83931c575e1b9553545af95ce8b91acd94eb",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "scan"
+  },
+  "test-0588": {
+    "injected_indices": [
+      25,
+      29,
+      30,
+      34,
+      36,
+      45,
+      46
+    ],
+    "plan": "6da2037c11eb96fc6374e5c134b8089522dbbf4f4dedbec5f60b3b57f6f4f0f2",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0589": {
+    "injected_indices": [
+      9,
+      15,
+      37
+    ],
+    "plan": "127a539620e4d20ce8ccf7d8a9a23732620d5daf758f63e264b9bc5f87f2d32e",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "test-0590": {
+    "injected_indices": [
+      10,
+      23,
+      26,
+      37,
+      38,
+      42
+    ],
+    "plan": "5163f25c85303cc49e1518ad99788a4cade424d02164fc38cca97be3dbaf3bc3",
+    "service": "basket",
+    "stratum": "weak",
+    "type": "retry"
+  },
+  "test-0591": {
+    "injected_indices": [
+      4,
+      11,
+      29,
+      34,
+      43
+    ],
+    "plan": "dde8ce2c6e85e7c2df34452d8b8e1a73c600372f3a533dd395cacf24a4d37394",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0592": {
+    "injected_indices": [
+      1,
+      21,
+      23,
+      25,
+      32,
+      36
+    ],
+    "plan": "0ccb047e09c5aed4ed95957e4fa2ec192e520657b225a3991293839fda6b49ff",
+    "service": "stock",
+    "stratum": "weak",
+    "type": "scan"
+  },
+  "test-0593": {
+    "injected_indices": [
+      1,
+      5,
+      8,
+      34,
+      42
+    ],
+    "plan": "cbfd84b2a5ebacbb7280fae57998876999949f221f33e09147b7d5b85d3d730c",
+    "secondary": {
+      "indices": [
+        2,
+        30
+      ],
+      "service": "catalog",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "test-0594": {
+    "injected_indices": [
+      2,
+      6,
+      8,
+      9,
+      10,
+      28,
+      33
+    ],
+    "plan": "a34f81fff4603d449efe965b3846516a6581c10ca9bc26de3c5f65ea0f7f072d",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "test-0595": {
+    "injected_indices": [
+      25,
+      26,
+      27,
+      30
+    ],
+    "plan": "e5e9b63e50e181a607277ac622d86f531032f176d7f64818cc7ac213f6f152b7",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "test-0596": {
+    "injected_indices": [
+      15,
+      22,
+      38,
+      41,
+      45
+    ],
+    "plan": "20a873a1ae01539658cea77901235174ce604ca0e41b1fefceddd1981d52defa",
+    "secondary": {
+      "indices": [
+        40,
+        46
+      ],
+      "service": "catalog",
+      "type": "wait"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "test-0597": {
+    "injected_indices": [
+      5,
+      6,
+      20,
+      24,
+      33,
+      35,
+      36,
+      43,
+      45
+    ],
+    "plan": "2d87a2b5c4882bf4d9019a8d15e8042bd3e67f4350aefd3b644b8903fc73a916",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "test-0598": {
+    "injected_indices": [
+      22,
+      28,
+      47
+    ],
+    "plan": "a261779e1528e332e32824acf85eac6aeb9f7e152120e0e4b825d99ed6baabe3",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "test-0599": {
+    "injected_indices": [
+      2,
+      15
+    ],
+    "plan": "d07c91d7640ddb5e8a66f26479b2ad01c2649d5a384d7169547da0d1241bee91",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "reject"
+  }
+}

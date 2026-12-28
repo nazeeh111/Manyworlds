@@ -1,0 +1,18 @@
+{
+  "input": "e7b8d392b36c1ec1ac8f228c56bc034aad04991f61921e8ec9cb4613cfb54372",
+  "previous_ids": 318336,
+  "totals": {
+    "bytes": 61281211,
+    "logs": 32564,
+    "spans": 132025,
+    "traces": 28800
+  },
+  "unique": 28800,
+  "windows": {
+    "loss": 120,
+    "ordinary": 120,
+    "overlap": 120,
+    "shift": 120,
+    "weak": 120
+  }
+}
