@@ -1,0 +1,31 @@
+{
+  "controls": 192,
+  "design": "320cdca1d6c01e985c184f7c1fde7c7b4fb0dfd5065267dc40706be0c4b92348",
+  "files": {
+    "check_counts.py": "43d8fb9b824d0ce65aa31d4c43f27d9c647db2a437d5ab2e494c15637caf1c9a",
+    "docs/paired-plan.md": "1ed84f1da3721cd72464d408afcd53b47bc25d696ba221470deb64c3522a40f1",
+    "docs/v3-amendment.md": "98fd15c47f50955e377d7602ff03f040e3771ae72bbe0a729307bae80972da29",
+    "paired/__init__.py": "6152c6ece3362a54f1427332e5256bdb059e2bd0ced84df9f33d62b04ac5de46",
+    "paired/acquire.py": "80c70e28283fc8aad9beb6ae539ab571b54882449b9138af04f0d9d7fd09bbb4",
+    "paired/freeze.py": "41680c137f0edf23a18a1c1f1bfae74f522a2314055b2ba9ca69851cd5906a42",
+    "paired/gates.py": "6ce9cf33a590a5721c58e1813ffebed69f1425014f90a366df0a17fcf21a84b6",
+    "paired/learn.py": "345c5184198aed63c84b06611d6549d56b1205eeaf16eef4e9e988190f86a787",
+    "paired/trial.py": "603cb3b3f6ab5f284641e4ff70dc547e684f4b281767badcab6e7513505f9c6d",
+    "round3/report.py": "cb2668df60abc7b469e4b82246510af34160966279f5e29e59029885a41c340f",
+    "round3/supplement.py": "d72207b96a33d14402c2b5acf1de4600e07ada1d6347d5f91578aed055a33705",
+    "v3/data/freeze.json": "8d86bd9686d6ef0deedac767294e987555c0a5ebae671d29e1e06faa73928b43",
+    "v3/data/test.capture.json": "90934a6068871b92674ece138b25b24975918c294ebd9e79adb6696f2cb438f8",
+    "v3/data/test.jsonl.gz": "58e936fb1ca50def0866ceae9486a1988f602a24b63029125cc63cddfe9ec2e1",
+    "v3/data/test.labels.json": "d4daf168b4663bdc36362cb64ab0831f55ab748f822193198cfe6720c5de320c",
+    "v3/paired/weights/candidates.json.gz": "761d54f43f5a6ed87009d3a0d6dd1897a2386c4b87deda4a5f41952ffaf0e0cc",
+    "v3/paired/weights/deployed.json": "7a33097c93e74b4c86e06af183ab61f3200e5c343d7b8232729c3cf496f9d8a0",
+    "v3/paired/weights/gate.json": "31b1c15973b9ddc9911acdb34c1ed89d8dcf5ebf4253074e038fc455630013c9",
+    "v3/paired/weights/selection.json": "18e711f605c32f6a773619e38a7271b5e377d36792c6b7c5f3ca907e033c6bf8",
+    "v3/results/summary.json": "08d932ae095d9b3ce6ba47899fd866790eea6d19907cf8408482eddd5dbfb570"
+  },
+  "incident_windows": 768,
+  "profile": 48,
+  "raw_budget": 2,
+  "sealed_ns": 1798445187549576000,
+  "windows": 960
+}

@@ -1,0 +1,95 @@
+{
+  "development": {
+    "absolute-incident": {
+      "active": 2973,
+      "correct": 166,
+      "empty": 0,
+      "stable_correct": 107,
+      "stable_wrong_or_empty": 4,
+      "utility": 0.918660622,
+      "windows": 193
+    },
+    "absolute-matched": {
+      "active": 2971,
+      "correct": 165,
+      "empty": 0,
+      "stable_correct": 109,
+      "stable_wrong_or_empty": 4,
+      "utility": 0.915468912,
+      "windows": 193
+    },
+    "absolute-repeat": {
+      "active": 2976,
+      "correct": 164,
+      "empty": 0,
+      "stable_correct": 108,
+      "stable_wrong_or_empty": 3,
+      "utility": 0.912619171,
+      "windows": 193
+    },
+    "absolute-robust": {
+      "active": 2937,
+      "correct": 165,
+      "empty": 0,
+      "stable_correct": 107,
+      "stable_wrong_or_empty": 4,
+      "utility": 0.913852332,
+      "windows": 193
+    },
+    "absolute-rule": {
+      "active": 5899,
+      "correct": 143,
+      "empty": 0,
+      "stable_correct": 97,
+      "stable_wrong_or_empty": 25,
+      "utility": 0.688598446,
+      "windows": 193
+    },
+    "clock-incident": {
+      "active": 2809,
+      "correct": 165,
+      "empty": 0,
+      "stable_correct": 111,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.929220207,
+      "windows": 193
+    },
+    "clock-matched": {
+      "active": 2823,
+      "correct": 166,
+      "empty": 0,
+      "stable_correct": 112,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.935240933,
+      "windows": 193
+    },
+    "clock-repeat": {
+      "active": 2811,
+      "correct": 165,
+      "empty": 0,
+      "stable_correct": 111,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.929199482,
+      "windows": 193
+    },
+    "clock-robust": {
+      "active": 2807,
+      "correct": 164,
+      "empty": 0,
+      "stable_correct": 113,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.926028497,
+      "windows": 193
+    },
+    "clock-rule": {
+      "active": 2954,
+      "correct": 164,
+      "empty": 0,
+      "stable_correct": 115,
+      "stable_wrong_or_empty": 8,
+      "utility": 0.902898964,
+      "windows": 193
+    }
+  },
+  "selected": "clock-matched"
+}
