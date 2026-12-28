@@ -15,6 +15,7 @@
   const total=q=>q.rows.reduce((s,r)=>s+r[1],0);
   const rawId=key=>key.replace(/^test-/,"");
   const sort=a=>[...a].sort((a,b)=>a-b);
+  const quantity=(n,name)=>n+" "+name+(n===1?"":"s");
   const nameCause=i=>i<C?dataset.routes[i]:"Batch "+(i-C+1);
   const causeId=k=>k.startsWith("route/")?dataset.routes.indexOf(k.slice(6)):6+Number(k.slice(6));
   const checked=(el,x)=>el.setAttribute("aria-pressed",String(x));
@@ -182,7 +183,7 @@
       const lead=after[who]-Math.max(...after.filter((x,i)=>i!==who));
       note=`${labels[who]} leads by ${lead} point${lead===1?"":"s"}. `+
         (changed&&lost.length===witness.length?"This is a smallest reversal.":
-          `The minimum for any change is ${witness.length} trace${witness.length===1?"":"s"}.`);
+          `The smallest change takes ${quantity(witness.length,"trace")}.`);
     }
     $("why").textContent=note;
     $("nDrop").textContent=lost.length+" of 48 removed";
@@ -216,7 +217,7 @@
     const denom=choose(N,x),changed=denom-hist[e.who][x];
     $("change").textContent=share(changed/denom);
     $("changeNote").textContent="change the answer";
-    $("exact").textContent=`${num(changed)} of ${num(denom)} subsets change the answer when exactly ${x} trace${x===1?" is":"s are"} removed uniformly.`;
+    $("exact").textContent=`${num(changed)} of ${num(denom)} subsets ${changed===1?"changes":"change"} the answer when exactly ${x} trace${x===1?" is":"s are"} removed uniformly.`;
     plot();
     targets();
   }
@@ -373,7 +374,7 @@
     const gap=sum-mask.length;
     $("lossTitle").innerHTML=`<strong class="${current!==e.who?"changed":"original"}">${current===e.who?"":labels[e.who]+" → "}${labels[current]}</strong><span>${mask.length} of 48 lost</span>`;
     $("lossNote").textContent=(gap?`${gap} trace${gap===1?" is":"s are"} in both groups and counted once. `:"")+
-      (e.who===C?"The starting point is unresolved.":`The smallest reversal takes ${smallestGroup().length} cause(s) or ${witness.length} individual trace(s).`);
+      (e.who===C?"The starting point is unresolved.":`The smallest reversal takes ${quantity(smallestGroup().length,"cause")} or ${quantity(witness.length,"individual trace")}.`);
     for(const b of all("[data-cause]"))checked(b,causes.includes(Number(b.dataset.cause)));
     $("showLoss").onclick=()=>navigate("subsets","paired",q.id,mask);
   }
@@ -426,7 +427,7 @@
     $("capLabel").textContent=ceiling+"% compressed ceiling";
     const v=report.sparse.policies[ceiling];
     $("compressedSummary").textContent="With sparse IDs, "+num(v.bytes)+" of "+num(report.sparse.denominator)+
-      " bytes preserved the model and kept "+num(v.injected)+" of "+num(report.sparse.primary)+" affected traces in full.";
+      " bytes preserved every score and kept "+num(v.injected)+" of "+num(report.sparse.primary)+" affected traces in full.";
     $("compressed").innerHTML=rows.map(([name,title])=>{
       const x=name==="sparse"?v:report.compressed.policies[name+"_"+ceiling];
       return '<tr'+(name==="sparse"?' class="marked"':"")+'>'+cell("Policy",title)+
