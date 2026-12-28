@@ -33,3 +33,11 @@ The [reverse calculation](../manyworlds/v3/reverse.py) accumulates contribution 
 These led to two design checks. First we compare deleting every directly affected observation with a second execution in which the programmed fault was switched off. Repeating the unchanged program gives a baseline for timing variation. Second we measure the raw traces still available to another investigator. A small, lossless classifier index can retain none of those records.
 
 The triage experiment includes negative controls. [Anytime-valid risk control](https://arxiv.org/abs/2602.04364) illustrates how much structure a statistical guarantee would need. No such guarantee is claimed here. The cutoffs are empirical calibration points, and the later run measures how they transfer.
+
+## Price the state space, then test the tradeoff
+
+[Tang, Hatano and Takimoto](https://arxiv.org/abs/2306.05211) construct decision diagrams for threshold functions and connect verification to the size of the resulting representations. [Certified training benchmarks](https://arxiv.org/abs/2406.04848) study how models can be trained to admit robustness guarantees. We drew a narrower design question from this work. Can the trainer count the exact states the final algorithm will have to visit for a particular input, before deciding which parameters to keep?
+
+The [direct state-cost study](economy-plan.md) computes that charge using bitsets of distinct reachable sums. No learned time predictor is required. The paired test isolated the cost term and found an accuracy penalty. This is separate from the earlier neural loss, which encourages a robust margin and fewer active ballots.
+
+[Extremal probability bounds](https://doi.org/10.1137/21M1442504) and [probabilistic satisfiability](https://ijcai.org/proceedings/2011/96) motivated one more test. A loss model can be wrong even when a pipeline has estimated all the individual deletion rates correctly. The [dependence solver](dependence.md) prices columns using minimum costs over the classifier's states. It keeps the entire histogram of the deletion count fixed as well. Two mixtures meet the same constraints while producing the largest and smallest attainable reversal probabilities. This was added after the replication and is a mathematical sensitivity analysis.

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manyworlds 3 · What changes when traces disappear?</title>
+<meta name="description" content="Explore every subset of a 48-trace incident. Compare a missing observation with a real repair, or simulate a lost route or batch.">
+<!-- /*COPYRIGHT*/ -->
+<style>
+@font-face{font-family:"Public Sans";src:url(data:font/ttf;base64,/*FONT*/) format("truetype");font-style:normal;font-weight:100 900;font-display:swap}
+/*STYLE*/
+</style></head>
+<body>
+<header><div class="bar wrap">
+ <a class="brand" href="#subsets/paired/0027" aria-label="Manyworlds example">
+  <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M2 25V7l14 16L30 7v18M2 7l14 5 14-5"/><path stroke="var(--blue)" d="M2 25l14-6 14 6"/></g></svg>
+  Manyworlds <b>3</b>
+ </a>
+ <nav aria-label="Study views">
+  <button data-view="subsets">Subsets</button>
+  <button data-view="repair">Repairs</button>
+  <button data-view="outages">Outages</button>
+  <button data-view="results">Results</button>
+ </nav>
+ <a class="source" href="https://github.com/nazeeh111/Manyworlds">GitHub ↗</a>
+</div></header>
+<main class="wrap">
+ <noscript>This page runs locally with JavaScript enabled. <a href="https://github.com/nazeeh111/Manyworlds/blob/main/docs/results-v3.md">Read the results</a></noscript>
+ <p id="failure" role="alert" hidden></p>
+ <div class="toolbar">
+  <div class="inputs">
+   <label class="study"><span>Study</span><select id="study" aria-label="Study"><option value="first">Matched repairs</option><option value="paired">Replication</option></select></label>
+   <div id="selector" class="selector">
+    <select id="window" aria-label="Incident"></select>
+    <button id="prev" aria-label="Previous incident">‹</button><button id="next" aria-label="Next incident">›</button>
+   </div>
+  </div>
+  <div id="jumps" class="switches"></div>
+ </div>
+ <div class="intro">
+  <div><h1 id="title"></h1><p id="subhead"></p></div>
+  <span id="truth"></span>
+ </div>
+ <section id="subsets" hidden>
+  <div class="two">
+   <section class="panel curves">
+    <div class="line"><h2>All subsets</h2><span id="universe" class="muted"></span></div>
+    <div class="headline"><strong id="change"></strong><span id="changeNote"></span></div>
+    <div id="plot">
+     <svg id="graph" role="img" aria-label="Share of outcomes by number of missing traces, from zero to 48"></svg>
+    </div>
+    <div class="legend"><span><i></i>Same diagnosis</span><span><i></i>Other service</span><span><i></i>No evidence</span></div>
+    <div class="range">
+     <label for="missing">Missing traces</label><output for="missing" id="num"></output>
+     <input type="range" min="0" max="48" id="missing" value="2">
+    </div>
+    <p id="exact"></p>
+   </section>
+   <section class="panel mask">
+    <div class="line"><h2>Selected deletion</h2><button id="reset">Reset</button></div>
+    <div id="live" class="headline" aria-live="polite"></div>
+    <p id="why"></p>
+    <div id="steps" class="steps"></div>
+    <div class="line trace-label"><span>Choose any traces</span><span class="muted" id="nDrop"></span></div>
+    <div id="traceGrid" class="traceGrid" aria-label="Toggle a trace to remove or restore it"></div>
+    <p id="inspect"></p>
+   </section>
+  </div>
+  <section class="panel paths">
+   <div class="line"><h2>Shortest path to each outcome</h2><span class="muted">Choose a removal to replay it</span></div>
+   <table class="targets"><thead><tr><th>Service</th><th>Full score</th><th>Selected score</th><th id="atK"></th><th>Minimum removal</th></tr></thead><tbody id="targets"></tbody></table>
+   <p id="targetNote"></p>
+  </section>
+  <section class="panel record">
+   <div><h2 id="receiptTitle"></h2>
+    <p id="receiptText"></p><p id="receiptFeedback" role="status"></p></div>
+   <div class="actions"><button id="verify">Check counts and index</button><button id="download" class="primary">Save index</button></div>
+  </section>
+ </section>
+ <section id="repair" hidden>
+  <div class="two">
+   <section class="panel">
+    <h2>Four views of the same requests</h2>
+    <p id="explainRepair"></p>
+    <div id="arms"></div>
+   </section>
+   <section class="panel">
+    <h2>Where the answers differ</h2>
+    <div id="armDecision" class="headline"></div>
+    <p id="armStory"></p>
+    <div id="impact"></div>
+    <button id="tryAffected">Remove the affected traces</button>
+   </section>
+  </div>
+  <section class="panel below">
+   <h2>Across all 768 matched experiments</h2><p id="repairTotal"></p>
+   <p>This compares the actual programmed intervention with a change to the evidence. Clearing a fault in a production service could have very different consequences.</p>
+  </section>
+ </section>
+ <section id="outages" hidden>
+  <div class="two">
+   <section class="panel"><h2>Chance of losing the original answer</h2>
+    <p>Each trace has the same chance of disappearing in all four scenarios. The traces that disappear together differ.</p>
+    <div id="risks"></div>
+    <div class="range"><label for="chance">Failure rate per cause in the combined scenario</label>
+     <output id="p" for="chance"></output><input type="range" id="chance" min="0" max="100" value="10"></div>
+    <p id="riskStory"></p>
+   </section>
+   <section class="panel">
+    <div class="line"><h2>Try overlapping failures</h2><button id="none">Reset</button></div>
+    <div id="lossTitle" class="headline"></div><p id="lossNote"></p>
+    <p>Routes</p><div class="causes" id="routes"></div>
+    <p>Successive batches of four</p><div class="causes batches" id="batches"></div>
+    <div class="actions"><button id="minGroup">Smallest outage</button><button id="showLoss">See lost traces</button></div>
+   </section>
+  </div>
+  <section class="panel below">
+    <h2>Same loss count, different answers</h2>
+    <p id="dependenceIntro"></p>
+    <div id="dependencePlot"></div>
+    <div class="range" id="condition">
+     <label for="conditionalN">Among windows with this many traces lost</label>
+     <output for="conditionalN" id="conditionalLabel"></output>
+     <input type="range" min="0" max="48" id="conditionalN" value="9">
+    </div>
+    <p id="dependenceResult"></p>
+    <div class="actions example-actions"><button id="lowDrop">Replay 9 losses · lower law</button>
+    <button id="highDrop">Replay 9 losses · upper law</button><button id="depExample">Widest interval</button>
+    <a href="https://github.com/nazeeh111/Manyworlds/blob/main/docs/dependence.md">How to verify both limits ↗</a></div>
+  </section>
+  <section class="panel below"><h2>How the cases rejoin</h2><p id="graphDetails"></p><p id="groupTotal"></p></section>
+ </section>
+ <section id="results" hidden>
+  <section class="panel">
+   <div class="line"><h2>Storage and diagnosis</h2><div id="caps" class="switches">
+    <button data-amount="10">10% ceiling</button><button data-amount="20">20% ceiling</button>
+   </div></div>
+   <div class="scroll"><table class="bench"><thead><tr>
+    <th>Policy</th><th>Correct</th><th>Bytes kept</th><th>Raw recall</th><th>Stable correct</th><th>Stable failures</th><th>Changed labels</th><th>Verify µs</th>
+   </tr></thead><tbody id="bench"></tbody></table></div>
+   <p>This table charges uncompressed JSON or the entire binary file. The ceiling applies from Uniform through Index + pivotal. Earlier rows use their own budgets. Raw recall counts the share of primary-affected requests still available in full. Changed labels count differences over all original, single and double deletion sets. An index stores trace IDs and model votes. It cannot recover missing spans or log bodies.</p>
+   <p>Verification is the median thread CPU time to find the minimum depth through two deletions on dense encoded votes. Selection, collection and encoding cost extra. All byte charges include the index where used.</p>
+  </section>
+  <section class="panel below" id="compressedPanel">
+    <div class="line"><h2>What fits when the store already compresses?</h2><span class="muted" id="capLabel"></span></div>
+    <p id="compressedSummary"></p>
+    <div class="scroll"><table class="bench">
+      <thead><tr><th>Policy</th><th>Completed</th><th>Correct</th><th>Bytes kept</th><th>Raw recall</th><th>Stable failures</th><th>Changed labels</th></tr></thead>
+      <tbody id="compressed"></tbody>
+    </table></div>
+    <p>These exploratory runs count the actual compressed file against gzip protobuf from the Collector. Sparse IDs keep every position and omit the identifiers of unretained traces with zero votes. Unresolved writes receive zero credit. A dash means no file was available for comparison.</p>
+  </section>
+  <div class="two below">
+   <section class="panel"><h2>Full-stream diagnosis</h2><div id="models"></div><p id="studyNote"></p></section>
+   <section class="panel"><h2>When to withhold a call</h2><div id="triage"></div><p id="triageNote"></p></section>
+  </div>
+  <section class="panel below" id="trainingPanel">
+    <h2>Follow-up on 600 fresh incidents</h2>
+    <p>The two integer fits differ only in whether training charges for the states the verifier visits. The other models are controls. Times measure counting every deletion size on encoded votes.</p>
+    <div id="workComparison"></div>
+    <p>Charging for states saved work but lost eight correct calls. This separate cohort includes weaker interventions. The timing rule again got the most diagnoses right.</p>
+  </section>
+ </section>
+</main>
+<footer class="wrap">
+ <span>Local fault injections · Whole traces and linked logs</span>
+ <div><a href="https://github.com/nazeeh111/Manyworlds/blob/main/docs/results-v3.md">Study</a>
+ <a href="https://github.com/nazeeh111/Manyworlds/blob/main/output/pdf/Manyworlds-3.pdf">Report</a>
+ <a href="https://github.com/nazeeh111/Manyworlds/blob/main/formal/TwoSurvivors.lean">Lean proof</a>
+ <a href="https://github.com/nazeeh111/Manyworlds/tree/main/v3">Data and weights</a>
+ <a href="https://nazeeh111.github.io/Manyworlds/">Version 2</a></div>
+</footer>
+<script type="application/json" id="evidence">/*SIGNALS*/</script>
+<script>/*LOGIC*/</script>
+</body></html>

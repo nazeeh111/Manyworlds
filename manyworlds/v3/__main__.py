@@ -1,6 +1,7 @@
 """Local diagnosis, exact deletion counts and a binary fixed-model archive."""
 import argparse
 from fractions import Fraction
+from hashlib import sha256
 from importlib.resources import files
 from itertools import combinations
 import json
@@ -13,6 +14,8 @@ from . import Model,audit,label,paths,spectrum
 from .archive import Encoder,decode,importance
 from .count import integrated,probability
 from .collector import screen
+from .compressed import budgeted,unpack
+from . import sparse
 from .dependence import bounds
 from .gate import decisions,vector
 from .outages import diagram,distribution,group_paths,probabilities
@@ -75,7 +78,9 @@ def run(a):
         raise ValueError("a pinned digest applies only to --archive")
     if a.archive:
         require(a.action not in ("audit","retain","otlp"),"use the original observations for this operation")
-        source,ids,rows,kept=decode(model,a.source.read_bytes(),a.expected)
+        body=unpack(a.source.read_bytes(),a.expected)
+        decoder=sparse.decode if body.startswith(sparse.MAGIC) else decode
+        source,ids,rows,kept=decoder(model,body)
         if a.action=="export":
             require(kept,"no raw observations were retained")
             write_requests(list(kept.values()),a.out)
@@ -105,14 +110,28 @@ def run(a):
                         "distribution or source mismatch")
                 checked["distribution"]=True
             if a.frame:
-                checked["archive"]=check_counts.verify_archive(weights,obs,a.frame.read_bytes(),a.bytes)
+                raw=a.frame.read_bytes()
+                require(len(raw)<=a.bytes,"stored archive exceeds byte cap")
+                body=unpack(raw)
+                if body.startswith(sparse.MAGIC):
+                    import check_sparse
+                    receipt=check_sparse.verify(weights,obs,raw,a.bytes)
+                else:
+                    receipt=check_counts.verify_archive(weights,obs,body,len(body))
+                receipt.update(stored_bytes=len(raw),stored_sha256=sha256(raw).hexdigest())
+                checked["archive"]=receipt
             return checked
         if a.action in ("retain","otlp"):
             enc=Encoder(model,obs)
-            if a.bytes is not None and a.utility=="pivotal" and a.bytes>enc.minimum:
-                require(len(obs)<=256,"use --utility score or a votes-only archive above 256 traces")
-                enc._values=importance(reverse_pivotal(model,enc.rows))
-            frame,info=enc.build(a.bytes,a.limit,a.utility)
+            if a.sparse:
+                frame,info=sparse.build(enc,a.bytes,a.utility,a.limit)
+            elif a.gzip:
+                frame,info=budgeted(enc,a.bytes,a.utility,a.limit)
+            else:
+                if a.bytes is not None and a.utility=="pivotal" and a.bytes>enc.minimum:
+                    require(len(obs)<=256,"use --utility score or a votes-only archive above 256 traces")
+                    enc._values=importance(reverse_pivotal(model,enc.rows))
+                frame,info=enc.build(a.bytes,a.limit,a.utility)
             info["input_bytes"]=sum(map(wire_size,obs))
             if frame is not None:
                 info["positions"]=[i+1 for i in info.pop("kept")]
@@ -194,6 +213,9 @@ def main():
             q.add_argument("--limit",type=int,default=1<<22)
         if name in ("retain","otlp"):
             q.add_argument("--bytes",type=int,help="maximum file size, default votes and trace IDs only")
+            form=q.add_mutually_exclusive_group()
+            form.add_argument("--gzip",action="store_true",help="greedily fit the compressed file under this exact cap")
+            form.add_argument("--sparse",action="store_true",help="gzip, without IDs for omitted zero votes. Address by position")
             q.add_argument("--utility",choices=("score","pivotal","count"),default="pivotal")
             q.add_argument("--limit",type=int,default=500000)
         if name=="otlp":

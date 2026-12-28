@@ -1,0 +1,66 @@
+{
+  "denominator": 6511379,
+  "policies": {
+    "10": {
+      "bytes": 433932,
+      "completed": 768,
+      "correct": 682,
+      "cpu_us": {
+        "read_ns": {
+          "mean": 329.9924,
+          "p50": 274.729,
+          "p95": 647.459
+        },
+        "select_ns": {
+          "mean": 14973.0004,
+          "p50": 14967.3125,
+          "p95": 18244.583
+        },
+        "verify_ns": {
+          "mean": 148.076,
+          "p50": 137.2505,
+          "p95": 252.375
+        }
+      },
+      "ids": 10128,
+      "injected": 92,
+      "recall": 2.2126,
+      "share": 6.66421,
+      "stable_correct": 473,
+      "stable_wrong": 4,
+      "traces": 252,
+      "unresolved": 0
+    },
+    "20": {
+      "bytes": 1257051,
+      "completed": 768,
+      "correct": 682,
+      "cpu_us": {
+        "read_ns": {
+          "mean": 1110.5102,
+          "p50": 1020.9165,
+          "p95": 1790.834
+        },
+        "select_ns": {
+          "mean": 19947.1764,
+          "p50": 19943.917,
+          "p95": 23398.5
+        },
+        "verify_ns": {
+          "mean": 149.4753,
+          "p50": 135.9375,
+          "p95": 265.208
+        }
+      },
+      "ids": 10131,
+      "injected": 2031,
+      "recall": 48.8456,
+      "share": 19.30545,
+      "stable_correct": 473,
+      "stable_wrong": 4,
+      "traces": 3685,
+      "unresolved": 0
+    }
+  },
+  "primary": 4158
+}
