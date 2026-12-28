@@ -1,0 +1,32 @@
+{
+  "data": "0ba5a0bce305b6c3a47e0d80bdf564bd5b0d59808a3ff7997c78c895b974939a",
+  "paired": {
+    "active": 5252,
+    "correct": 341,
+    "n": 384,
+    "scores": 14551,
+    "stable_correct": 222,
+    "stable_wrong": 4,
+    "states": 19967,
+    "unsupported": 0
+  },
+  "points": 932,
+  "prices": {
+    "accuracy": 0,
+    "state": 9
+  },
+  "selected": {
+    "accuracy": "accuracy-0",
+    "state": "state-0"
+  },
+  "timing_rule": {
+    "active": 5445,
+    "correct": 330,
+    "n": 384,
+    "scores": 10047,
+    "stable_correct": 220,
+    "stable_wrong": 8,
+    "states": 15401,
+    "unsupported": 0
+  }
+}

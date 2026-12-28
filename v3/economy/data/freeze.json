@@ -1,0 +1,45 @@
+{
+  "deletions": 2,
+  "files": {
+    "docs/economy-plan.md": "70f98d127145a83b4e659f9ae0cfbaf0cb1fbface0ab75c7a48c5256ce94876b",
+    "economy/__init__.py": "5d10fea9fe9cce1fb62b3575ec2a7be7b2d70595ccfc24f8e31986812f856fb2",
+    "economy/capture.py": "58d614f4a043a5970ea72a0f65d682c0677f0876c1fe4cd60e5a40bd8ffadf2e",
+    "economy/freeze.py": "e72fa7ab83851b99512ac5011a98e349f4808f01a066473e93c26cdfa719d564",
+    "economy/inputs.py": "68c20b70807457e05fe449f126b86b23816df380e162f2d675e27690c6d8450e",
+    "economy/learn.py": "f5972ec2ff5d1c3913b49b1bdf9998312e6f62d2019903337d864f048a0ebe47",
+    "economy/trial.py": "5c2f99713c9253de5a9af3fc856ed6ac048963ca69232a4cef252a6e1c50a4ff",
+    "experiments/census.cpp": "a517cd76e3d2fff71e39418d0a1fa4b17e8682bb1e17805ecbac5d647e49c6f4",
+    "experiments/trainwork.cpp": "86275c866897a4d20f70f910cd39941baf49e91831afd001991eee5dbf9c4f84",
+    "round3/accelerate.py": "fe6a89a2d08767d5f7c03ad65e4cfb496a20a5943bf26d5ffe05d1d1d177f57d",
+    "v3/economy/weights/accuracy.json": "44d43d97dd9281f1fe51ade14552debab3476d3a49c3eabe93ed0215d92bbd4f",
+    "v3/economy/weights/search.json": "c138584d52fad4b8da516c424522fbfc428bafa88cd9e6dbdb422934bb1a0aa5",
+    "v3/economy/weights/selection.json": "652db592aa5ab7bec58c86f2a1e74729de4caf732bcc36523fc8ff5d315275b8",
+    "v3/economy/weights/state.json": "ccbf5c60fda2e28883eb867f974648da585b7700e1eb913e48268d3e6e613860",
+    "v3/paired/data/freeze.json": "b72a44d8065cd6485148364b7369552b83414f058de4b6da54512229ec2b2435",
+    "v3/paired/data/test.capture.json": "b1efec10220298186264ba201991200220ac75f0f22f4d6667434ae353511f10",
+    "v3/paired/data/validation.json": "c9bda77a536f48e64e3f69f61e1e28fe9e8200683a306f50797cb549cecdfdbd",
+    "v3/paired/group-files.sha256": "ab9aa83eee061d90ee9d8c13f881cb5d762b5278a879120c5a8a4cd7aaeac481",
+    "v3/paired/results/summary.json": "bcec9d04b87cc5071e89f0b711b5feed69be77edae58cdb50120cef5b53e06b4",
+    "v3/paired/weights/candidates.json.gz": "761d54f43f5a6ed87009d3a0d6dd1897a2386c4b87deda4a5f41952ffaf0e0cc"
+  },
+  "groups": [
+    "ordinary",
+    "shift",
+    "overlap",
+    "loss",
+    "weak"
+  ],
+  "inputs": {
+    "economy/inputs.py": "68c20b70807457e05fe449f126b86b23816df380e162f2d675e27690c6d8450e",
+    "manyworlds/model.py": "9573376af18c2de678214110d35c785aa829b255ced86798df781bd6985825f7",
+    "v3/data/test.jsonl.gz": "58e936fb1ca50def0866ceae9486a1988f602a24b63029125cc63cddfe9ec2e1",
+    "v3/data/test.labels.json": "d4daf168b4663bdc36362cb64ab0831f55ab748f822193198cfe6720c5de320c",
+    "v3/paired/data/test.jsonl.gz": "16e9f290a3e6cb0b987ece1ff92cca4992f1d342ce9cd35a8a91b0cc1087b836",
+    "v3/paired/data/test.labels.json": "71f0f4c26cd293f80a5849367624b5c4ecd803a6547fb10e2018f3a3c77ed2ef",
+    "v3/paired/weights/deployed.json": "7a33097c93e74b4c86e06af183ab61f3200e5c343d7b8232729c3cf496f9d8a0"
+  },
+  "observations": 48,
+  "schedules": "a4a4920ef519ddebb03bac4c5bdc3c45dd56d4b9a29057769164e16ac7cd580f",
+  "sealed_ns": 1798462515231657000,
+  "windows": 600
+}
