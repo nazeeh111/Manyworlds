@@ -1,0 +1,18 @@
+{
+  "input": "16e9f290a3e6cb0b987ece1ff92cca4992f1d342ce9cd35a8a91b0cc1087b836",
+  "previous_ids": 272256,
+  "strata": {
+    "control": 192,
+    "loss": 192,
+    "ordinary": 192,
+    "overlap": 192,
+    "shift": 192
+  },
+  "totals": {
+    "bytes": 97710596,
+    "logs": 51307,
+    "spans": 211402,
+    "traces": 46080
+  },
+  "unique": 46080
+}
