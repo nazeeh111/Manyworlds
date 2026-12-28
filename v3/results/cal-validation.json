@@ -1,0 +1,34 @@
+{
+  "arms_in_order": true,
+  "inputs": "ef798e6062f38193f2f0633ce03ed1820e4ffaf22b3e76ac697a216a8321bd27",
+  "labels": "372b11e1e9a9d7bfdbb2df62fbdef01abba925ff8fdbfeb551ea9f8c0554b818",
+  "prior": 134016,
+  "split": "cal",
+  "totals": {
+    "incident": {
+      "bytes": 19667895,
+      "logs": 10406,
+      "spans": 42447,
+      "traces": 9216
+    },
+    "repair": {
+      "bytes": 19504182,
+      "logs": 9934,
+      "spans": 42447,
+      "traces": 9216
+    },
+    "repeat": {
+      "bytes": 19667895,
+      "logs": 10406,
+      "spans": 42447,
+      "traces": 9216
+    }
+  },
+  "unique": 27648,
+  "windows": {
+    "loss": 48,
+    "ordinary": 48,
+    "overlap": 48,
+    "shift": 48
+  }
+}

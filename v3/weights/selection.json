@@ -1,0 +1,120 @@
+{
+  "eligible": [
+    "conversion",
+    "economy",
+    "erm-9",
+    "frontier",
+    "likelihood"
+  ],
+  "results": {
+    "ablate-5": {
+      "active": 6563,
+      "correct": 388,
+      "empty": 0,
+      "stable_correct": 267,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.981189815,
+      "windows": 432
+    },
+    "ablate-9": {
+      "active": 6156,
+      "correct": 389,
+      "empty": 0,
+      "stable_correct": 265,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.982509259,
+      "windows": 432
+    },
+    "conversion": {
+      "active": 6571,
+      "correct": 393,
+      "empty": 0,
+      "stable_correct": 271,
+      "stable_wrong_or_empty": 0,
+      "utility": 0.995990741,
+      "windows": 432
+    },
+    "economy": {
+      "active": 6252,
+      "correct": 392,
+      "empty": 0,
+      "stable_correct": 275,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.995407407,
+      "windows": 432
+    },
+    "erm-5": {
+      "active": 16018,
+      "correct": 385,
+      "empty": 0,
+      "stable_correct": 262,
+      "stable_wrong_or_empty": 2,
+      "utility": 0.926768519,
+      "windows": 432
+    },
+    "erm-9": {
+      "active": 10504,
+      "correct": 391,
+      "empty": 0,
+      "stable_correct": 265,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.967009259,
+      "windows": 432
+    },
+    "frontier": {
+      "active": 6625,
+      "correct": 393,
+      "empty": 0,
+      "stable_correct": 273,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.995115741,
+      "windows": 432
+    },
+    "joint-5": {
+      "active": 6129,
+      "correct": 376,
+      "empty": 0,
+      "stable_correct": 261,
+      "stable_wrong_or_empty": 0,
+      "utility": 0.954287037,
+      "windows": 432
+    },
+    "joint-9": {
+      "active": 5957,
+      "correct": 383,
+      "empty": 0,
+      "stable_correct": 251,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.963384259,
+      "windows": 432
+    },
+    "likelihood": {
+      "active": 11531,
+      "correct": 394,
+      "empty": 0,
+      "stable_correct": 273,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.974717593,
+      "windows": 432
+    },
+    "thin-5": {
+      "active": 5871,
+      "correct": 366,
+      "empty": 0,
+      "stable_correct": 244,
+      "stable_wrong_or_empty": 3,
+      "utility": 0.920342593,
+      "windows": 432
+    },
+    "thin-9": {
+      "active": 6009,
+      "correct": 388,
+      "empty": 0,
+      "stable_correct": 264,
+      "stable_wrong_or_empty": 1,
+      "utility": 0.980435185,
+      "windows": 432
+    }
+  },
+  "selected": "conversion"
+}

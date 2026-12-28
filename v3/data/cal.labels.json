@@ -1,0 +1,2979 @@
+{
+  "cal-0000": {
+    "injected_indices": [
+      2,
+      35
+    ],
+    "plan": "7678d5df88a91b11104b847dec9979b64024045410583b606f1c5875d3ca36c0",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0001": {
+    "injected_indices": [
+      24,
+      28
+    ],
+    "plan": "7356d1273641e16050a93ee872b56c104a34b9dd3184a75e9a4ab682e277646e",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0002": {
+    "injected_indices": [
+      33,
+      34,
+      36,
+      38
+    ],
+    "plan": "a5b5bae7e0deac0fc2632823e61a561049192d2e7233f14b9f0bb6d9af5e3210",
+    "secondary": {
+      "indices": [
+        9
+      ],
+      "service": "quote",
+      "type": "reject"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0003": {
+    "injected_indices": [
+      24,
+      25,
+      26,
+      27,
+      29,
+      31,
+      33,
+      35,
+      42,
+      44
+    ],
+    "plan": "b5da2694b33feec82fd58220c5d2861003351665c1884b73ce69d520c623de03",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0004": {
+    "injected_indices": [
+      1,
+      5,
+      11,
+      16,
+      22,
+      26,
+      31,
+      35
+    ],
+    "plan": "c51f27d24f846a2ebd7b1462c1d79df6e0e4565e7bc3076f87a9be4d2041eed6",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0005": {
+    "injected_indices": [
+      9,
+      26,
+      27,
+      29,
+      39,
+      40
+    ],
+    "plan": "64fbb48b0ac2fa3635cc0c959e04ea2bf60cc34c8519f959cb78880fe4f7bec7",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0006": {
+    "injected_indices": [
+      16,
+      41
+    ],
+    "plan": "d71096ce5bc925dde41ab17180e6365e11aea868194f7930feb2e58a91941809",
+    "secondary": {
+      "indices": [
+        28
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0007": {
+    "injected_indices": [
+      4,
+      5,
+      22,
+      23,
+      42
+    ],
+    "plan": "e235bfdcf635a2ea55a60a44f90e8f0230d982aa18f8cd0ada455976367cb0e6",
+    "secondary": {
+      "indices": [
+        2,
+        33
+      ],
+      "service": "catalog",
+      "type": "compute"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0008": {
+    "injected_indices": [
+      0,
+      7,
+      9,
+      16,
+      17,
+      27,
+      30,
+      43
+    ],
+    "plan": "79dfd73f8058d0ea33a9b02dba59e0c019518dfd0a8df46ba8e028b4dababb8a",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0009": {
+    "injected_indices": [
+      0,
+      7,
+      41
+    ],
+    "plan": "3b68bcbf4d335d08d7bba38cb8bf992ee329cbd858af5b8cc0b3d083f4f97890",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0010": {
+    "injected_indices": [
+      29,
+      31,
+      32,
+      33,
+      35,
+      37
+    ],
+    "plan": "00b73dba3b2bd3de1ee223b52129cc64eff76f79fe39575b9e3cd4d4a4912c71",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0011": {
+    "injected_indices": [
+      14,
+      28,
+      38,
+      47
+    ],
+    "plan": "71777c25a620e04ff83a0da57b7e90cac49d59e7017a2dc46aa5805fa88667f9",
+    "secondary": {
+      "indices": [
+        1
+      ],
+      "service": "catalog",
+      "type": "compute"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0012": {
+    "injected_indices": [
+      7,
+      8,
+      44
+    ],
+    "plan": "092c3067b94216fba16232fa246df9d61c15735805ffd4e9dc942f4fc1b277de",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0013": {
+    "injected_indices": [
+      15,
+      18,
+      34,
+      36,
+      41,
+      43
+    ],
+    "plan": "bb6edf84f15252c6baab68078808a6e2ec5d2da32f16ff29e8f86610a299aa88",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0014": {
+    "injected_indices": [
+      23,
+      26,
+      29,
+      32,
+      34,
+      35,
+      38
+    ],
+    "plan": "0459a1437c326c7394453b385ac78ac90cff72697cd0ebe93edc7d296776a567",
+    "secondary": {
+      "indices": [
+        6,
+        10,
+        42
+      ],
+      "service": "charge",
+      "type": "reject"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0015": {
+    "injected_indices": [
+      15,
+      28,
+      29,
+      39
+    ],
+    "plan": "517e59b79a1bd43cc0e596b7a258a3c7d4471f04e68c6f020788d62eca4ba188",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0016": {
+    "injected_indices": [
+      8,
+      9,
+      13,
+      15,
+      20,
+      29
+    ],
+    "plan": "49fe65a482f380138d49e01dca68b45c492fe408363da297a56de40745cd214c",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0017": {
+    "injected_indices": [
+      4,
+      9,
+      12,
+      17,
+      21,
+      28,
+      29,
+      42,
+      46
+    ],
+    "plan": "6fca1d6a176e87e58d0d539e32a9975d7ed83de34359a1ab0a76dc7b904cacb3",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0018": {
+    "injected_indices": [
+      9,
+      10,
+      12,
+      14,
+      16,
+      18,
+      19,
+      23
+    ],
+    "plan": "95fccc4729ccdb3ab5b207e8830f7a904102f3d0f8e449f82c3106d36f40cb40",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0019": {
+    "injected_indices": [
+      1,
+      3,
+      4,
+      7,
+      31,
+      32,
+      44
+    ],
+    "plan": "ccc22b77529d0350865a70abd1109678aa63a39ce73aa7420c548a285ea69ff9",
+    "secondary": {
+      "indices": [
+        21,
+        22,
+        45
+      ],
+      "service": "basket",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0020": {
+    "injected_indices": [
+      20,
+      35,
+      45
+    ],
+    "plan": "4837f99ad55f87b3d2ec6fa39f1497600a4814763b0589fe38a7ac991c84d84a",
+    "secondary": {
+      "indices": [
+        23
+      ],
+      "service": "catalog",
+      "type": "wait"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0021": {
+    "injected_indices": [
+      2,
+      6,
+      12,
+      31
+    ],
+    "plan": "cf5e6e68932d397a6fa58690115f3a6679c03938d92c462fa6c598246e03dd22",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0022": {
+    "injected_indices": [
+      2,
+      17
+    ],
+    "plan": "228c49295af6fffb07146e48a902e447ba56026eebe1e09ecfd3b479ec08d3b9",
+    "secondary": {
+      "indices": [
+        43
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0023": {
+    "injected_indices": [
+      4,
+      13,
+      22,
+      24,
+      35,
+      36,
+      37,
+      40,
+      43
+    ],
+    "plan": "b9c84889bd3702ed66c4d49d147144622b2ab6320634334c5801c9788ed78832",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0024": {
+    "injected_indices": [
+      11,
+      20,
+      36,
+      45
+    ],
+    "plan": "ee11a635c159e23d771eb556d63b5bef23ad2afd623f99e196361aae1a32409e",
+    "secondary": {
+      "indices": [
+        12
+      ],
+      "service": "dispatch",
+      "type": "compute"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0025": {
+    "injected_indices": [
+      3,
+      6,
+      7,
+      20,
+      31,
+      38
+    ],
+    "plan": "52d2e1c13a311a336910191c5322e6d50b94823117721c2a1b3ea96825f34507",
+    "secondary": {
+      "indices": [
+        17,
+        41
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0026": {
+    "injected_indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+    ],
+    "plan": "42f31a54639adbf9f8adbd91700eebaf9777b7045601e968e23f1db453243c5f",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0027": {
+    "injected_indices": [
+      34,
+      43
+    ],
+    "plan": "ce40649bfa43fa00992b164d09d07e7ca73fb68f9a832455ec8deca66b90fc43",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0028": {
+    "injected_indices": [
+      18,
+      47
+    ],
+    "plan": "0f10865a7c784f8b2f0dcd70f5c968f9fbbbc07e856ae7b2ed7a84cfdbce0ac1",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0029": {
+    "injected_indices": [
+      2,
+      5,
+      19,
+      44
+    ],
+    "plan": "a8b022e12bf329078bab59ea3ade9b86cac48b3a212b04ddc8ddea3a6c06276c",
+    "secondary": {
+      "indices": [
+        41
+      ],
+      "service": "catalog",
+      "type": "wait"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0030": {
+    "injected_indices": [
+      0,
+      6,
+      14,
+      30,
+      32,
+      35
+    ],
+    "plan": "a1dfa19116b71839917feffa16f6f672e6a67ce3bb9c4d34035a78106abe038c",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0031": {
+    "injected_indices": [
+      2,
+      12,
+      17,
+      18,
+      22,
+      34
+    ],
+    "plan": "baa9ca9dc86c09e15ec3fce4686f5fa28f87513d5f31624124beed0a5f9b50ab",
+    "secondary": {
+      "indices": [
+        41,
+        44
+      ],
+      "service": "basket",
+      "type": "retry"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0032": {
+    "injected_indices": [
+      16,
+      18,
+      23,
+      25,
+      32,
+      42,
+      46
+    ],
+    "plan": "4274aab7535a6ab202d7658ff7e83646803614bd1151ae4b33c9618cf121ab5e",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0033": {
+    "injected_indices": [
+      13,
+      14,
+      16,
+      19,
+      20
+    ],
+    "plan": "5af0a93e41d488fa169b28054ab1e58a50bf223336f5cd013fa24d23f6d14b1f",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0034": {
+    "injected_indices": [
+      1,
+      25,
+      26,
+      32
+    ],
+    "plan": "8eea82bb8ed5208e4c15248be1174677ee544a63791c3db7c38c892bec92fcf5",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0035": {
+    "injected_indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25
+    ],
+    "plan": "86a8a83805544e3c8eaa89bf41742c7aec3158b3afd9cba92906f897d4508c80",
+    "secondary": {
+      "indices": [
+        1,
+        3,
+        19,
+        22
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0036": {
+    "injected_indices": [
+      0,
+      8,
+      12,
+      13,
+      15,
+      21,
+      29,
+      30,
+      32,
+      45
+    ],
+    "plan": "67a9055f1694533388bb1a6b98d69c98ea59abcb8773772d9972bde1d5453d67",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0037": {
+    "injected_indices": [
+      0,
+      13,
+      18,
+      23,
+      38,
+      46
+    ],
+    "plan": "d9763af36a5c5e55469a9c90479b4d129f5ec59d04fbc3e37e7338601dba84f5",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0038": {
+    "injected_indices": [
+      9,
+      27,
+      38
+    ],
+    "plan": "8ef59cef201f8e5e6c2cf480173a67d48107b9a36d7ed9ad42b7df8225cf90ef",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0039": {
+    "injected_indices": [
+      19,
+      20,
+      21
+    ],
+    "plan": "01cf4fa73e2bbbc64dbb7cd81876c0f9b566227780b20992d4356282af39579d",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0040": {
+    "injected_indices": [
+      15,
+      16,
+      17,
+      26
+    ],
+    "plan": "4f61868a7f45a34bb8f7d75db386cc3761ca334830dbf087c285f2c25948a04d",
+    "secondary": {
+      "indices": [
+        19
+      ],
+      "service": "basket",
+      "type": "retry"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0041": {
+    "injected_indices": [
+      1,
+      6,
+      7,
+      17,
+      24,
+      28,
+      29,
+      39,
+      43,
+      45
+    ],
+    "plan": "7387df8c37ca4c0fdf6d1ed3f0d4cdcb4a453fbc473d4c148dfd4421d3bf9ee0",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0042": {
+    "injected_indices": [
+      14,
+      43
+    ],
+    "plan": "32e5f7c88fa469280c8c376d5a8079aab5f17a9df7c599f0ad9ee3ddab68451d",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0043": {
+    "injected_indices": [
+      0,
+      9,
+      29,
+      38,
+      39,
+      46
+    ],
+    "plan": "9cb2a57de9e5bee55ee781602508f9ec731e82d55378741ef72203726682c6aa",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0044": {
+    "injected_indices": [
+      11,
+      14,
+      25,
+      30,
+      32,
+      35,
+      40
+    ],
+    "plan": "58db4a224e2bc517073c8eaacd6ad0698f694862e8f0ac4adff6439dde59371a",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0045": {
+    "injected_indices": [
+      12,
+      22,
+      23,
+      24,
+      26,
+      40,
+      47
+    ],
+    "plan": "ecf137d8e83b6e4b8f7fd8f99689a07d343df01eae373aa30fb8870c315c2805",
+    "secondary": {
+      "indices": [
+        6,
+        43,
+        46
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0046": {
+    "injected_indices": [
+      6,
+      26
+    ],
+    "plan": "cfde2f19d2f8436a0c5986f29d7d97d8e90ead3769e6ee2fe91519594ea53466",
+    "secondary": {
+      "indices": [
+        26
+      ],
+      "service": "stock",
+      "type": "compute"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0047": {
+    "injected_indices": [
+      4,
+      14,
+      16
+    ],
+    "plan": "dea39ed307e2ab2f7bbfb5f9239ffb19dc23d5f45b7053e54f5dede40d7434f9",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0048": {
+    "injected_indices": [
+      15,
+      17,
+      18,
+      19,
+      22,
+      23,
+      25
+    ],
+    "plan": "e6aa8ac4479f0e1bafeee0e6e5e8a8541f3cdc831e2e1632f4cc22a447c4e501",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0049": {
+    "injected_indices": [
+      18,
+      22,
+      28,
+      29,
+      32,
+      34,
+      39,
+      41,
+      42
+    ],
+    "plan": "50f40dbbe436e2e3eaea5df3433d5314fa1a2605083ef46e71fd29ab24f7be5a",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0050": {
+    "injected_indices": [
+      7,
+      10,
+      12,
+      14
+    ],
+    "plan": "f57db9a027e7d206e2cb3ed532740ef37667dcaf3f3c6b46fe420c0b532b538a",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0051": {
+    "injected_indices": [
+      5,
+      11,
+      39
+    ],
+    "plan": "a16a5da985d643e494794b04cfd7defdec9c0f0d58619a5f7447b46822c4f97e",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0052": {
+    "injected_indices": [
+      35,
+      36,
+      38,
+      39,
+      40,
+      42,
+      44
+    ],
+    "plan": "9b12a365717a37deae176a3f6aeed557e67acabb5699934087082d2fd84949a7",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0053": {
+    "injected_indices": [
+      14,
+      16,
+      17,
+      19,
+      22,
+      24,
+      25,
+      26
+    ],
+    "plan": "d0f8bc0c2ae36e0483ce1ef46feba741791d9f762a8b09fb60171c8f2acbccde",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0054": {
+    "injected_indices": [
+      27,
+      43,
+      44
+    ],
+    "plan": "922e9a7193485dd1c69fc01436e9aeda3be2ad5b8f13999ef538786602f162c6",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0055": {
+    "injected_indices": [
+      34,
+      38,
+      39,
+      40,
+      44
+    ],
+    "plan": "cb6ec2e4f894af887ae0da396e76c16dc78ad367ff755c74b58920ddb0370d5b",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0056": {
+    "injected_indices": [
+      3,
+      6,
+      9,
+      19,
+      25,
+      27,
+      28,
+      30,
+      38,
+      41,
+      43,
+      47
+    ],
+    "plan": "f7511115074419b7d7bf511cc78e4ed8c42240e706c5e23eb2cca7d105a0a938",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0057": {
+    "injected_indices": [
+      4,
+      11,
+      13,
+      16,
+      20,
+      41,
+      46
+    ],
+    "plan": "70fa0e644e4ea74e985f0cce9bf4d327a2fd3abe3ca7b8a20d2013415c26e45b",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0058": {
+    "injected_indices": [
+      22,
+      28,
+      29,
+      32,
+      33,
+      34,
+      40
+    ],
+    "plan": "ab51d768290e8c8d3c38dc4394358af1dc7129febc318d82d8bea10e2b539172",
+    "secondary": {
+      "indices": [
+        19,
+        40,
+        42
+      ],
+      "service": "stock",
+      "type": "retry"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0059": {
+    "injected_indices": [
+      1,
+      21,
+      31,
+      33,
+      38
+    ],
+    "plan": "8dd9f80c809fa3e0a5e1f4982e8564ebdc0df31a5dd7a9df1f324d63285ae776",
+    "secondary": {
+      "indices": [
+        21,
+        26
+      ],
+      "service": "dispatch",
+      "type": "compute"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0060": {
+    "injected_indices": [
+      6,
+      8,
+      20,
+      28,
+      35,
+      41
+    ],
+    "plan": "8e4b94a117b56d25e45a7ff0ad5143668ce40c2c4e5eb98eec0a8d27b746ffd9",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0061": {
+    "injected_indices": [
+      24,
+      26,
+      27,
+      28,
+      30,
+      32
+    ],
+    "plan": "115b7c47032eb3a88650b4c2e3f0e53cb530d7f441ead6bd0b62157cc19ef20f",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0062": {
+    "injected_indices": [
+      16,
+      20,
+      26,
+      28,
+      33,
+      34,
+      35
+    ],
+    "plan": "ce06cb4a39b25328d56c0ed72cc0409b491e611a31c315a6b8b518c3e77195f6",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0063": {
+    "injected_indices": [
+      2,
+      4,
+      10,
+      13,
+      23,
+      27,
+      31,
+      34,
+      41,
+      44
+    ],
+    "plan": "ca745fbf925de0567ad8913ba885b6af3c8e286292d2e3014270d1be32c10328",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0064": {
+    "injected_indices": [
+      15,
+      16,
+      23,
+      37
+    ],
+    "plan": "b2e77616d8ebaecab29602a3d4f8959d579cc7fc1ce0b52652c589c787d84816",
+    "secondary": {
+      "indices": [
+        1
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0065": {
+    "injected_indices": [
+      7,
+      12,
+      23,
+      32,
+      35,
+      47
+    ],
+    "plan": "d92793a0455572918c7babf7c16b7f361eb6b889c0ebd93ff571a5d8d1915d2c",
+    "secondary": {
+      "indices": [
+        2,
+        39
+      ],
+      "service": "stock",
+      "type": "wait"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0066": {
+    "injected_indices": [
+      1,
+      13,
+      17,
+      20,
+      23
+    ],
+    "plan": "811b1b8fa17789225b4867bd29329c4b6c381e26d8b5792aa6e419dd0920dab0",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0067": {
+    "injected_indices": [
+      1,
+      2,
+      3,
+      11,
+      18,
+      25,
+      32,
+      43,
+      44
+    ],
+    "plan": "c1104613227fc404a7daa5a6a06d22c95ed5f83609cfabc4d2a2bb051bffbc89",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0068": {
+    "injected_indices": [
+      25,
+      27,
+      32
+    ],
+    "plan": "da209baf30cdfa15fb5e7eedd77e73319f2481629e86ead2acb24ae7a1287661",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0069": {
+    "injected_indices": [
+      5,
+      15,
+      33,
+      38,
+      43
+    ],
+    "plan": "d3722b10b49bc9814721328964de424399b0c422a0c0878267c0b7f4b1eb6967",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0070": {
+    "injected_indices": [
+      7,
+      8
+    ],
+    "plan": "c08febba63b84931a2c37d194065f4d5f27aa4ada3dfc3333ac9715dbf262f09",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0071": {
+    "injected_indices": [
+      0,
+      6,
+      10,
+      15,
+      17,
+      22,
+      27,
+      30,
+      33,
+      35,
+      37,
+      43
+    ],
+    "plan": "72a6f2554999df75c4a3b9c883de4617c66eb161d0ec38a02a61110d37d90e48",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0072": {
+    "injected_indices": [
+      2,
+      22,
+      42,
+      43
+    ],
+    "plan": "f868838c9b7024789ca756b227718cd5a10a4013f7e32942a9f2c3ae721de21b",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0073": {
+    "injected_indices": [
+      4,
+      12,
+      14,
+      23,
+      32,
+      35,
+      38,
+      44
+    ],
+    "plan": "dfec77a1ee64d07c8aff517ff72fbf423e17392787b015b64d61d56117465de7",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0074": {
+    "injected_indices": [
+      25,
+      27,
+      36,
+      38,
+      42,
+      44
+    ],
+    "plan": "7890ff2122755ec1234d37d05bce049a0ac4a3e11a604d5ea124fc435b43eba2",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0075": {
+    "injected_indices": [
+      10,
+      12,
+      14,
+      19,
+      20,
+      25,
+      35,
+      38,
+      47
+    ],
+    "plan": "8c55b8295aecba63fb636ceeb0e093a90d109bf2b65957959f5d6585f3c10819",
+    "secondary": {
+      "indices": [
+        11,
+        19,
+        33,
+        44
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0076": {
+    "injected_indices": [
+      9,
+      17,
+      22,
+      25,
+      41,
+      42,
+      47
+    ],
+    "plan": "74bff1905a2e0904a381e2f16f40b0e00ddad981cb966ea71034afd69912638c",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0077": {
+    "injected_indices": [
+      0,
+      1,
+      2
+    ],
+    "plan": "220d1acf628f98a236277479a016d0ed07bee2628aa9f90b6489f7e68d8202c6",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0078": {
+    "injected_indices": [
+      5,
+      11,
+      15,
+      25,
+      28,
+      29,
+      32,
+      41
+    ],
+    "plan": "403854bc62e34a2fb7a39853ff51704a6ba6dcf3fa6f5a4ed7c70c6f0504b624",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0079": {
+    "injected_indices": [
+      12,
+      13,
+      17,
+      23,
+      37,
+      38
+    ],
+    "plan": "f5a18a224a9559df194d5e5e4101cad83c5d1dd7ed30b0621a69dce74d9f4e6c",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0080": {
+    "injected_indices": [
+      0,
+      1,
+      2
+    ],
+    "plan": "eb53ab9ef3e47112bec6062c4797abbabdb1d273c8189133ecf17df5ba6df4a0",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0081": {
+    "injected_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "plan": "b047d32aa771b550ff2631a02ad78b424ff8e547437943291aed79039a8dae93",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0082": {
+    "injected_indices": [
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36
+    ],
+    "plan": "8871f8978b5305d7da420113b3e57bcb3ed13375b8b12ad801075c31a86cf222",
+    "secondary": {
+      "indices": [
+        24,
+        33,
+        34,
+        43
+      ],
+      "service": "basket",
+      "type": "reject"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0083": {
+    "injected_indices": [
+      9,
+      16,
+      25,
+      27,
+      36,
+      40
+    ],
+    "plan": "0cb960c2a38cb7d4c11392e84acf1e70172fd6ece5a14bf5fb1de4a95a9a6540",
+    "secondary": {
+      "indices": [
+        21,
+        24
+      ],
+      "service": "quote",
+      "type": "reject"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0084": {
+    "injected_indices": [
+      27,
+      28
+    ],
+    "plan": "80ebb321a6eaaf79d28691174d2b091724cbf4707a8e8da2d6a4c25f88139210",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0085": {
+    "injected_indices": [
+      5,
+      10,
+      30,
+      36
+    ],
+    "plan": "b1d1552f404171b1f93fc333e9b8a489758b2b13e2857719e5280a759e3aeb0b",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0086": {
+    "injected_indices": [
+      17,
+      18,
+      22,
+      24,
+      26,
+      31
+    ],
+    "plan": "1e140c55fdf5053be69199e0da8002e764e60f5b472d67c3c12fe4e0dfe7fc04",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0087": {
+    "injected_indices": [
+      6,
+      23,
+      33,
+      41,
+      45
+    ],
+    "plan": "6d835165550040c269eb65d56a2493e39eb6fe0f16bf67e2dbcef5bc283e9c0c",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0088": {
+    "injected_indices": [
+      18,
+      19,
+      21,
+      23,
+      24,
+      25
+    ],
+    "plan": "f4c3dc532aa467df5c9c94bff2aa0c6c5e616d456e8ce24c1e66b4bcc09655d7",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0089": {
+    "injected_indices": [
+      6,
+      39
+    ],
+    "plan": "9816d88f47cacdee04ed50f4f737ec19be43b1a7feda12eaa1124482de2cefd0",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0090": {
+    "injected_indices": [
+      24,
+      25,
+      34,
+      43,
+      44
+    ],
+    "plan": "ee87ac7b01c26d068e0c272232e1b37e986e9b113f3187499d3fe0ed688b6a49",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0091": {
+    "injected_indices": [
+      35,
+      36,
+      38,
+      40,
+      41
+    ],
+    "plan": "853dd772b37b0447e31749b172f828b4ab9bedca71d2b6a9ce6857154db44e1b",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0092": {
+    "injected_indices": [
+      12,
+      21,
+      28
+    ],
+    "plan": "9cd6842582306f97849c6fa1cbfb4710ed9b5d1444e169bb0fbe63e32c75d8f9",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0093": {
+    "injected_indices": [
+      5,
+      16,
+      26,
+      29
+    ],
+    "plan": "a81585024ce8fc6bc3530c53013078fcb182834ad1ea6b42f288f78a956d4326",
+    "secondary": {
+      "indices": [
+        26
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0094": {
+    "injected_indices": [
+      30,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40
+    ],
+    "plan": "4db670762430d0b86902e171d5a408f8c5e2eb605bef4f66a94c7db95c99952c",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0095": {
+    "injected_indices": [
+      27,
+      28,
+      35,
+      36,
+      46,
+      47
+    ],
+    "plan": "444647338f9437c958b30aec11d59343ec6f5a53b1c44ec34881d4ef38cb3093",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0096": {
+    "injected_indices": [
+      15,
+      17
+    ],
+    "plan": "a71410b2e4849c323cefdefe0014c891d1e8caf5cbf2a4f3fbf255dbef2a7ee6",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0097": {
+    "injected_indices": [
+      3,
+      11,
+      12,
+      21,
+      29,
+      31,
+      37,
+      38,
+      41,
+      45
+    ],
+    "plan": "03a8f882f966ad02d559fb337429f0bcdae66d6e315ebe5c7f54b8e28ad0568c",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0098": {
+    "injected_indices": [
+      7,
+      11,
+      18,
+      35,
+      46
+    ],
+    "plan": "cdf0bcd4b6e4a49e8e150c8f1abde5056858c30606d632301212c5095e51b9b8",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0099": {
+    "injected_indices": [
+      13,
+      15,
+      16,
+      17,
+      21,
+      22,
+      23,
+      24,
+      27,
+      28,
+      29,
+      30
+    ],
+    "plan": "93eb724bb44dd38e8d3c197bf50497e81572e695e563f1d3fd6f39a4c2afd402",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0100": {
+    "injected_indices": [
+      13,
+      14,
+      19,
+      20,
+      21
+    ],
+    "plan": "00048c27e1ee60992af8cdff5ce1123cb956d871754aff93f6bda66195b4f143",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0101": {
+    "injected_indices": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "plan": "7db21250cba48645fbfe3f07fb557aa69fc3f8bd8563cc488e0a62d747ccabae",
+    "secondary": {
+      "indices": [
+        1,
+        4,
+        29
+      ],
+      "service": "stock",
+      "type": "reject"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0102": {
+    "injected_indices": [
+      8,
+      34,
+      35,
+      43
+    ],
+    "plan": "fc4f28c3a3cb6eb17a27151662e4c6ed310dfb81e115d45f794c49b70c51649d",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0103": {
+    "injected_indices": [
+      43,
+      44,
+      45
+    ],
+    "plan": "22ffc2f2abcb13e543ae87e65c53ea13657de5686e0fd55358a611d579fb2403",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0104": {
+    "injected_indices": [
+      4,
+      16,
+      26,
+      28,
+      42,
+      44
+    ],
+    "plan": "4c5189b34c1f08e4a2b4bb5e87f6f60f2c2de37a20b9754d7b7fd9f92c419bab",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0105": {
+    "injected_indices": [
+      20,
+      47
+    ],
+    "plan": "cdd4c0ad1460e4f30f3c3d2a39f49628ad0b66df0824d2d89d48d24fb3ad2637",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0106": {
+    "injected_indices": [
+      1,
+      12,
+      19,
+      26
+    ],
+    "plan": "0741cfb92e697e48ca8c92584b7c35231e3c17a35c6ba03613986954f8868b23",
+    "secondary": {
+      "indices": [
+        1
+      ],
+      "service": "quote",
+      "type": "reject"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0107": {
+    "injected_indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "plan": "30c8c2389beba3b2c8bd56a2fb0e698f1b5b4c2ab536c43e0683d6cf12c0f14c",
+    "secondary": {
+      "indices": [
+        11,
+        42
+      ],
+      "service": "basket",
+      "type": "wait"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0108": {
+    "injected_indices": [
+      6,
+      21,
+      26,
+      28,
+      45
+    ],
+    "plan": "bc681e1b68bdfa9968174edfb7ca5ec37341e929e08826651fad1314352b9103",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0109": {
+    "injected_indices": [
+      8,
+      14,
+      15,
+      22,
+      43,
+      45
+    ],
+    "plan": "bd6f1a296862cfa674ff671f358fddebbda633032747cf2e507b752b4ebaca4a",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0110": {
+    "injected_indices": [
+      1,
+      2,
+      3
+    ],
+    "plan": "b2abd2e427f33606ae5df73751f780bc5def102223e924306659abb4da829289",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0111": {
+    "injected_indices": [
+      16,
+      17,
+      21,
+      26,
+      27,
+      34,
+      35
+    ],
+    "plan": "a080cb30e2a8fd121d9ca5f886f3b8bfb8e1f6d34d7d86a286fea2b3bfe454a0",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0112": {
+    "injected_indices": [
+      19,
+      22,
+      41
+    ],
+    "plan": "c6d0a76fd3644a904ce0e961984ef3e8af8312080d6ff155ff5990ca361737ef",
+    "secondary": {
+      "indices": [
+        0
+      ],
+      "service": "charge",
+      "type": "retry"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0113": {
+    "injected_indices": [
+      1,
+      5,
+      11,
+      15,
+      42
+    ],
+    "plan": "9f161ce59cd4bb1e65de42c3345c4e34d62fb955de4c16b7635e457aedeeff3b",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0114": {
+    "injected_indices": [
+      0,
+      3,
+      4,
+      5,
+      31,
+      34,
+      46
+    ],
+    "plan": "0c6fe749043aa06dd5829716d8a84350bae86b2b7389f1a9a9c3e87e9d5043ad",
+    "secondary": {
+      "indices": [
+        2,
+        30,
+        42
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0115": {
+    "injected_indices": [
+      0,
+      18,
+      21,
+      23,
+      33,
+      37,
+      38,
+      39,
+      41
+    ],
+    "plan": "5b24ba211555a7384ed0d958eae82491fdd66b20c00fd14c2db84e22644dda24",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0116": {
+    "injected_indices": [
+      3,
+      4,
+      11,
+      13
+    ],
+    "plan": "031e0ccc53cfbfe6d5dfdd025fe3f8125358640382dd2e20f1475d138e166b23",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0117": {
+    "injected_indices": [
+      36,
+      42
+    ],
+    "plan": "097c5c61f361f8180c2c8199d168c0f4b2688158b302761df3132f3a70e37576",
+    "secondary": {
+      "indices": [
+        2
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0118": {
+    "injected_indices": [
+      11,
+      12,
+      14,
+      16,
+      17,
+      18,
+      20,
+      22
+    ],
+    "plan": "0c7d2524f4db51dd5c54c4e0840daebcf45fd074f3d6624d7dae9a4021d3cb01",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0119": {
+    "injected_indices": [
+      3,
+      11,
+      21,
+      22,
+      28
+    ],
+    "plan": "65bb6e07b57a412668389d9cba15b884921318c28d740b2f5ed3ed75ce332a8b",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0120": {
+    "injected_indices": [
+      21,
+      36,
+      43
+    ],
+    "plan": "8ef2d9c09f82af2bc52d45512a0492e5c30ec2aa84e2a5c693b6ed78c3b8c0f1",
+    "secondary": {
+      "indices": [
+        18
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0121": {
+    "injected_indices": [
+      4,
+      20,
+      21,
+      26,
+      32
+    ],
+    "plan": "04109c0282be0f4cb63cdbf7bf686b938c8e6de8e854c84e3f022c27084a739f",
+    "secondary": {
+      "indices": [
+        0,
+        4
+      ],
+      "service": "basket",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0122": {
+    "injected_indices": [
+      2,
+      16,
+      18,
+      22,
+      39,
+      43,
+      44
+    ],
+    "plan": "a329f1bc6f4292a0cfafb20a53a613d14b93aa964c1595daf06630b37f6fdeac",
+    "secondary": {
+      "indices": [
+        17,
+        22,
+        38
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0123": {
+    "injected_indices": [
+      0,
+      1,
+      2,
+      12,
+      19,
+      28,
+      33,
+      37,
+      39
+    ],
+    "plan": "bae1b178fa14e7b014dd5e0f4da51aeb0addeada4159e1db4bf32d9dbd7c5118",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0124": {
+    "injected_indices": [
+      23,
+      27,
+      36,
+      39,
+      44,
+      45
+    ],
+    "plan": "424bca6c545ab656b5d37c6f13e230f04aca0593de3388f1518e0dca6b4b9662",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0125": {
+    "injected_indices": [
+      18,
+      24,
+      29,
+      38
+    ],
+    "plan": "c5cfd701b5e1da91eb350926539cdb849e61b77fd61e23c4efb4e1899e564f87",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0126": {
+    "injected_indices": [
+      38,
+      39,
+      40,
+      44,
+      47
+    ],
+    "plan": "caf5bbe0f95e6d69ea7403fbf4bbdabdb14e7c049c2a5399cf2709a1f7337978",
+    "secondary": {
+      "indices": [
+        24,
+        29
+      ],
+      "service": "quote",
+      "type": "wait"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0127": {
+    "injected_indices": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "plan": "90e566b6f41c25b8b052ff2b390ed55018b2e50c4efca7045ed6b784c8b879e6",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0128": {
+    "injected_indices": [
+      8,
+      23,
+      29,
+      35
+    ],
+    "plan": "7dfbddd2f3dd1f6af318b8d213345a3d18c9dd0380cf802cf7a1d4cce8ae6217",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0129": {
+    "injected_indices": [
+      3,
+      5,
+      9,
+      10,
+      12,
+      13,
+      16
+    ],
+    "plan": "d3d6036fbd6ff8625544c79a001c3d5725cbfaea913b810ffcfeb8053ae29574",
+    "secondary": {
+      "indices": [
+        1,
+        29,
+        31
+      ],
+      "service": "stock",
+      "type": "reject"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0130": {
+    "injected_indices": [
+      35,
+      36,
+      47
+    ],
+    "plan": "3a228c39dde2508b9b854134d12b1f887dadeb7ecd16f0177fe5bb2fb61d2bc9",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0131": {
+    "injected_indices": [
+      20,
+      29,
+      41
+    ],
+    "plan": "9d6ab5c2a41e2866784a418a638c3ef3c5abbfc36ad563ea62a2f83ae9990917",
+    "secondary": {
+      "indices": [
+        34
+      ],
+      "service": "charge",
+      "type": "wait"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0132": {
+    "injected_indices": [
+      12,
+      20,
+      30,
+      39
+    ],
+    "plan": "0f9dbf0fe2d83ef316b71e306cb307a3c67c9f1bc36076ea728f1d0407de11d3",
+    "secondary": {
+      "indices": [
+        16
+      ],
+      "service": "charge",
+      "type": "retry"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0133": {
+    "injected_indices": [
+      5,
+      6,
+      16,
+      19,
+      34,
+      41,
+      42
+    ],
+    "plan": "c1278ac6bf7aac0c0708bab29842377dc78919ed464436aeaca642455be29c29",
+    "secondary": {
+      "indices": [
+        0,
+        4,
+        26
+      ],
+      "service": "basket",
+      "type": "reject"
+    },
+    "service": "catalog",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0134": {
+    "injected_indices": [
+      3,
+      4,
+      13,
+      25,
+      26,
+      34,
+      37,
+      44,
+      45
+    ],
+    "plan": "2fea521caecd235c9010dfb635ccbbfff12e282165aa86c152fa42b7d0377290",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0135": {
+    "injected_indices": [
+      18,
+      25,
+      30,
+      32,
+      42,
+      43
+    ],
+    "plan": "7d1b16c0172d2d6e684dec075bb8db341c2463ada81f35682ba8d4805f67d173",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0136": {
+    "injected_indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      16
+    ],
+    "plan": "94814ee1e1e24b03c60ab33aa013234771e22982ca81166efdfeedbcf470d0a1",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0137": {
+    "injected_indices": [
+      8,
+      13,
+      22,
+      32,
+      43
+    ],
+    "plan": "bfa4f4e85f66ef3222f732f8d672369aabe33b9faddfd89b0ae7026afea0d95c",
+    "secondary": {
+      "indices": [
+        0,
+        29
+      ],
+      "service": "dispatch",
+      "type": "compute"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0138": {
+    "injected_indices": [
+      25,
+      27,
+      31,
+      33,
+      36
+    ],
+    "plan": "9b73030f38279227278d6a6b4eb34b83623e06ae5d6bf89b10dcd7e9479ca63a",
+    "service": "basket",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0139": {
+    "injected_indices": [
+      15,
+      16,
+      17,
+      18,
+      28
+    ],
+    "plan": "1c2a6a309d914c4517009c8f596399d9d72d2ad6bf7849a13239f250d1314eff",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0140": {
+    "injected_indices": [
+      23,
+      25,
+      26,
+      28,
+      33,
+      34
+    ],
+    "plan": "3376636b1730a46923dbdb525baafb7ea7dc1ad11d46883e158c9aaa78882fae",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0141": {
+    "injected_indices": [
+      19,
+      20,
+      23
+    ],
+    "plan": "f679e0e99c9d60b60338d9607df5a0394551d01f52dda20a48f7e4a327919d95",
+    "secondary": {
+      "indices": [
+        22
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0142": {
+    "injected_indices": [
+      1,
+      12,
+      22,
+      29,
+      30,
+      36
+    ],
+    "plan": "445b751d352779fdabc334ff8e73915caf37aa5f5d58aac5fda2929372b7f613",
+    "secondary": {
+      "indices": [
+        10,
+        32
+      ],
+      "service": "quote",
+      "type": "retry"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0143": {
+    "injected_indices": [
+      2,
+      9,
+      20,
+      30,
+      34
+    ],
+    "plan": "f7301a283b20b0707f2c4c0e6457da83ef1da1e00cd43d79c1c0be9951b36ee0",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0144": {
+    "injected_indices": [
+      19,
+      22,
+      38
+    ],
+    "plan": "1b1cbc7e9d06ee95a2850939026eb9eea7c39d36b63c34d20b1dbe5e32cc8bb1",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0145": {
+    "injected_indices": [
+      14,
+      20
+    ],
+    "plan": "476f23023f4131eb5051abae9ea5fbf2cb2376cadeae016113c1cfa1c8e4fe9f",
+    "secondary": {
+      "indices": [
+        37
+      ],
+      "service": "stock",
+      "type": "reject"
+    },
+    "service": "quote",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0146": {
+    "injected_indices": [
+      18,
+      20,
+      22,
+      31,
+      44,
+      45
+    ],
+    "plan": "e02d1f1248041350bd8d9af2bf9defcad629ed06dcec53cda67bd2dd2ca1546b",
+    "service": "quote",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0147": {
+    "injected_indices": [
+      39,
+      41,
+      43,
+      46
+    ],
+    "plan": "63135cf05bd645ed2e14c130f669a178389728401e975ca176439c7b77d053a0",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0148": {
+    "injected_indices": [
+      33,
+      40,
+      43,
+      47
+    ],
+    "plan": "237ce8b59df51e4c21cb9b03e57916adc9d90579ca4cfc7b2a1cbc9292ad7121",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0149": {
+    "injected_indices": [
+      4,
+      11,
+      20,
+      26,
+      28,
+      31,
+      38,
+      42,
+      45
+    ],
+    "plan": "f7a0b798d9a7a3b381a09c7c9e2c2ad78ec6896e2de1ead551edb88093847936",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0150": {
+    "injected_indices": [
+      1,
+      14,
+      21,
+      23,
+      25,
+      37,
+      38,
+      42
+    ],
+    "plan": "2ee31d621602dc92d8f306498d7b5b608f86f9eb7047e33cabc426d34044f5c3",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0151": {
+    "injected_indices": [
+      24,
+      29,
+      38,
+      39
+    ],
+    "plan": "91bc616cd939940d3160d2f3ca669aeabf3365be55d8b207834763b572ed52d0",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0152": {
+    "injected_indices": [
+      8,
+      9,
+      12,
+      13,
+      14
+    ],
+    "plan": "58dae59dca5b9cf360806dc4c6f01df067c3dfe16590aa903c00fd7f11463f17",
+    "service": "stock",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0153": {
+    "injected_indices": [
+      15,
+      16,
+      19,
+      20,
+      24,
+      26,
+      28
+    ],
+    "plan": "d3fc4dd4397b0d7031bde8dde2dc818b8b96f9693b4c908d0fc8d5ac7faacfd5",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0154": {
+    "injected_indices": [
+      10,
+      12,
+      17,
+      30,
+      39,
+      45
+    ],
+    "plan": "04117aca8aa8a0f7615cff9aa86e9786185b62b02e8c994be55ad849af91dbc9",
+    "service": "basket",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0155": {
+    "injected_indices": [
+      6,
+      13,
+      15,
+      35
+    ],
+    "plan": "73ab4ddf1279a163e54dc71879ff143b5f7ad99ad32fd4abc80828d0f07dd987",
+    "secondary": {
+      "indices": [
+        47
+      ],
+      "service": "dispatch",
+      "type": "reject"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "retry"
+  },
+  "cal-0156": {
+    "injected_indices": [
+      10,
+      12,
+      19,
+      20,
+      28,
+      43,
+      47
+    ],
+    "plan": "cd151781513368407feff9c9da91ab3736d0391b99212c9bdef8ce58a368a0fb",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0157": {
+    "injected_indices": [
+      4,
+      5,
+      26,
+      29,
+      31,
+      33
+    ],
+    "plan": "a5933c2674a47e4cdcd3e3b12f1385084b06c6aa7f894615acf27901f82f6f93",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0158": {
+    "injected_indices": [
+      16,
+      17,
+      20,
+      23,
+      37,
+      38
+    ],
+    "plan": "a0987b7e6d15c09e20c8ae2df3d0ecba0de243c7c976e41415b11ce14a1d4c51",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0159": {
+    "injected_indices": [
+      2,
+      4,
+      9,
+      10,
+      18,
+      28,
+      31,
+      35,
+      36,
+      44
+    ],
+    "plan": "17440d626cd1d80d8781a046325b3b2c620ea5b12450b4f8980b778c4be736a4",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "wait"
+  },
+  "cal-0160": {
+    "injected_indices": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "plan": "f96e9d8d6a60e4bd46d2617394577d1420129a971505144f4a2bd9f66299843c",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0161": {
+    "injected_indices": [
+      0,
+      12,
+      26,
+      34,
+      37,
+      41
+    ],
+    "plan": "ea339f684c6a2926f461d8cc742268f5d50883a6b1cfee65485da3840845aea4",
+    "secondary": {
+      "indices": [
+        22,
+        24
+      ],
+      "service": "basket",
+      "type": "reject"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0162": {
+    "injected_indices": [
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "plan": "2d72ff23b49320f4929d0ae2f655a2597207d67e783e63bd50e941707b8432b0",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0163": {
+    "injected_indices": [
+      3,
+      9,
+      44
+    ],
+    "plan": "d6664fa81e73973998238364977de2a7d0103742d614b5f80106a5be7c14c0c8",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0164": {
+    "injected_indices": [
+      4,
+      5,
+      15,
+      20,
+      23,
+      31,
+      32,
+      34,
+      46
+    ],
+    "plan": "ce7a30d12c4cad3548e7c6c0c7250e64dd18e09b402ab1752360d0b9a110991a",
+    "service": "basket",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0165": {
+    "injected_indices": [
+      1,
+      3,
+      12,
+      13,
+      26,
+      37,
+      40
+    ],
+    "plan": "31ad1c24e3a87736f838555c92759f3083ddec434e845abce35882a36cabbed7",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0166": {
+    "injected_indices": [
+      29,
+      32,
+      33,
+      35,
+      37,
+      38,
+      40,
+      41
+    ],
+    "plan": "4d47f0b6937147fffd1b9dbd4e04b742f9d8203594d9cdc9c57b0529d966cce8",
+    "service": "dispatch",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0167": {
+    "injected_indices": [
+      3,
+      4
+    ],
+    "plan": "bdfec0e98c4d85b171a9a79059f8a605da9de6e5d3f97f3c23584163384fcbd8",
+    "service": "charge",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0168": {
+    "injected_indices": [
+      1,
+      6,
+      39
+    ],
+    "plan": "56b1aa9fea077f24e980ee740a583f488493a05aab08a151c78b61c3d1a16883",
+    "secondary": {
+      "indices": [
+        1
+      ],
+      "service": "dispatch",
+      "type": "wait"
+    },
+    "service": "charge",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0169": {
+    "injected_indices": [
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "plan": "2661c295e2b6e4f04a26aececc2c8fcc875c6977af4663b4d060701328bfc990",
+    "service": "catalog",
+    "stratum": "loss",
+    "type": "reject"
+  },
+  "cal-0170": {
+    "injected_indices": [
+      17,
+      40,
+      42
+    ],
+    "plan": "450b0aa0c981ba815bbdc8788ee288ee472a62b035bca740f047172652c40c9c",
+    "secondary": {
+      "indices": [
+        25
+      ],
+      "service": "quote",
+      "type": "compute"
+    },
+    "service": "dispatch",
+    "stratum": "overlap",
+    "type": "wait"
+  },
+  "cal-0171": {
+    "injected_indices": [
+      4,
+      18,
+      22,
+      29,
+      31,
+      32,
+      40
+    ],
+    "plan": "b46bcba1d447245469edb66e5c0e750767753976c7d531e05a91ddbe3874af5d",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0172": {
+    "injected_indices": [
+      10,
+      35,
+      40,
+      41
+    ],
+    "plan": "e2ecf775cb04ebc0dfd875d8aa304e19fb4676100b8ef95ce30698336c6c70f4",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0173": {
+    "injected_indices": [
+      1,
+      6,
+      15,
+      16,
+      17,
+      27,
+      28,
+      29,
+      46
+    ],
+    "plan": "ad66872a3ba723d8c1df835b6ba5d530b5ebb6b6f132f043c9fe166b83d9e0be",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0174": {
+    "injected_indices": [
+      0,
+      4,
+      12,
+      15,
+      25,
+      26,
+      31
+    ],
+    "plan": "674625655bfd4dd61f034b415968468b97ea7d1c3168ee98c586d29107b3c9f4",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0175": {
+    "injected_indices": [
+      10,
+      11,
+      12,
+      13,
+      17
+    ],
+    "plan": "b6e34ff0b8e49e6e229a862223568d849d54dbe4cf34ee0981b93de349dbd51b",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0176": {
+    "injected_indices": [
+      3,
+      4,
+      7,
+      10,
+      21,
+      23,
+      24,
+      26,
+      28,
+      33,
+      45,
+      46
+    ],
+    "plan": "ba14ec4fd63ec729a507350d5ac95ce4e12608a4e902211a261702fffd0dfbf2",
+    "service": "stock",
+    "stratum": "ordinary",
+    "type": "reject"
+  },
+  "cal-0177": {
+    "injected_indices": [
+      18,
+      20,
+      34
+    ],
+    "plan": "93979dfaab505bc17134ae7d39f9d3f505953980b88f76dbed2a1f4de2e7626f",
+    "service": "quote",
+    "stratum": "loss",
+    "type": "wait"
+  },
+  "cal-0178": {
+    "injected_indices": [
+      4,
+      10,
+      22,
+      39
+    ],
+    "plan": "19bcd6a9e4b2921c20cf60a01d5ad53dbff33f76328e49764ba44540b4aaf17c",
+    "service": "stock",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0179": {
+    "injected_indices": [
+      1,
+      5,
+      19,
+      20,
+      22,
+      26,
+      32
+    ],
+    "plan": "861ba60a32336978698d0e10b869c1c5dff770e5c317ecc011c7ed22f588d270",
+    "service": "catalog",
+    "stratum": "shift",
+    "type": "wait"
+  },
+  "cal-0180": {
+    "injected_indices": [
+      5,
+      21
+    ],
+    "plan": "de5c26286251e4b62ca022a6772f4009aecea89677d86d457621ef97098e5501",
+    "secondary": {
+      "indices": [
+        13
+      ],
+      "service": "dispatch",
+      "type": "wait"
+    },
+    "service": "basket",
+    "stratum": "overlap",
+    "type": "compute"
+  },
+  "cal-0181": {
+    "injected_indices": [
+      0,
+      28,
+      39
+    ],
+    "plan": "acbce22018ad16c44c4b6588f93cc2dc40447b095f319020721a67997d28baec",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0182": {
+    "injected_indices": [
+      16,
+      24,
+      38
+    ],
+    "plan": "6ae4440a26523899470d4157d1deb2a13210292fd239ce1f8f4426b9cd7ee864",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "compute"
+  },
+  "cal-0183": {
+    "injected_indices": [
+      2,
+      12,
+      13,
+      19,
+      20,
+      38,
+      44
+    ],
+    "plan": "6b049659441e6ed8b23d22a2d50df3297b9bbd7c058e304ce1b34abe23a76cf9",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0184": {
+    "injected_indices": [
+      14,
+      17,
+      21,
+      25,
+      36
+    ],
+    "plan": "4bd7cc44e99dac7f63b738a3a95cf67783039a67e68fb268b831b4f939d11aa6",
+    "secondary": {
+      "indices": [
+        32,
+        40
+      ],
+      "service": "catalog",
+      "type": "retry"
+    },
+    "service": "stock",
+    "stratum": "overlap",
+    "type": "reject"
+  },
+  "cal-0185": {
+    "injected_indices": [
+      6,
+      7,
+      10,
+      23,
+      24,
+      25,
+      27,
+      39,
+      44
+    ],
+    "plan": "107b693f600e45df1d98598ffdf121ee01f33228320f5794580b5bbde12c184b",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "compute"
+  },
+  "cal-0186": {
+    "injected_indices": [
+      16,
+      17,
+      18
+    ],
+    "plan": "a53ed3ffc62a3617fb2db205a9ab601ba29c8fab15650dc178c0323c0e8db030",
+    "service": "charge",
+    "stratum": "ordinary",
+    "type": "compute"
+  },
+  "cal-0187": {
+    "injected_indices": [
+      1,
+      6,
+      11,
+      15,
+      27,
+      35,
+      38
+    ],
+    "plan": "f286827ed160fb94427eddd8107357990a61043581c5ffef6426c1f279b2e56f",
+    "service": "dispatch",
+    "stratum": "loss",
+    "type": "retry"
+  },
+  "cal-0188": {
+    "injected_indices": [
+      5,
+      25,
+      36,
+      42
+    ],
+    "plan": "1307fedd884be34ec25bcd14f82fcdb975d158cd2098f293c060e4bcd15a77e6",
+    "service": "quote",
+    "stratum": "shift",
+    "type": "retry"
+  },
+  "cal-0189": {
+    "injected_indices": [
+      0,
+      9,
+      15,
+      19,
+      26,
+      27,
+      35,
+      41,
+      44
+    ],
+    "plan": "c3b5fe18b65f952658e146f7da889f3c38e5bafa18b21fab1aac8257608d91c8",
+    "service": "dispatch",
+    "stratum": "shift",
+    "type": "reject"
+  },
+  "cal-0190": {
+    "injected_indices": [
+      0,
+      7,
+      9,
+      10,
+      16,
+      19,
+      21,
+      26,
+      32,
+      42
+    ],
+    "plan": "e6b40e3a7dff7ca962a4ebbd7159ae5700b10109e08a3e118247e3d88d1cce2e",
+    "service": "catalog",
+    "stratum": "ordinary",
+    "type": "retry"
+  },
+  "cal-0191": {
+    "injected_indices": [
+      14,
+      17,
+      21,
+      25
+    ],
+    "plan": "2151c59c9519379fe51b445df896b90ee31ab9664424baab480ae0d72fea7ec1",
+    "service": "charge",
+    "stratum": "loss",
+    "type": "reject"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "capture": "92a2963b4d1c367f9ebefa2b9241c75f04360808301bcd62ffb3e30d836bb7c6",
+  "end_ns": 1798415937016550000,
+  "labels_sha256": "372b11e1e9a9d7bfdbb2df62fbdef01abba925ff8fdbfeb551ea9f8c0554b818",
+  "noise": "2c9fb81e25012e59585cea2a3cdd8944321032fc7c29fd81f8ed3697f5a154a7",
+  "raw_sha256": "ef798e6062f38193f2f0633ce03ed1820e4ffaf22b3e76ac697a216a8321bd27",
+  "seed": 314497,
+  "smoke": 0,
+  "start_ns": 1798415271026995000,
+  "traces": 27648,
+  "windows": 192,
+  "workers": "76ebdbd049982393b5b8c9e4ed5f915588f453053bef78b59cc4eb89bab6e9b6"
+}
