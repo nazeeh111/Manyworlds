@@ -1,0 +1,16 @@
+{
+  "injected_indices": [
+    17,
+    20,
+    21,
+    23,
+    26,
+    37,
+    45
+  ],
+  "masked": true,
+  "plan": "6e26e75d2a4226beee12d04a3eed697351954ddc91d22ba055f96d7938dd63e2",
+  "service": "catalog",
+  "stratum": "loss",
+  "type": "retry"
+}

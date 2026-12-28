@@ -1,0 +1,30 @@
+{
+  "after": "dispatch",
+  "after_scores": [
+    11,
+    32,
+    0,
+    87,
+    87,
+    31
+  ],
+  "budget": 2,
+  "certified_through": 1,
+  "deleted": [
+    "cbb9f3ea23fba45e2e7ef22e72c49b5e",
+    "2c671e8599ad525016bf22d0222093d9"
+  ],
+  "diagnosis": "quote",
+  "format": "manyworlds-proof/3",
+  "incident": "c09df10eaff5a91ca4c330dc1c74e39684fd391065b7d73c43e7478476d2ffea",
+  "model": "50b9a1ef027f852261344864d6099725c320890f8e8d094a0dbb135423b5f340",
+  "scores": [
+    11,
+    32,
+    0,
+    87,
+    149,
+    31
+  ],
+  "status": "flip"
+}

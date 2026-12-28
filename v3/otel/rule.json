@@ -1,0 +1,15 @@
+{
+  "latency_ns": {
+    "basket": 136000,
+    "catalog": 121000,
+    "charge": 134000,
+    "dispatch": 249000,
+    "quote": 132000,
+    "stock": 131000
+  },
+  "model": "986acc5680f022ddc0fb0a089465c4336d87e1c29635c25f0ce63371ed20bb1b",
+  "restore_worker_log_at": 13,
+  "retain_errors": true,
+  "threshold_bin": 10,
+  "zero_cells": 40
+}

@@ -1,0 +1,247 @@
+{
+  "gzip": [
+    "1.2.12"
+  ],
+  "policies": {
+    "certified": {
+      "exceed": null,
+      "gzip": 1009990,
+      "gzip_pct": 15.51115,
+      "json": 8676910,
+      "json_pct": 11.04008,
+      "raw_gzip": 1009990,
+      "raw_proto": 3511556,
+      "stored": 3511556,
+      "stored_pct": 11.07164
+    },
+    "collector": {
+      "exceed": null,
+      "gzip": 1602504,
+      "gzip_pct": 24.61082,
+      "json": 15423445,
+      "json_pct": 19.62404,
+      "raw_gzip": 1602504,
+      "raw_proto": 6247431,
+      "stored": 6247431,
+      "stored_pct": 19.69762
+    },
+    "full": {
+      "exceed": null,
+      "gzip": 6511379,
+      "gzip_pct": 100.0,
+      "json": 78594628,
+      "json_pct": 100.0,
+      "raw_gzip": 6511379,
+      "raw_proto": 31716679,
+      "stored": 31716679,
+      "stored_pct": 100.0
+    },
+    "head20": {
+      "exceed": null,
+      "gzip": 1583786,
+      "gzip_pct": 24.32336,
+      "json": 15403691,
+      "json_pct": 19.59891,
+      "raw_gzip": 1583786,
+      "raw_proto": 6215514,
+      "stored": 6215514,
+      "stored_pct": 19.59699
+    },
+    "pivotal_10": {
+      "exceed": 768,
+      "gzip": 1630967,
+      "gzip_pct": 25.04795,
+      "json": 7503189,
+      "json_pct": 9.54669,
+      "raw_gzip": 885511,
+      "raw_proto": 2757536,
+      "stored": 7503189,
+      "stored_pct": 23.65692
+    },
+    "pivotal_20": {
+      "exceed": 768,
+      "gzip": 2250240,
+      "gzip_pct": 34.55858,
+      "json": 15340061,
+      "json_pct": 19.51795,
+      "raw_gzip": 1552373,
+      "raw_proto": 5943081,
+      "stored": 15340061,
+      "stored_pct": 48.36591
+    },
+    "raw_cap_10": {
+      "exceed": 768,
+      "gzip": 902564,
+      "gzip_pct": 13.86133,
+      "json": 7284835,
+      "json_pct": 9.26887,
+      "raw_gzip": 902564,
+      "raw_proto": 2949643,
+      "stored": 2949643,
+      "stored_pct": 9.29997
+    },
+    "raw_cap_20": {
+      "exceed": 768,
+      "gzip": 1589165,
+      "gzip_pct": 24.40597,
+      "json": 15109649,
+      "json_pct": 19.22479,
+      "raw_gzip": 1589165,
+      "raw_proto": 6120699,
+      "stored": 6120699,
+      "stored_pct": 19.29805
+    },
+    "score_10": {
+      "exceed": 768,
+      "gzip": 1642991,
+      "gzip_pct": 25.23261,
+      "json": 7590785,
+      "json_pct": 9.65815,
+      "raw_gzip": 907921,
+      "raw_proto": 2797315,
+      "stored": 7590785,
+      "stored_pct": 23.9331
+    },
+    "score_20": {
+      "exceed": 768,
+      "gzip": 2259874,
+      "gzip_pct": 34.70653,
+      "json": 15399673,
+      "json_pct": 19.5938,
+      "raw_gzip": 1568785,
+      "raw_proto": 5969671,
+      "stored": 15399673,
+      "stored_pct": 48.55386
+    },
+    "screen": {
+      "exceed": null,
+      "gzip": 2275879,
+      "gzip_pct": 34.95233,
+      "json": 23739344,
+      "json_pct": 30.20479,
+      "raw_gzip": 2275879,
+      "raw_proto": 9605484,
+      "stored": 9605484,
+      "stored_pct": 30.28528
+    },
+    "screen_ids": {
+      "exceed": null,
+      "gzip": 2927295,
+      "gzip_pct": 44.95661,
+      "json": 24364216,
+      "json_pct": 30.99985,
+      "raw_gzip": 2275879,
+      "raw_proto": 9605484,
+      "stored": 24364216,
+      "stored_pct": 76.81831
+    },
+    "span_only": {
+      "exceed": null,
+      "gzip": 2270282,
+      "gzip_pct": 34.86638,
+      "json": 23668447,
+      "json_pct": 30.11459,
+      "raw_gzip": 2270282,
+      "raw_proto": 9576707,
+      "stored": 9576707,
+      "stored_pct": 30.19455
+    },
+    "tail_10": {
+      "exceed": 768,
+      "gzip": 937665,
+      "gzip_pct": 14.40041,
+      "json": 7292204,
+      "json_pct": 9.27825,
+      "raw_gzip": 937665,
+      "raw_proto": 2956872,
+      "stored": 2956872,
+      "stored_pct": 9.32277
+    },
+    "tail_20": {
+      "exceed": 768,
+      "gzip": 1591583,
+      "gzip_pct": 24.4431,
+      "json": 15102511,
+      "json_pct": 19.2157,
+      "raw_gzip": 1591583,
+      "raw_proto": 6113525,
+      "stored": 6113525,
+      "stored_pct": 19.27543
+    },
+    "uniform_10": {
+      "exceed": 768,
+      "gzip": 899198,
+      "gzip_pct": 13.80964,
+      "json": 7206670,
+      "json_pct": 9.16942,
+      "raw_gzip": 899198,
+      "raw_proto": 2907671,
+      "stored": 2907671,
+      "stored_pct": 9.16764
+    },
+    "uniform_20": {
+      "exceed": 768,
+      "gzip": 1561488,
+      "gzip_pct": 23.98091,
+      "json": 15070670,
+      "json_pct": 19.17519,
+      "raw_gzip": 1561488,
+      "raw_proto": 6081062,
+      "stored": 6081062,
+      "stored_pct": 19.17307
+    },
+    "unisage_10": {
+      "exceed": 768,
+      "gzip": 911260,
+      "gzip_pct": 13.99488,
+      "json": 7258920,
+      "json_pct": 9.2359,
+      "raw_gzip": 911260,
+      "raw_proto": 2931986,
+      "stored": 2931986,
+      "stored_pct": 9.2443
+    },
+    "unisage_20": {
+      "exceed": 768,
+      "gzip": 1571064,
+      "gzip_pct": 24.12798,
+      "json": 15092629,
+      "json_pct": 19.20313,
+      "raw_gzip": 1571064,
+      "raw_proto": 6097097,
+      "stored": 6097097,
+      "stored_pct": 19.22363
+    },
+    "votes": {
+      "exceed": null,
+      "gzip": 745236,
+      "gzip_pct": 11.44513,
+      "json": 727572,
+      "json_pct": 0.92573,
+      "raw_gzip": 0,
+      "raw_proto": 0,
+      "stored": 727572,
+      "stored_pct": 2.29397
+    }
+  },
+  "screen": {
+    "active": 11846,
+    "incident_keep": 10307,
+    "injected_kept": 4152,
+    "injected_total": 4158,
+    "keep": 12083,
+    "log_restores": 38,
+    "positive_without_span": 38,
+    "span_candidates": 12045,
+    "traces": 46080,
+    "windows": 960
+  },
+  "stamp": {
+    "binary": "659ab6e089f23835c2ebe4f3ddeb9377256e651374c2fde1eddb838d9ddf1f29",
+    "config": "e4601fe2659d5595299fe8be71449ee9216cb1f9386c72e6b4d7fa8f2b3c252c",
+    "proto": "9d51bfd2c62f2a4204bd598ebb37bff13ed91d1da173233a3ca9456953ef429c",
+    "raw": "16e9f290a3e6cb0b987ece1ff92cca4992f1d342ce9cd35a8a91b0cc1087b836",
+    "runner": "3c4995353de840492e94091a4b1e766234308d97eed8e3bbe807138950e1d310",
+    "version": "otelcol-contrib version 0.167.0"
+  }
+}

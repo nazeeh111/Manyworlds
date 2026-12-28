@@ -1,0 +1,19 @@
+{
+  "controls_sha256": "6b32dadce91c386d4b2e2a3c9f429107827335744e76ea6ba5803713046fba04",
+  "keep_sha256": "e24ddc1e33f545198fe8a5a9bef2a1048a464b45017af3e1033f0b6db29b2729",
+  "setup": {
+    "binary": "659ab6e089f23835c2ebe4f3ddeb9377256e651374c2fde1eddb838d9ddf1f29",
+    "config": "8a9b7009cc0c0bbc9aa74c021d9d1ea5ea70b24f764e678cec563dc8e1c64f91",
+    "input": "16e9f290a3e6cb0b987ece1ff92cca4992f1d342ce9cd35a8a91b0cc1087b836",
+    "rule": "904f0625716f5c77b4e231abdd5bb22351e35c506bbca9bca4cc857c4ea288f6"
+  },
+  "totals": {
+    "logs": 11530,
+    "mismatches": 0,
+    "observations": 46080,
+    "spans": 36341,
+    "staged": 51307,
+    "traces": 7545
+  },
+  "version": "otelcol-contrib version 0.167.0"
+}

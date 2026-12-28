@@ -1,0 +1,19 @@
+{
+  "injected_indices": [
+    38,
+    41,
+    42,
+    43
+  ],
+  "plan": "f4ec264088d129e036ae5c89501b789c7e8407cbc4652acd9aadebc8609331e0",
+  "secondary": {
+    "indices": [
+      1
+    ],
+    "service": "catalog",
+    "type": "wait"
+  },
+  "service": "quote",
+  "stratum": "overlap",
+  "type": "retry"
+}

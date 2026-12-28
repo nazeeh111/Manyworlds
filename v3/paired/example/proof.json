@@ -1,0 +1,30 @@
+{
+  "after": "charge",
+  "after_scores": [
+    0,
+    51,
+    55,
+    35,
+    37,
+    0
+  ],
+  "budget": 2,
+  "certified_through": 1,
+  "deleted": [
+    "9e5043f9299cec5a8a60aab5a3f3336b",
+    "9f69c175adf48fdd28c8e7e6e64510c6"
+  ],
+  "diagnosis": "catalog",
+  "format": "manyworlds-proof/3",
+  "incident": "7ffd2981431eb3fe79d36739e1de19fcb754f15a5e2d69c522c1a395c7e2c5f2",
+  "model": "986acc5680f022ddc0fb0a089465c4336d87e1c29635c25f0ce63371ed20bb1b",
+  "scores": [
+    0,
+    100,
+    55,
+    35,
+    37,
+    0
+  ],
+  "status": "flip"
+}

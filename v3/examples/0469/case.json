@@ -1,0 +1,224 @@
+{
+  "archive": {
+    "bytes": 20137,
+    "cap": 20435,
+    "digest": "2f8decc0c83b8affac5a33d1a81c0fffd30bf7a049a63a9887d31d2386aae914",
+    "kept": [
+      3,
+      29,
+      30,
+      38,
+      41,
+      42,
+      43,
+      44
+    ],
+    "raw_bytes": 19258,
+    "records": 48,
+    "selection_states": 1290,
+    "status": "complete",
+    "utility": "pivotal",
+    "utility_optimal": true
+  },
+  "id": "test-0469",
+  "index": {
+    "bytes": 959,
+    "cap": 959,
+    "digest": "2180d93e5d92dd116e4b34f53ae0199a9fa96bfe88e0975be9646546b74b1a5c",
+    "kept": [],
+    "raw_bytes": 0,
+    "records": 48,
+    "selection_states": 0,
+    "status": "complete",
+    "utility": "pivotal",
+    "utility_optimal": true
+  },
+  "input_bytes": 102179,
+  "interventions": {
+    "repair": {
+      "label": "dispatch",
+      "scores": [
+        0,
+        31,
+        0,
+        90,
+        31,
+        31
+      ],
+      "status": "stable"
+    },
+    "repeat": {
+      "label": "quote",
+      "scores": [
+        15,
+        31,
+        0,
+        73,
+        151,
+        31
+      ],
+      "status": "stable"
+    }
+  },
+  "observations": 48,
+  "profile": "first",
+  "reversing_pairs": 1,
+  "reversing_singles": 0,
+  "scores": [
+    {
+      "drop": [],
+      "label": "quote",
+      "scores": [
+        11,
+        32,
+        0,
+        87,
+        149,
+        31
+      ]
+    },
+    {
+      "drop": [
+        43
+      ],
+      "label": "quote",
+      "scores": [
+        11,
+        32,
+        0,
+        87,
+        118,
+        31
+      ]
+    },
+    {
+      "drop": [
+        44
+      ],
+      "label": "quote",
+      "scores": [
+        11,
+        32,
+        0,
+        87,
+        118,
+        31
+      ]
+    },
+    {
+      "drop": [
+        43,
+        44
+      ],
+      "label": "dispatch",
+      "scores": [
+        11,
+        32,
+        0,
+        87,
+        87,
+        31
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "distance": 15,
+      "remove": [
+        2,
+        4,
+        6,
+        7,
+        13,
+        18,
+        22,
+        29,
+        30,
+        31,
+        39,
+        42,
+        43,
+        44,
+        45
+      ],
+      "service": "basket"
+    },
+    {
+      "distance": 7,
+      "remove": [
+        4,
+        6,
+        7,
+        39,
+        42,
+        43,
+        44
+      ],
+      "service": "catalog"
+    },
+    {
+      "distance": null,
+      "remove": null,
+      "service": "charge"
+    },
+    {
+      "distance": 2,
+      "remove": [
+        43,
+        44
+      ],
+      "service": "dispatch"
+    },
+    {
+      "distance": 0,
+      "remove": [],
+      "service": "quote"
+    },
+    {
+      "distance": 8,
+      "remove": [
+        4,
+        6,
+        7,
+        31,
+        39,
+        42,
+        43,
+        44
+      ],
+      "service": "stock"
+    },
+    {
+      "distance": 19,
+      "remove": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        13,
+        17,
+        18,
+        22,
+        29,
+        30,
+        31,
+        32,
+        35,
+        39,
+        42,
+        43,
+        44,
+        45
+      ],
+      "service": null
+    }
+  ],
+  "trigger": [
+    43,
+    44
+  ],
+  "truth": "quote",
+  "weights": "v3/weights/deployed.json",
+  "worlds": 281474976710656
+}

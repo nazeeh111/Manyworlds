@@ -1,0 +1,67 @@
+{
+  "check_us": {
+    "mean": 17847.3153,
+    "p50": 16143.2705,
+    "p95": 31220.625
+  },
+  "incidents": {
+    "independent": 9.4640647,
+    "lower": 0.4685452,
+    "maximum_width_id": "test-0637",
+    "median_width_pp": 28.5,
+    "minimal_lower": 703,
+    "n": 768,
+    "over_half": 103,
+    "upper": 32.3987209
+  },
+  "law": "19/100",
+  "max_atoms": 69,
+  "max_pivots": 391,
+  "solve_us": {
+    "mean": 198459.746,
+    "p50": 105866.667,
+    "p95": 674085.042
+  },
+  "stable": {
+    "independent": 0.9231548,
+    "lower": 0.0,
+    "maximum_width_id": "test-0080",
+    "median_width_pp": 23.75,
+    "minimal_lower": 477,
+    "n": 477,
+    "over_half": 0,
+    "upper": 24.8961741
+  },
+  "stable_correct": {
+    "independent": 0.8991101,
+    "lower": 0.0,
+    "maximum_width_id": "test-0080",
+    "median_width_pp": 23.75,
+    "minimal_lower": 473,
+    "n": 473,
+    "over_half": 0,
+    "upper": 24.8523081
+  },
+  "stable_wrong": {
+    "independent": 3.7664309,
+    "lower": 0.0,
+    "maximum_width_id": "test-0459",
+    "median_width_pp": 31.6666667,
+    "minimal_lower": 4,
+    "n": 4,
+    "over_half": 0,
+    "upper": 30.0833333
+  },
+  "unresolved": [],
+  "unstable": {
+    "independent": 23.464113,
+    "lower": 1.2365729,
+    "maximum_width_id": "test-0637",
+    "median_width_pp": 38.0,
+    "minimal_lower": 226,
+    "n": 291,
+    "over_half": 103,
+    "upper": 44.6967099
+  },
+  "verified": 960
+}

@@ -1,0 +1,29 @@
+# Transcode one complete OTLP/HTTP JSON body per line to Collector protobuf.
+# The file exporter adds a four-byte outer length per batch, removed for charging.
+receivers:
+  otlp_json_file/traces:
+    include: [./traces.jsonl]
+    start_at: beginning
+  otlp_json_file/logs:
+    include: [./logs.jsonl]
+    start_at: beginning
+exporters:
+  file/spans:
+    path: ./traces.pb
+    format: proto
+    flush_interval: 250ms
+  file/logs:
+    path: ./logs.pb
+    format: proto
+    flush_interval: 250ms
+service:
+  telemetry:
+    metrics:
+      level: none
+  pipelines:
+    traces:
+      receivers: [otlp_json_file/traces]
+      exporters: [file/spans]
+    logs:
+      receivers: [otlp_json_file/logs]
+      exporters: [file/logs]

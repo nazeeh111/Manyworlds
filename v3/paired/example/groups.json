@@ -1,0 +1,157 @@
+{
+  "groups": {
+    "batch/0": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "batch/1": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "batch/10": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "batch/11": [
+      44,
+      45,
+      46,
+      47
+    ],
+    "batch/2": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "batch/3": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "batch/4": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "batch/5": [
+      20,
+      21,
+      22,
+      23
+    ],
+    "batch/6": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "batch/7": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "batch/8": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "batch/9": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "route/browse": [
+      0,
+      2,
+      8,
+      19,
+      21,
+      23,
+      30,
+      32,
+      34,
+      36,
+      41,
+      43
+    ],
+    "route/confirm": [
+      5,
+      14,
+      24,
+      31,
+      35
+    ],
+    "route/estimate": [
+      3,
+      6,
+      16,
+      17,
+      20,
+      22,
+      25,
+      27,
+      28,
+      42,
+      45
+    ],
+    "route/express": [
+      1,
+      9,
+      12,
+      13,
+      38,
+      40,
+      46
+    ],
+    "route/reserve": [
+      7,
+      18,
+      26,
+      33,
+      37,
+      39,
+      47
+    ],
+    "route/return": [
+      4,
+      10,
+      11,
+      15,
+      29,
+      44
+    ]
+  },
+  "incident": "7ffd2981431eb3fe79d36739e1de19fcb754f15a5e2d69c522c1a395c7e2c5f2",
+  "order": [
+    "route/browse",
+    "route/confirm",
+    "route/estimate",
+    "route/express",
+    "route/reserve",
+    "route/return",
+    "batch/0",
+    "batch/1",
+    "batch/2",
+    "batch/3",
+    "batch/4",
+    "batch/5",
+    "batch/6",
+    "batch/7",
+    "batch/8",
+    "batch/9",
+    "batch/10",
+    "batch/11"
+  ]
+}

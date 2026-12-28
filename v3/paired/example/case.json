@@ -1,0 +1,173 @@
+{
+  "archive": {
+    "bytes": 19629,
+    "cap": 19686,
+    "digest": "4d064894320aea5c25a22d037cd33f1bf9064ec88af2365f0c890fc309546bda",
+    "kept": [
+      6,
+      10,
+      17,
+      20,
+      21,
+      23,
+      26,
+      31,
+      37
+    ],
+    "raw_bytes": 18774,
+    "records": 48,
+    "selection_states": 1084,
+    "status": "complete",
+    "utility": "pivotal",
+    "utility_optimal": true
+  },
+  "id": "test-0027",
+  "index": {
+    "bytes": 945,
+    "cap": 945,
+    "digest": "f6927d035165bc186f79509ca82160d8613010bc7030b7d67548d29bc5b27dd8",
+    "kept": [],
+    "raw_bytes": 0,
+    "records": 48,
+    "selection_states": 0,
+    "status": "complete",
+    "utility": "pivotal",
+    "utility_optimal": true
+  },
+  "input_bytes": 98432,
+  "interventions": {},
+  "observations": 48,
+  "profile": "paired",
+  "reversing_pairs": 1,
+  "reversing_singles": 0,
+  "scores": [
+    {
+      "drop": [],
+      "label": "catalog",
+      "scores": [
+        0,
+        100,
+        55,
+        35,
+        37,
+        0
+      ]
+    },
+    {
+      "drop": [
+        18
+      ],
+      "label": "catalog",
+      "scores": [
+        0,
+        76,
+        55,
+        35,
+        37,
+        0
+      ]
+    },
+    {
+      "drop": [
+        22
+      ],
+      "label": "catalog",
+      "scores": [
+        0,
+        75,
+        55,
+        35,
+        37,
+        0
+      ]
+    },
+    {
+      "drop": [
+        18,
+        22
+      ],
+      "label": "charge",
+      "scores": [
+        0,
+        51,
+        55,
+        35,
+        37,
+        0
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "distance": null,
+      "remove": null,
+      "service": "basket"
+    },
+    {
+      "distance": 0,
+      "remove": [],
+      "service": "catalog"
+    },
+    {
+      "distance": 2,
+      "remove": [
+        18,
+        22
+      ],
+      "service": "charge"
+    },
+    {
+      "distance": 6,
+      "remove": [
+        11,
+        18,
+        21,
+        22,
+        24,
+        32
+      ],
+      "service": "dispatch"
+    },
+    {
+      "distance": 5,
+      "remove": [
+        11,
+        18,
+        21,
+        22,
+        32
+      ],
+      "service": "quote"
+    },
+    {
+      "distance": null,
+      "remove": null,
+      "service": "stock"
+    },
+    {
+      "distance": 12,
+      "remove": [
+        1,
+        7,
+        11,
+        15,
+        18,
+        21,
+        22,
+        24,
+        27,
+        32,
+        38,
+        46
+      ],
+      "service": null
+    }
+  ],
+  "trigger": [
+    18,
+    22
+  ],
+  "truth": "catalog",
+  "weights": "v3/paired/weights/deployed.json",
+  "worlds": 281474976710656
+}
